@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 28/11/2026 17:18
+# 📥 Balde de Notícias Brutas - 29/11/2026 17:23
 
-Atualmente existem **1230** notícias aguardando a curadoria do Editor.
+Atualmente existem **1226** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -3834,15 +3834,6 @@ This image released on June 26, 2026, features the globular cluster NGC 6723, so
 
 ---
 
-### Latitude plans to conduct first launch from Oman
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/latitude-plans-to-conduct-first-launch-from-oman/)
-
----
-
 ### What’s Up: July 2026 Skywatching Tips from NASA
 **Fonte:** Nasa News
 
@@ -5640,15 +5631,6 @@ Wildland fires in early August 2026 pushed air quality to unhealthy levels, dest
 ...
 
 🔗 [Link da Notícia](https://spacenews.com/satellite-manufacturing-thrives-in-california-despite-cost-and-regulatory-pressures/)
-
----
-
-### APOD: 2026 August 6 – New Sharpest Image of the Sun Uncovers Instability
-**Fonte:** Nasa News
-
-APOD Science APOD APOD: 2026 August 6 – New… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. New Sharpest [&#8230;]...
-
-🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-august-6-new-sharpest-image-of-the-sun-uncovers-instability/)
 
 ---
 
@@ -9009,15 +8991,6 @@ NASA and SpaceX are targeting no earlier than Tuesday, Oct. 13 to launch scien
 
 ---
 
-### NASA’s Curiosity Looks Back After Reaching Elevation Milestone
-**Fonte:** Nasa News
-
-Description NASA’s Curiosity Mars rover captured this view looking back at the floor of Gale Crater, with the crater’s rim visible in the distance, on Sept. 5, 2026, the 5,006th Martian day, or sol, of the mission. Just nine days prior, on Aug. 26 (Sol 4,996), Curiosity set a mission milestone by reaching 1 kilometer […]...
-
-🔗 [Link da Notícia](https://science.nasa.gov/photojournal/nasas-curiosity-looks-back-after-reaching-elevation-milestone/)
-
----
-
 ### NASA’s Curiosity Captures Dawn Breaking on Wind-Carved Cliffs
 **Fonte:** Nasa News
 
@@ -10053,15 +10026,6 @@ For more information, contact Joel W. Sills, Langley Research Center, joel.w.sil
 
 ---
 
-### Simera Sense and Spacemanic to Collaborate on a New Complete Dual-Use Mission Solution
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/simera-sense-and-spacemanic-to-collaborate-on-a-new-complete-dual-use-mission-solution/)
-
----
-
 ### NASA Space Grant Students Fuel Agency’s Inspiration Tour
 **Fonte:** Nasa News
 
@@ -10890,15 +10854,6 @@ For 65 years, NASA’s Johnson Space Center in Houston has helped shape human sp
 
 ---
 
-### Amateur Astronomer? Be a Kilonova Catcher!
-**Fonte:** Nasa News
-
-Neutron stars are the ultra-dense, city-sized leftovers of dead stars. When they collide, they can release a brief flash of light called a kilonova. These immensely powerful events forge much of the universe’s gold, platinum and other heavy elements. Since a kilonova fades within days, astronomers have to find it fast, and no single observatory […]...
-
-🔗 [Link da Notícia](https://science.nasa.gov/get-involved/citizen-science/amateur-astronomer-be-a-kilonova-catcher/)
-
----
-
 ### NASA’s Northrop Grumman CRS-25 Mission Overview 
 **Fonte:** Nasa News
 
@@ -11076,6 +11031,15 @@ A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but
 APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Apollo 17 VIP [&#8230;]...
 
 🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/)
+
+---
+
+### APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud
+**Fonte:** Nasa News
+
+APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Barnard 68: Dark [&#8230;]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/)
 
 ---
 

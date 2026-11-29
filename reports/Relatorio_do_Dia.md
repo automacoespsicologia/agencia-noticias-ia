@@ -1,56 +1,56 @@
-# 🚀 Relatório da Agência Espacial - 28/11/2026 17:18
+# 🚀 Relatório da Agência Espacial - 29/11/2026 17:23
 
 Aqui estão as 5 notícias selecionadas para o seu roteiro de hoje:
 
 ---
 
-## 1. APOD: 2026 August 6 – New Sharpest Image of the Sun Uncovers Instability
-**Fonte:** Nasa News | **Categoria:** Ciência
+## 1. Senate NDAA backs plan to fold SDA, Space RCO into Space Force
+**Fonte:** Space News | **Categoria:** Mercado
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> Esqueça tudo o que você achava que sabia sobre a face do Sol. Uma nova imagem, a mais nítida já registrada da nossa estrela, acaba de revelar instabilidades térmicas inéditas que podem reescrever os manuais de física solar e nos ajudar a prever, com precisão cirúrgica, as tempestades que ameaçam nossa infraestrutura na Terra.
+> Uma mudança sísmica na arquitetura de defesa orbital acaba de ser aprovada pelo Senado dos Estados Unidos. A fusão da agência SDA e do escritório RCO à Força Espacial não é apenas burocracia: é a centralização definitiva do comando e controle em órbita. Para o mercado, isso significa contratos mais ágeis e uma corrida armamentista espacial que ganha velocidade sem precedentes sob uma estrutura unificada.
 
-🔗 [Ler notícia completa](https://science.nasa.gov/image-article/apod-2026-august-6-new-sharpest-image-of-the-sun-uncovers-instability/)
+🔗 [Ler notícia completa](https://spacenews.com/senate-ndaa-backs-plan-to-fold-sda-space-rco-into-space-force/)
 
 ---
 
-## 2. Simera Sense and Spacemanic to Collaborate on a New Complete Dual-Use Mission Solution
-**Fonte:** Space News | **Categoria:** Inovação Técnica
+## 2. Northrop Grumman says industry ready to scale solid rocket production, with longer contracts
+**Fonte:** Space News | **Categoria:** Negócios
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> O setor de satélites entra em uma nova era de agilidade. A parceria estratégica entre Simera Sense e Spacemanic acaba de lançar uma solução 'chave na mão' para missões de duplo uso, integrando sensores ópticos de alta resolução e hardware modular, pronta para atender à crescente demanda por inteligência orbital em tempo real.
+> O maior entrave da logística aeroespacial moderna está prestes a ruir. A Northrop Grumman anunciou o escalonamento massivo da produção de motores de foguetes sólidos, resolvendo o gargalo que hoje trava o avanço de programas críticos como o Vulcan. A mensagem para o setor é clara: a capacidade de lançamento americana está mudando de patamar, trocando o artesanal pela escala industrial pesada.
 
-🔗 [Ler notícia completa](https://spacenews.com/simera-sense-and-spacemanic-to-collaborate-on-a-new-complete-dual-use-mission-solution/)
+🔗 [Ler notícia completa](https://spacenews.com/northrop-grumman-says-industry-ready-to-scale-solid-rocket-production-with-longer-contracts/)
 
 ---
 
-## 3. Latitude plans to conduct first launch from Oman
-**Fonte:** Space News | **Categoria:** Negócios Espaciais
-
-> 🎙️ **LEAD PARA O NARRADOR:**
-> A geografia do acesso ao espaço está mudando. A startup francesa Latitude acaba de desafiar a hegemonia dos portos espaciais tradicionais ao anunciar que Omã será sua nova base estratégica de lançamentos, sinalizando uma movimentação agressiva do mercado europeu em direção a órbitas equatoriais de baixo custo.
-
-🔗 [Ler notícia completa](https://spacenews.com/latitude-plans-to-conduct-first-launch-from-oman/)
-
----
-
-## 4. NASA’s Curiosity Looks Back After Reaching Elevation Milestone
-**Fonte:** Nasa News | **Categoria:** Ciência
-
-> 🎙️ **LEAD PARA O NARRADOR:**
-> Direto de Marte, o rover Curiosity acaba de atingir um marco histórico de elevação no Monte Sharp. Ao alcançar essa nova altitude, o robô da NASA começa a perfurar camadas geológicas que funcionam como uma cápsula do tempo, guardando os segredos de quando — e por que — o planeta vermelho perdeu sua capacidade de abrigar água líquida.
-
-🔗 [Ler notícia completa](https://science.nasa.gov/photojournal/nasas-curiosity-looks-back-after-reaching-elevation-milestone/)
-
----
-
-## 5. Amateur Astronomer? Be a Kilonova Catcher!
+## 3. NASA Conducts Latest RS-25 Engine Test in Support of Future Artemis Missions
 **Fonte:** Nasa News | **Categoria:** Inovação Técnica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> Você pode ser o próximo a capturar um dos eventos mais violentos do universo. O programa 'Kilonova Catcher' está revolucionando a astrofísica ao transformar telescópios amadores em uma rede global de resposta rápida para detectar colisões de estrelas de nêutrons, garantindo que nenhum dado se perca antes que os grandes observatórios entrem em ação.
+> O coração pulsante do programa Artemis rugiu mais uma vez no Mississippi. O teste bem-sucedido do motor RS-25 não foi apenas rotina, mas a validação técnica da propulsão que levará a humanidade de volta à Lua. Com mais de 200 segundos de ignição estável, a NASA prova que a engenharia de ponta necessária para missões de longa duração em espaço profundo está, finalmente, pronta para o voo operacional.
 
-🔗 [Ler notícia completa](https://science.nasa.gov/get-involved/citizen-science/amateur-astronomer-be-a-kilonova-catcher/)
+🔗 [Ler notícia completa](https://www.nasa.gov/image-article/latest-rs-25-engine-test-in-support-of-future-artemis-missions/)
+
+---
+
+## 4. NASA’s Chandra Finds Young Stars Dim Quickly
+**Fonte:** Nasa News | **Categoria:** Descoberta Científica
+
+> 🎙️ **LEAD PARA O NARRADOR:**
+> Novos dados do Observatório Chandra acabam de abalar os modelos de evolução estelar. Cientistas confirmaram que estrelas jovens, semelhantes ao nosso Sol, perdem seu brilho em raios-X muito mais rápido do que a teoria previa. Essa descoberta científica validada força uma revisão completa sobre o que sabemos sobre a habitabilidade de exoplanetas: se a radiação cai antes do esperado, a janela para a vida pode ser muito mais generosa do que imaginávamos.
+
+🔗 [Ler notícia completa](https://www.nasa.gov/image-article/nasas-chandra-finds-young-stars-dim-quickly/)
+
+---
+
+## 5. NASA Updates Next Steps for Commercial Swift Boost Mission
+**Fonte:** Nasa News | **Categoria:** Inovação Técnica
+
+> 🎙️ **LEAD PARA O NARRADOR:**
+> A realidade da manutenção em órbita acaba de dar uma lição de humildade à indústria. A missão LINK, que deveria elevar a órbita do observatório Swift, encontrou falhas críticas de controle de atitude e teve seus objetivos reduzidos. O caso é um marco técnico: ele expõe a fronteira final dos desafios operacionais em espaço próximo e redefine como as agências devem contratar serviços comerciais de logística satelital daqui para frente.
+
+🔗 [Ler notícia completa](https://www.nasa.gov/news-release/nasa-updates-next-steps-for-commercial-swift-boost-mission/)
 
 ---
 
