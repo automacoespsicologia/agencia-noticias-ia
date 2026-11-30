@@ -1,4 +1,4 @@
-# 📥 Balde de Notícias Brutas - 29/11/2026 17:23
+# 📥 Balde de Notícias Brutas - 30/11/2026 21:54
 
 Atualmente existem **1226** notícias aguardando a curadoria do Editor.
 
@@ -406,15 +406,6 @@ As part of NASA’s SpaceX Crew-13 mission, four crew members from three space a
 The Hashemite Kingdom of Jordan signed the Artemis Accords&#160;Thursday&#160;during a ceremony&#160;hosted by NASA&#160;at the agency’s headquarters in Washington,&#160;becoming the&#160;latest&#160;nation to commit to responsible space exploration to benefit humanity.&#160; &#8220;It is my privilege to welcome Jordan as the newest signatory to the Artemis Accords,&#8221; said NASA Administrator ...
 
 🔗 [Link da Notícia](https://www.nasa.gov/organizations/oiir/nasa-welcomes-jordan-as-63rd-artemis-accords-signatory/)
-
----
-
-### NASA’s Chandra Finds Young Stars Dim Quickly
-**Fonte:** Nasa News
-
-These images, released on April 14, 2026, show two open star clusters, Trumpler 3 (left) and NGC 2353 (right). They represent a recent study from NASA’s Chandra X-ray Observatory that shows how young Sun-like stars are dimmer in X-rays than previously thought. This latest study looked at eight clusters of stars between the ages of [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/image-article/nasas-chandra-finds-young-stars-dim-quickly/)
 
 ---
 
@@ -2644,15 +2635,6 @@ During the 2025-2026 school year, educators from the NASA Science Activation Pro
 
 ---
 
-### Senate NDAA backs plan to fold SDA, Space RCO into Space Force
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/senate-ndaa-backs-plan-to-fold-sda-space-rco-into-space-force/)
-
----
-
 ### ESA astronaut assignment on Artemis 3 part of negotiations on revised Artemis roles
 **Fonte:** Space News
 
@@ -3172,15 +3154,6 @@ Written by William Farrand, Senior Research Scientist, Space Science Institute E
 Rohit Goeptar was born into a poor family in Suriname, South America,&#160;the kind where both parents work three jobs and they still can only provide food and shelter for their family. At around age six, his family moved to California to start a new life. Only two years later, he moved back to South America [&#8230;]...
 
 🔗 [Link da Notícia](https://www.nasa.gov/centers-and-facilities/kennedy/from-suriname-to-space-rohit-goeptars-shares-his-journey-to-nasa/)
-
----
-
-### Northrop Grumman says industry ready to scale solid rocket production, with longer contracts
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/northrop-grumman-says-industry-ready-to-scale-solid-rocket-production-with-longer-contracts/)
 
 ---
 
@@ -6675,15 +6648,6 @@ APOD Science APOD APOD: 2026 August 20 – The… Today’s APOD Archive Submiss
 The Orbital Clarity Challenge — the sixth in the NASA TechLeap Prize series — is a collaborative effort between NASA’s&#160;Heliophysics Division,&#160;Flight Opportunities program, and&#160;Center of Excellence for Collaborative Innovation.&#160;The Heliophysics Division studies space weather, including how it heats and expands Earth’s outer atmosphere during intense solar activity, creating orbi...
 
 🔗 [Link da Notícia](https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-techleap-prize-orbital-clarity-challenge/)
-
----
-
-### NASA Updates Next Steps for Commercial Swift Boost Mission
-**Fonte:** Nasa News
-
-Due to an ongoing commercial spacecraft attitude control issue, NASA and Katalyst Space announced Wednesday the LINK spacecraft will not capture or boost an agency satellite to a higher altitude to extend its science mission as planned. However, LINK still will attempt to conduct rendezvous and proximity operations with NASA’s Neil Gehrels Swift Observatory to [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-updates-next-steps-for-commercial-swift-boost-mission/)
 
 ---
 
@@ -10692,15 +10656,6 @@ An astronaut on the International Space Station captured this photograph of Lake
 
 ---
 
-### NASA Conducts Latest RS-25 Engine Test in Support of Future Artemis Missions
-**Fonte:** Nasa News
-
-NASA tested RS-25 engine No. 10001 on Nov. 18 on the Fred Haise Test Stand at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. Test teams fired the developmental engine for the planned duration of three minutes and 20 seconds (200 seconds). While this developmental engine will not be used in flight, the hot [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/image-article/latest-rs-25-engine-test-in-support-of-future-artemis-missions/)
-
----
-
 ### APOD: 2026 November 19 – The Horsehead and Flame Nebulas
 **Fonte:** Nasa News
 
@@ -11040,6 +10995,51 @@ APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissio
 APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Barnard 68: Dark [&#8230;]...
 
 🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/)
+
+---
+
+### OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight
+**Fonte:** Space News
+
+...
+
+🔗 [Link da Notícia](https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/)
+
+---
+
+### Hubble Studies Galaxy Similar to Milky Way
+**Fonte:** Nasa News
+
+A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were able [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/)
+
+---
+
+### APOD: 2026 November 30 – Supermoon Before Star Cluster
+**Fonte:** Nasa News
+
+APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Supermoon Before Star [&#8230;]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/)
+
+---
+
+### Alpenglow Bathes Himalayas in Gold
+**Fonte:** Nasa News
+
+Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow....
+
+🔗 [Link da Notícia](https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/)
+
+---
+
+### NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25
+**Fonte:** Nasa News
+
+NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency&#8217;s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company&#8217;s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a...
+
+🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/)
 
 ---
 
