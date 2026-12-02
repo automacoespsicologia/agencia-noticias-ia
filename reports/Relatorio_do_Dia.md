@@ -1,56 +1,56 @@
-# 🚀 Relatório da Agência Espacial - 30/11/2026 21:54
+# 🚀 Relatório da Agência Espacial - 02/12/2026 06:28
 
 Aqui estão as 5 notícias selecionadas para o seu roteiro de hoje:
 
 ---
 
-## 1. Mapping Io’s Hidden Heat With NASA’s Juno
-**Fonte:** Nasa News | **Categoria:** Descoberta Científica
-
-> 🎙️ **LEAD PARA O NARRADOR:**
-> A sonda Juno acaba de redefinir o que sabemos sobre a lua mais vulcânica do Sistema Solar. Novos dados de radiometria de micro-ondas mapearam o calor oculto de Io, revelando o motor térmico que alimenta suas erupções colossais. É a ciência de ponta transformando para sempre nossa visão dos mundos vizinhos.
-
-🔗 [Ler notícia completa](https://science.nasa.gov/photojournal/mapping-ios-hidden-heat-with-nasas-juno/)
-
----
-
-## 2. OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight
-**Fonte:** Space News | **Categoria:** Inovação Técnica
-
-> 🎙️ **LEAD PARA O NARRADOR:**
-> Atenção para o novo player no transporte espacial: a UARX Space validou dez tecnologias proprietárias de uma só vez no voo inaugural da plataforma OSSIE. De subsistemas de energia a propulsão avançada, o sucesso desta missão marca o nascimento de uma infraestrutura orbital muito mais ágil e eficiente.
-
-🔗 [Ler notícia completa](https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/)
-
----
-
-## 3. Arctic Sea Ice Reaches 2026 Annual Minimum Extent
-**Fonte:** Nasa News | **Categoria:** Ciência Validada
-
-> 🎙️ **LEAD PARA O NARRADOR:**
-> O alerta climático nunca foi tão nítido. NASA e centros globais confirmaram que o gelo marinho do Ártico atingiu seu mínimo crítico de 2026, empatando com os piores registros da história. O dado consolida uma década de transformações drásticas e reforça a urgência do monitoramento satelital contínuo.
-
-🔗 [Ler notícia completa](https://science.nasa.gov/science-research/earth-science/climate-science/sea-ice/arctic-sea-ice-2026-min/)
-
----
-
-## 4. NASA’s ESCAPADE Snaps Family Portrait of Earth, Moon
+## 1. NASA Launches Foundation Model to Support Medical Research
 **Fonte:** Nasa News | **Categoria:** Inovação Técnica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> Rumo a Marte, a missão ESCAPADE da NASA enviou um 'cartão postal' épico ao fotografar a Terra e a Lua juntas em infravermelho térmico. Mais do que uma imagem impactante, o teste valida que os sensores e sistemas de navegação da sonda estão operando com precisão máxima para o desafio interplanetário.
+> A NASA acaba de cruzar a fronteira entre a inteligência artificial e a biologia espacial com o lançamento do BridgeRNA. Este modelo de fundação em código aberto, treinado em dados biológicos complexos, promete revolucionar a medicina preventiva para astronautas e pode ser a chave para solucionar mistérios genéticos aqui na Terra. É a tecnologia de ponta garantindo que a vida humana prospere além da órbita terrestre.
 
-🔗 [Ler notícia completa](https://science.nasa.gov/image-article/centers-and-facilities/goddard/nasas-escapade-snaps-family-portrait-of-earth-moon/)
+🔗 [Ler notícia completa](https://science.nasa.gov/science-research/biological-foundation-model-open-source/)
 
 ---
 
-## 5. Rounding up the space unicorns
-**Fonte:** Space News | **Categoria:** Movimentação de Mercado
+## 2. Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit
+**Fonte:** Space News | **Categoria:** Mercado Espacial
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> Quem são os novos gigantes da economia orbital? O relatório Icon Awards acaba de listar os 'unicórnios' espaciais que alcançaram avaliações bilionárias em 2026. Do lançamento à gestão de dados no vácuo, essas empresas estão atraindo capital recorde e redesenhando as regras de quem domina o espaço.
+> O futuro da conectividade global agora passa pelo vácuo do espaço. A Tyvak International confirmou o sucesso da missão LIDE, alcançando demonstrações estáveis de sinal 5G diretamente da órbita. O marco consolida uma nova era para as telecomunicações, provando que a internet de altíssima velocidade via satélite não é mais uma promessa, mas uma realidade comercial pronta para escalar.
 
-🔗 [Ler notícia completa](https://spacenews.com/rounding-up-the-space-unicorns/)
+🔗 [Ler notícia completa](https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/)
+
+---
+
+## 3. Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering
+**Fonte:** Space News | **Categoria:** Mercado Espacial
+
+> 🎙️ **LEAD PARA O NARRADOR:**
+> A gigante Lockheed Martin sinalizou para onde o mercado está soprando ao investir pesado na startup Proteus Space. O foco? Engenharia autônoma impulsionada por IA. Essa movimentação estratégica visa automatizar o design de satélites complexos, reduzindo meses de trabalho em semanas e provando que, na nova corrida espacial, a velocidade de desenvolvimento é o ativo mais valioso de todos.
+
+🔗 [Ler notícia completa](https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/)
+
+---
+
+## 4. NASA, SpaceX studying how to prevent future upper stage lunar collisions
+**Fonte:** Space News | **Categoria:** Inovação Técnica
+
+> 🎙️ **LEAD PARA O NARRADOR:**
+> Com o aumento do tráfego lunar, o espaço ao redor do nosso satélite natural começou a ficar perigoso. Em uma colaboração técnica inédita, NASA e SpaceX estão desenvolvendo protocolos para evitar que estágios de foguetes colidam com a Lua. É o nascimento do primeiro sistema de controle de tráfego cislunar da história, um passo vital para a segurança das futuras bases habitadas.
+
+🔗 [Ler notícia completa](https://spacenews.com/nasa-spacex-studying-how-to-prevent-future-upper-stage-lunar-collisions/)
+
+---
+
+## 5. NASA, USDA Sign Agreement Advancing Earth Science, Agriculture  
+**Fonte:** Nasa News | **Categoria:** Ciência
+
+> 🎙️ **LEAD PARA O NARRADOR:**
+> A ciência espacial está prestes a transformar a mesa do jantar. A NASA e o Departamento de Agricultura dos EUA assinaram um pacto para integrar dados de satélites de última geração e analytics geoespacial à produção de alimentos. O objetivo é modernizar a agricultura global, usando a visão privilegiada do espaço para combater a insegurança alimentar e otimizar colheitas em um planeta em constante mudança.
+
+🔗 [Ler notícia completa](https://www.nasa.gov/news-release/nasa-usda-sign-agreement-advancing-earth-science-agriculture/)
 
 ---
 

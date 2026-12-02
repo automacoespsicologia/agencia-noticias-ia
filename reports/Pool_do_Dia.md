@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 30/11/2026 21:54
+# 📥 Balde de Notícias Brutas - 02/12/2026 06:28
 
-Atualmente existem **1226** notícias aguardando a curadoria do Editor.
+Atualmente existem **1231** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -2326,15 +2326,6 @@ NASA has completed the investigation into the damage sustained last year at its 
 One year after Gemini IV astronaut Edward H. White completed NASA’s first spacewalk the agency prepared for a demanding second excursion. Originally scheduled for Gemini VIII, the extravehicular activity (EVA) was reassigned to Gemini IX-A after that mission ended early, with Gene Cernan taking on the task. On June 5, 1966—the mission’s third day—Cernan exited [&#8230;]...
 
 🔗 [Link da Notícia](https://www.nasa.gov/image-article/first-steps-americas-grueling-second-spacewalk/)
-
----
-
-### Rounding up the space unicorns
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/rounding-up-the-space-unicorns/)
 
 ---
 
@@ -4824,15 +4815,6 @@ NASA&#8217;s Chandra X-ray Observatory unveiled this new look at the galaxy NGC 
 
 ---
 
-### Mapping Io’s Hidden Heat With NASA’s Juno
-**Fonte:** Nasa News
-
-Description This graphic illustrates the areas of Jupiter’s moon Io sampled by the Microwave Radiometer (MWR) instrument aboard NASA’s Juno spacecraft during two close flybys. The black overlapping lines show the instrument’s footprints during Perijove 57 on Dec. 30, 2023, when the spacecraft primarily mapped the northern hemisphere. The blue lines represent Perijove 58 on […]...
-
-🔗 [Link da Notícia](https://science.nasa.gov/photojournal/mapping-ios-hidden-heat-with-nasas-juno/)
-
----
-
 ### Lightning strikes Long March 3B after liftoff, Kinetica-1 launches 5 satellites
 **Fonte:** Space News
 
@@ -4956,15 +4938,6 @@ After eight months aboard the International Space Station for his first mission,
 ...
 
 🔗 [Link da Notícia](https://spacenews.com/office-of-space-commerce-to-move-ahead-on-mission-authorization/)
-
----
-
-### NASA’s ESCAPADE Snaps Family Portrait of Earth, Moon
-**Fonte:** Nasa News
-
-On July 3, one of NASA’s two Mars-destined ESCAPADE (Escape and Plasma Acceleration and Dynamics Explorers) spacecraft captured photos of Earth and the Moon in visible and thermal infrared light. At the time, the spacecraft was 363,250 miles (584,600 kilometers) from Earth and 115,600 miles (186,100 kilometers) from the Moon, making the Moon appear relatively […]...
-
-🔗 [Link da Notícia](https://science.nasa.gov/image-article/centers-and-facilities/goddard/nasas-escapade-snaps-family-portrait-of-earth-moon/)
 
 ---
 
@@ -8127,15 +8100,6 @@ Agricultural emissions represent an important and understudied&#160;part of Eart
 
 ---
 
-### Arctic Sea Ice Reaches 2026 Annual Minimum Extent
-**Fonte:** Nasa News
-
-Arctic sea ice reached its annual minimum extent on Sept. 12, according to NASA and the National Snow and Ice Data Center (NSIDC) at the University of Colorado Boulder. The ice covered an estimated 1.78 million square miles (4.6 million square kilometers), tying 2008, 2010, and 2025 for the 10th-lowest minimum in the satellite record. […]...
-
-🔗 [Link da Notícia](https://science.nasa.gov/science-research/earth-science/climate-science/sea-ice/arctic-sea-ice-2026-min/)
-
----
-
 ### Shannon Lucid’s Record-Setting Mission Aboard Mir
 **Fonte:** Nasa News
 
@@ -10998,15 +10962,6 @@ APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissio
 
 ---
 
-### OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/)
-
----
-
 ### Hubble Studies Galaxy Similar to Milky Way
 **Fonte:** Nasa News
 
@@ -11040,6 +10995,96 @@ Low-angle sunlight illuminated the highest peaks while the surrounding valleys f
 NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency&#8217;s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company&#8217;s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a...
 
 🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/)
+
+---
+
+### Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit
+**Fonte:** Space News
+
+...
+
+🔗 [Link da Notícia](https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/)
+
+---
+
+### What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists
+**Fonte:** Space News
+
+...
+
+🔗 [Link da Notícia](https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/)
+
+---
+
+### Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering
+**Fonte:** Space News
+
+...
+
+🔗 [Link da Notícia](https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/)
+
+---
+
+### APOD: 2026 December 2 – The Curious Case of Abell 35
+**Fonte:** Nasa News
+
+APOD Science APOD APOD: 2026 December 2 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Curious [&#8230;]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/)
+
+---
+
+### Shades of Autumn and Winter in Japan
+**Fonte:** Nasa News
+
+Early-season snowfall topped mountains whose slopes were still tinged with fall color....
+
+🔗 [Link da Notícia](https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/)
+
+---
+
+### NASA Launches Foundation Model to Support Medical Research
+**Fonte:** Nasa News
+
+Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth....
+
+🔗 [Link da Notícia](https://science.nasa.gov/science-research/biological-foundation-model-open-source/)
+
+---
+
+### What’s Up: December 2026 Skywatching Tips from NASA
+**Fonte:** Nasa News
+
+A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraft bound for Jupiter swings by Earth, one of the year’s best meteor showers lights up the night, and a supermoon closes […]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/)
+
+---
+
+### Hubble Spots Sea of Stars
+**Fonte:** Nasa News
+
+An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA&#8217;s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. These Hubble observations [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/)
+
+---
+
+### APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact
+**Fonte:** Nasa News
+
+APOD Science APOD APOD: 2026 December 1 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Asteroids Didymos [&#8230;]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/)
+
+---
+
+### Nor’easter Churns Atlantic Waters
+**Fonte:** Nasa News
+
+Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm....
+
+🔗 [Link da Notícia](https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/)
 
 ---
 

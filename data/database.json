@@ -9242,6 +9242,71 @@
       "lead": "Quem são os novos gigantes da economia orbital? O relatório Icon Awards acaba de listar os 'unicórnios' espaciais que alcançaram avaliações bilionárias em 2026. Do lançamento à gestão de dados no vácuo, essas empresas estão atraindo capital recorde e redesenhando as regras de quem domina o espaço.",
       "category": "Movimentação de Mercado",
       "data_publicacao": "2026-11-30 21:54"
+    },
+    {
+      "title": "NASA Launches Foundation Model to Support Medical Research",
+      "link": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+      "description": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
+      "pub_date": "Tue, 01 Dec 2026 20:00:48 +0000",
+      "source": "Nasa News",
+      "data_coleta": "2026-12-02",
+      "tentativas": 0,
+      "status": "publicado",
+      "lead": "A NASA acaba de cruzar a fronteira entre a inteligência artificial e a biologia espacial com o lançamento do BridgeRNA. Este modelo de fundação em código aberto, treinado em dados biológicos complexos, promete revolucionar a medicina preventiva para astronautas e pode ser a chave para solucionar mistérios genéticos aqui na Terra. É a tecnologia de ponta garantindo que a vida humana prospere além da órbita terrestre.",
+      "category": "Inovação Técnica",
+      "data_publicacao": "2026-12-02 06:28"
+    },
+    {
+      "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
+      "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
+      "description": "<figure><img width=\"1024\" height=\"1024\" src=\"https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/TOLM-Logo-Vertical_Color-square.png?fit=1024%2C1024&amp;ssl=1\" class=\"attachment-rss-image-size size-rss-image-size wp-post-image\" alt=\"\" decoding=\"async\" fetchpriority=\"high\" srcset=\"https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/TOLM-Logo-Vertical_Color-square.png?w=1973&amp;ssl=1 1973w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/TOLM-Logo-Vertical_Color-square.png?resize=300%2C300&amp;ssl=1 300w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/TOLM-Logo-Vertical_Color-square.png?resize=1024%2C1024&amp;ssl=1 1024w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/TOLM-Logo-Vertical_Color-square.png?resize=150%2C150&amp;ssl=1 150w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/TOLM-Logo-Vertical_Color-square.png?resize=768%2C768&amp;ssl=1 768w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/TOLM-Logo-Vertical_Color-square.png?resize=1536%2C1536&amp;ssl=1 1536w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/TOLM-Logo-Vertical_Color-square.png?resize=1200%2C1200&amp;ssl=1 1200w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/TOLM-Logo-Vertical_Color-square.png?resize=800%2C800&amp;ssl=1 800w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/TOLM-Logo-Vertical_Color-square.png?resize=600%2C600&amp;ssl=1 600w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/TOLM-Logo-Vertical_Color-square.png?resize=400%2C400&amp;ssl=1 400w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/TOLM-Logo-Vertical_Color-square.png?resize=200%2C200&amp;ssl=1 200w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/TOLM-Logo-Vertical_Color-square.png?resize=780%2C780&amp;ssl=1 780w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/TOLM-Logo-Vertical_Color-square.png?resize=706%2C706&amp;ssl=1 706w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/TOLM-Logo-Vertical_Color-square.png?resize=100%2C100&amp;ssl=1 100w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/TOLM-Logo-Vertical_Color-square.png?fit=1024%2C1024&amp;ssl=1&amp;w=370 370w\" sizes=\"(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw\" /></figure>\n<p>TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO). [&#8230;]</p>\n<p>The post <a href=\"https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/\">Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit</a> appeared first on <a href=\"https://spacenews.com\">SpaceNews</a>.</p>\n",
+      "pub_date": "Wed, 02 Dec 2026 04:08:48 +0000",
+      "source": "Space News",
+      "data_coleta": "2026-12-02",
+      "tentativas": 0,
+      "status": "publicado",
+      "lead": "O futuro da conectividade global agora passa pelo vácuo do espaço. A Tyvak International confirmou o sucesso da missão LIDE, alcançando demonstrações estáveis de sinal 5G diretamente da órbita. O marco consolida uma nova era para as telecomunicações, provando que a internet de altíssima velocidade via satélite não é mais uma promessa, mas uma realidade comercial pronta para escalar.",
+      "category": "Mercado Espacial",
+      "data_publicacao": "2026-12-02 06:28"
+    },
+    {
+      "title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
+      "link": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/",
+      "description": "<figure><img width=\"734\" height=\"1024\" src=\"https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PROTEUS-Space-blk-large-scaled.png?fit=734%2C1024&amp;ssl=1\" class=\"attachment-rss-image-size size-rss-image-size wp-post-image\" alt=\"\" decoding=\"async\" srcset=\"https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PROTEUS-Space-blk-large-scaled.png?w=1836&amp;ssl=1 1836w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PROTEUS-Space-blk-large-scaled.png?resize=215%2C300&amp;ssl=1 215w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PROTEUS-Space-blk-large-scaled.png?resize=734%2C1024&amp;ssl=1 734w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PROTEUS-Space-blk-large-scaled.png?resize=768%2C1071&amp;ssl=1 768w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PROTEUS-Space-blk-large-scaled.png?resize=1101%2C1536&amp;ssl=1 1101w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PROTEUS-Space-blk-large-scaled.png?resize=1469%2C2048&amp;ssl=1 1469w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PROTEUS-Space-blk-large-scaled.png?resize=1200%2C1674&amp;ssl=1 1200w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PROTEUS-Space-blk-large-scaled.png?resize=2000%2C2789&amp;ssl=1 2000w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PROTEUS-Space-blk-large-scaled.png?resize=780%2C1088&amp;ssl=1 780w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PROTEUS-Space-blk-large-scaled.png?resize=400%2C558&amp;ssl=1 400w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PROTEUS-Space-blk-large-scaled.png?resize=706%2C985&amp;ssl=1 706w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PROTEUS-Space-blk-large-scaled.png?w=1560&amp;ssl=1 1560w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PROTEUS-Space-blk-large-scaled.png?fit=734%2C1024&amp;ssl=1&amp;w=370 370w\" sizes=\"(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw\" /></figure>\n<p>LOS ANGELES, Tuesday, Dec 1st, 2026 &#8211; Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation of rapid custom spacecraft engineering. Proteus [&#8230;]</p>\n<p>The post <a href=\"https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/\">Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering</a> appeared first on <a href=\"https://spacenews.com\">SpaceNews</a>.</p>\n",
+      "pub_date": "Tue, 01 Dec 2026 11:00:00 +0000",
+      "source": "Space News",
+      "data_coleta": "2026-12-02",
+      "tentativas": 0,
+      "status": "publicado",
+      "lead": "A gigante Lockheed Martin sinalizou para onde o mercado está soprando ao investir pesado na startup Proteus Space. O foco? Engenharia autônoma impulsionada por IA. Essa movimentação estratégica visa automatizar o design de satélites complexos, reduzindo meses de trabalho em semanas e provando que, na nova corrida espacial, a velocidade de desenvolvimento é o ativo mais valioso de todos.",
+      "category": "Mercado Espacial",
+      "data_publicacao": "2026-12-02 06:28"
+    },
+    {
+      "title": "NASA, SpaceX studying how to prevent future upper stage lunar collisions",
+      "link": "https://spacenews.com/nasa-spacex-studying-how-to-prevent-future-upper-stage-lunar-collisions/",
+      "description": "<figure><img width=\"1024\" height=\"682\" src=\"https://i0.wp.com/spacenews.com/wp-content/uploads/2025/01/f9-fireflyispace.jpg?fit=1024%2C682&amp;ssl=1\" class=\"attachment-rss-image-size size-rss-image-size wp-post-image\" alt=\"F9 launch Firefly ispace\" decoding=\"async\" srcset=\"https://i0.wp.com/spacenews.com/wp-content/uploads/2025/01/f9-fireflyispace.jpg?w=2000&amp;ssl=1 2000w, https://i0.wp.com/spacenews.com/wp-content/uploads/2025/01/f9-fireflyispace.jpg?resize=300%2C200&amp;ssl=1 300w, https://i0.wp.com/spacenews.com/wp-content/uploads/2025/01/f9-fireflyispace.jpg?resize=1024%2C682&amp;ssl=1 1024w, https://i0.wp.com/spacenews.com/wp-content/uploads/2025/01/f9-fireflyispace.jpg?resize=768%2C512&amp;ssl=1 768w, https://i0.wp.com/spacenews.com/wp-content/uploads/2025/01/f9-fireflyispace.jpg?resize=1536%2C1024&amp;ssl=1 1536w, https://i0.wp.com/spacenews.com/wp-content/uploads/2025/01/f9-fireflyispace.jpg?resize=1200%2C800&amp;ssl=1 1200w, https://i0.wp.com/spacenews.com/wp-content/uploads/2025/01/f9-fireflyispace.jpg?resize=1568%2C1045&amp;ssl=1 1568w, https://i0.wp.com/spacenews.com/wp-content/uploads/2025/01/f9-fireflyispace.jpg?resize=400%2C267&amp;ssl=1 400w, https://i0.wp.com/spacenews.com/wp-content/uploads/2025/01/f9-fireflyispace.jpg?resize=706%2C471&amp;ssl=1 706w, https://i0.wp.com/spacenews.com/wp-content/uploads/2025/01/f9-fireflyispace.jpg?fit=1024%2C682&amp;ssl=1&amp;w=370 370w\" sizes=\"(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw\" /></figure>\n<p>With a Falcon 9 upper stage set to hit the moon this week, SpaceX says it is working with NASA on ways to prevent similar collisions in the future.</p>\n<p>The post <a href=\"https://spacenews.com/nasa-spacex-studying-how-to-prevent-future-upper-stage-lunar-collisions/\">NASA, SpaceX studying how to prevent future upper stage lunar collisions</a> appeared first on <a href=\"https://spacenews.com\">SpaceNews</a>.</p>\n",
+      "pub_date": "Tue, 04 Aug 2026 02:03:57 +0000",
+      "source": "Space News",
+      "data_coleta": "2026-08-04",
+      "tentativas": 0,
+      "status": "publicado",
+      "lead": "Com o aumento do tráfego lunar, o espaço ao redor do nosso satélite natural começou a ficar perigoso. Em uma colaboração técnica inédita, NASA e SpaceX estão desenvolvendo protocolos para evitar que estágios de foguetes colidam com a Lua. É o nascimento do primeiro sistema de controle de tráfego cislunar da história, um passo vital para a segurança das futuras bases habitadas.",
+      "category": "Inovação Técnica",
+      "data_publicacao": "2026-12-02 06:28"
+    },
+    {
+      "title": "NASA, USDA Sign Agreement Advancing Earth Science, Agriculture  ",
+      "link": "https://www.nasa.gov/news-release/nasa-usda-sign-agreement-advancing-earth-science-agriculture/",
+      "description": "NASA and the U.S. Department of Agriculture (USDA) have signed a Memorandum of Understanding expanding cooperation in Earth observation, geospatial analytics, and advanced data technologies, supporting USDA’s data modernization plan for United States agriculture. “NASA develops some of the most advanced sensing, computing, and analytical capabilities in the world, and we should put those tools [&#8230;]",
+      "pub_date": "Mon, 26 Oct 2026 13:54:25 +0000",
+      "source": "Nasa News",
+      "data_coleta": "2026-10-26",
+      "tentativas": 0,
+      "status": "publicado",
+      "lead": "A ciência espacial está prestes a transformar a mesa do jantar. A NASA e o Departamento de Agricultura dos EUA assinaram um pacto para integrar dados de satélites de última geração e analytics geoespacial à produção de alimentos. O objetivo é modernizar a agricultura global, usando a visão privilegiada do espaço para combater a insegurança alimentar e otimizar colheitas em um planeta em constante mudança.",
+      "category": "Ciência",
+      "data_publicacao": "2026-12-02 06:28"
     }
   ]
 }
