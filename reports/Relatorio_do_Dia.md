@@ -1,56 +1,56 @@
-# 🚀 Relatório da Agência Espacial - 02/12/2026 06:28
+# 🚀 Relatório da Agência Espacial - 03/12/2026 10:56
 
 Aqui estão as 5 notícias selecionadas para o seu roteiro de hoje:
 
 ---
 
-## 1. NASA Launches Foundation Model to Support Medical Research
-**Fonte:** Nasa News | **Categoria:** Inovação Técnica
-
-> 🎙️ **LEAD PARA O NARRADOR:**
-> A NASA acaba de cruzar a fronteira entre a inteligência artificial e a biologia espacial com o lançamento do BridgeRNA. Este modelo de fundação em código aberto, treinado em dados biológicos complexos, promete revolucionar a medicina preventiva para astronautas e pode ser a chave para solucionar mistérios genéticos aqui na Terra. É a tecnologia de ponta garantindo que a vida humana prospere além da órbita terrestre.
-
-🔗 [Ler notícia completa](https://science.nasa.gov/science-research/biological-foundation-model-open-source/)
-
----
-
-## 2. Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit
-**Fonte:** Space News | **Categoria:** Mercado Espacial
-
-> 🎙️ **LEAD PARA O NARRADOR:**
-> O futuro da conectividade global agora passa pelo vácuo do espaço. A Tyvak International confirmou o sucesso da missão LIDE, alcançando demonstrações estáveis de sinal 5G diretamente da órbita. O marco consolida uma nova era para as telecomunicações, provando que a internet de altíssima velocidade via satélite não é mais uma promessa, mas uma realidade comercial pronta para escalar.
-
-🔗 [Ler notícia completa](https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/)
-
----
-
-## 3. Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering
-**Fonte:** Space News | **Categoria:** Mercado Espacial
-
-> 🎙️ **LEAD PARA O NARRADOR:**
-> A gigante Lockheed Martin sinalizou para onde o mercado está soprando ao investir pesado na startup Proteus Space. O foco? Engenharia autônoma impulsionada por IA. Essa movimentação estratégica visa automatizar o design de satélites complexos, reduzindo meses de trabalho em semanas e provando que, na nova corrida espacial, a velocidade de desenvolvimento é o ativo mais valioso de todos.
-
-🔗 [Ler notícia completa](https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/)
-
----
-
-## 4. NASA, SpaceX studying how to prevent future upper stage lunar collisions
-**Fonte:** Space News | **Categoria:** Inovação Técnica
-
-> 🎙️ **LEAD PARA O NARRADOR:**
-> Com o aumento do tráfego lunar, o espaço ao redor do nosso satélite natural começou a ficar perigoso. Em uma colaboração técnica inédita, NASA e SpaceX estão desenvolvendo protocolos para evitar que estágios de foguetes colidam com a Lua. É o nascimento do primeiro sistema de controle de tráfego cislunar da história, um passo vital para a segurança das futuras bases habitadas.
-
-🔗 [Ler notícia completa](https://spacenews.com/nasa-spacex-studying-how-to-prevent-future-upper-stage-lunar-collisions/)
-
----
-
-## 5. NASA, USDA Sign Agreement Advancing Earth Science, Agriculture  
+## 1. Roman Commissioning
 **Fonte:** Nasa News | **Categoria:** Ciência
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A ciência espacial está prestes a transformar a mesa do jantar. A NASA e o Departamento de Agricultura dos EUA assinaram um pacto para integrar dados de satélites de última geração e analytics geoespacial à produção de alimentos. O objetivo é modernizar a agricultura global, usando a visão privilegiada do espaço para combater a insegurança alimentar e otimizar colheitas em um planeta em constante mudança.
+> A próxima grande era da astronomia acaba de cruzar uma fronteira invisível. O Telescópio Espacial Nancy Grace Roman iniciou oficialmente sua fase de comissionamento no ponto Lagrange L2. Este gigante da NASA está agora calibrando seus sistemas para realizar o mapeamento mais rápido e profundo do cosmos já tentado, prometendo respostas definitivas sobre a energia escura e a evolução das galáxias.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/news-release/nasa-usda-sign-agreement-advancing-earth-science-agriculture/)
+🔗 [Ler notícia completa](https://science.nasa.gov/missions/roman-space-telescope/roman-commissioning/)
+
+---
+
+## 2. International Sea Level Satellite Observes El Niño Precursor
+**Fonte:** Nasa News | **Categoria:** Inovação Técnica
+
+> 🎙️ **LEAD PARA O NARRADOR:**
+> O clima da Terra está sob vigilância máxima e os sinais são claros. O satélite internacional Sentinel-6 Michael Freilich detectou precursores definitivos de um novo El Niño, mapeando ondas de calor massivas atravessando o Pacífico. É a tecnologia espacial de alta precisão funcionando como um sistema de alerta precoce vital para a economia e a segurança global diante das mudanças climáticas.
+
+🔗 [Ler notícia completa](https://science.nasa.gov/photojournal/international-sea-level-satellite-observes-el-nino-precursor/)
+
+---
+
+## 3. NASA Robotic Tech Demo Will Advance Prototype Gamma-Ray Detectors
+**Fonte:** Nasa News | **Categoria:** Inovação Técnica
+
+> 🎙️ **LEAD PARA O NARRADOR:**
+> A robótica espacial acaba de ganhar um novo par de olhos para o invisível. A NASA validou um novo protótipo de detectores de raios gama que será integrado a braços robóticos em missões futuras. Essa inovação técnica permite que máquinas identifiquem perigos de radiação e analisem a composição de asteroides com uma precisão sem precedentes, fundamental para a mineração espacial e proteção de astronautas.
+
+🔗 [Ler notícia completa](https://science.nasa.gov/missions/tech-demonstration/nasa-robotic-tech-demo-will-advance-prototype-gamma-ray-detectors/)
+
+---
+
+## 4. Blue Origin outlines plans for second Cape Canaveral launch pad
+**Fonte:** Space News | **Categoria:** Negócios
+
+> 🎙️ **LEAD PARA O NARRADOR:**
+> A Blue Origin está redesenhando o mapa de poder no Cabo Canaveral. A empresa de Jeff Bezos anunciou a expansão para uma segunda plataforma de lançamento para o foguete New Glenn, sinalizando uma aposta massiva no aumento da cadência de voos pesados. Essa movimentação de mercado coloca pressão direta sobre os concorrentes e acelera a infraestrutura necessária para a nova economia cislunar.
+
+🔗 [Ler notícia completa](https://spacenews.com/blue-origin-outlines-plans-for-second-cape-canaveral-launch-pad/)
+
+---
+
+## 5. The Growing Crescent of Mars as NASA’s Psyche Mission Approaches
+**Fonte:** Nasa News | **Categoria:** Ciência
+
+> 🎙️ **LEAD PARA O NARRADOR:**
+> O deserto metálico do espaço profundo está ficando mais nítido. A missão Psyche enviou dados e imagens cruciais enquanto realizava uma assistência gravitacional em Marte, um teste de fogo para seus sistemas de navegação autônoma. O sucesso dessa manobra técnica não apenas garante o trajeto da sonda, mas valida novas métricas de propulsão solar-elétrica que são o futuro das viagens de longa distância no sistema solar.
+
+🔗 [Ler notícia completa](https://science.nasa.gov/photojournal/the-growing-crescent-of-mars-as-nasas-psyche-mission-approaches/)
 
 ---
 

@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 02/12/2026 06:28
+# 📥 Balde de Notícias Brutas - 03/12/2026 10:55
 
-Atualmente existem **1231** notícias aguardando a curadoria do Editor.
+Atualmente existem **1236** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -5400,15 +5400,6 @@ APOD Science APOD APOD: 2026 August 1 – Buck… Today’s APOD Archive Submiss
 
 ---
 
-### NASA, SpaceX studying how to prevent future upper stage lunar collisions
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/nasa-spacex-studying-how-to-prevent-future-upper-stage-lunar-collisions/)
-
----
-
 ### Louisiana Students Loft Payloads from NASA Balloon Facility in Texas
 **Fonte:** Nasa News
 
@@ -9540,15 +9531,6 @@ APOD Science APOD APOD: 2026 October 25 – Dark… Today’s APOD Archive Submi
 
 ---
 
-### NASA, USDA Sign Agreement Advancing Earth Science, Agriculture  
-**Fonte:** Nasa News
-
-NASA and the U.S. Department of Agriculture (USDA) have signed a Memorandum of Understanding expanding cooperation in Earth observation, geospatial analytics, and advanced data technologies, supporting USDA’s data modernization plan for United States agriculture. “NASA develops some of the most advanced sensing, computing, and analytical capabilities in the world, and we should put those tools [&#...
-
-🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-usda-sign-agreement-advancing-earth-science-agriculture/)
-
----
-
 ### 2026 October 26 – M42: The Great Nebula in Orion
 **Fonte:** Nasa News
 
@@ -10998,30 +10980,12 @@ NASA is sending more science investigations, technology demonstrations, and crew
 
 ---
 
-### Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/)
-
----
-
 ### What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists
 **Fonte:** Space News
 
 ...
 
 🔗 [Link da Notícia](https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/)
-
----
-
-### Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/)
 
 ---
 
@@ -11040,15 +11004,6 @@ APOD Science APOD APOD: 2026 December 2 – The… Today’s APOD Archive Submis
 Early-season snowfall topped mountains whose slopes were still tinged with fall color....
 
 🔗 [Link da Notícia](https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/)
-
----
-
-### NASA Launches Foundation Model to Support Medical Research
-**Fonte:** Nasa News
-
-Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth....
-
-🔗 [Link da Notícia](https://science.nasa.gov/science-research/biological-foundation-model-open-source/)
 
 ---
 
@@ -11085,6 +11040,96 @@ APOD Science APOD APOD: 2026 December 1 –… Today’s APOD Archive Submission
 Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm....
 
 🔗 [Link da Notícia](https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/)
+
+---
+
+### Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy
+**Fonte:** Space News
+
+...
+
+🔗 [Link da Notícia](https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/)
+
+---
+
+### Basalt Space: Why we’re here.
+**Fonte:** Space News
+
+...
+
+🔗 [Link da Notícia](https://spacenews.com/basalt-space-why-were-here/)
+
+---
+
+### Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science
+**Fonte:** Nasa News
+
+Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American colleagues will celebrate Thanksgiving, a chance to stop, relax with friends and family, and to give thanks for the year so far. The MSL team certainly […]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/)
+
+---
+
+### Curiosity Blog, Sols 5077-5083: Investigating the Layers
+**Fonte:** Nasa News
+
+Written by Amelie Roberts, Research Scientist at Johns Hopkins University  Earth planning date: Friday, Nov. 19, 2026 This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully striped buttes towering hundreds of meters above the rover. Our observations included a 360-degree Mastcam panorama providing broader context of the buttes […]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/)
+
+---
+
+### APOD: 2026 December 3 – The Dragon’s Egg
+**Fonte:** Nasa News
+
+APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Dragon&#8217;s [&#8230;]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/)
+
+---
+
+### America’s First Homestead Claim
+**Fonte:** Nasa News
+
+The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862....
+
+🔗 [Link da Notícia](https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/)
+
+---
+
+### Expedition 74 Crew Reflects on Mission, Honors Teams on Earth 
+**Fonte:** Nasa News
+
+On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and successful mission.&#160;&#160; The evening began with remarks from [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/)
+
+---
+
+### Approach Above Africa
+**Fonte:** Nasa News
+
+In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Space Station above the sand dunes, rocky plateaus, and isolated bedrock hills of Algeria&#8217;s Saoura Valley. The spacecraft docked autonomously at 7:08 a.m. EST Thursday. Get updates on space station activity, including [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/image-article/approach-above-africa/)
+
+---
+
+### NASA Data Captures El Niño’s Kelvin Waves Off California Coastline
+**Fonte:** Nasa News
+
+El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), increasing the likelihood of high-tide flooding. That Kelvin wave can be seen crawling up the coastline in [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/)
+
+---
+
+### NASA Town Hall Schedule at AGU Fall Meeting
+**Fonte:** Nasa News
+
+American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science &#038; Roman Telescope First Look ObservationsNASA Administrator Jared Issacman [NASA HQ]158 – South MC12:15 PMMeeting Next-Generation Landsat Science Needs: The Sustainable Land Imaging (SLI) Commercial Transition InitiativeNina Pahlevan [NASAS HQ] Christopher Neigh [GSFC]2007 – Wes...
+
+🔗 [Link da Notícia](https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/)
 
 ---
 
