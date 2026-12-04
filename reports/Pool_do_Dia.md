@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 03/12/2026 10:55
+# 📥 Balde de Notícias Brutas - 04/12/2026 17:40
 
-Atualmente existem **1236** notícias aguardando a curadoria do Editor.
+Atualmente existem **1243** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -2203,15 +2203,6 @@ By Susanne P. Schwenzer, Professor of Planetary Mineralogy at The Open Universit
 
 ---
 
-### International Sea Level Satellite Observes El Niño Precursor
-**Fonte:** Nasa News
-
-Description Sea level height data from the international Sentinel-6 Michael Freilich satellite collected from March to May 2026 show higher, warmer water moving from the western Pacific Ocean to just off the coast of Colombia, Ecuador, and Peru. This phenomenon is known as a warm Kelvin wave, signified in this animation of the data by […]...
-
-🔗 [Link da Notícia](https://science.nasa.gov/photojournal/international-sea-level-satellite-observes-el-nino-precursor/)
-
----
-
 ### Journey to the Center of the Virgo Cluster
 **Fonte:** Nasa News
 
@@ -2686,15 +2677,6 @@ NASA is introducing a new funding opportunity to accelerate academic research an
 Listen to this audio excerpt from Elkin Norena, resident management officer, NASA&#8217;s Space Launch System Program: NASA’s Elkin Norena has helped the agency launch more than a dozen space shuttle missions – that’s more than a dozen crews to low Earth orbit and more than a dozen historic missions. They were missions that helped build [&#8230;]...
 
 🔗 [Link da Notícia](https://www.nasa.gov/missions/artemis/i-am-artemis/i-am-artemis-elkin-norena/)
-
----
-
-### NASA Robotic Tech Demo Will Advance Prototype Gamma-Ray Detectors
-**Fonte:** Nasa News
-
-A new type of gamma-ray sensor developed by NASA will take part in a robotic arm demonstration on the agency’s upcoming Fly Foundational Robots mission....
-
-🔗 [Link da Notícia](https://science.nasa.gov/missions/tech-demonstration/nasa-robotic-tech-demo-will-advance-prototype-gamma-ray-detectors/)
 
 ---
 
@@ -4572,15 +4554,6 @@ The Republic of Serbia signed the Artemis Accords Thursday during a ceremony hos
 
 ---
 
-### The Growing Crescent of Mars as NASA’s Psyche Mission Approaches
-**Fonte:** Nasa News
-
-Description This composite of images taken by NASA’s Psyche mission shows the crescent of Mars grow as the spacecraft approached the planet for a gravity assist from May 2 to May 15, 2026. The series begins with the smallest crescent at the center of the of the image as Mars is farthest from the spacecraft, and progressively […]...
-
-🔗 [Link da Notícia](https://science.nasa.gov/photojournal/the-growing-crescent-of-mars-as-nasas-psyche-mission-approaches/)
-
----
-
 ### Establishing a VTE Risk Score for Astronauts Algorithm
 **Fonte:** Nasa News
 
@@ -6246,15 +6219,6 @@ From the International Space Station, astronauts photographed Mount Hood and Mou
 
 ---
 
-### Blue Origin outlines plans for second Cape Canaveral launch pad
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/blue-origin-outlines-plans-for-second-cape-canaveral-launch-pad/)
-
----
-
 ### APOD: 2026 August 15 – Bright Perseids from Sweden
 **Fonte:** Nasa News
 
@@ -7134,15 +7098,6 @@ The meandering Congaree River sustains towering forest ecosystems and fashions o
 ...
 
 🔗 [Link da Notícia](https://spacenews.com/speed-to-field-starts-below-the-prime/)
-
----
-
-### Roman Commissioning
-**Fonte:** Nasa News
-
-Where is Roman? Roman is making its three-month journey from Earth to Sun-Earth Lagrange Point 2, or L2. Along the way, Roman is undergoing a process called commissioning, where systems are turned on, adjusted, calibrated, and prepared for science operations. Commissioning is the time for scientists and engineers to make sure that Roman is performing […]...
-
-🔗 [Link da Notícia](https://science.nasa.gov/missions/roman-space-telescope/roman-commissioning/)
 
 ---
 
@@ -11130,6 +11085,114 @@ El Niño’s impacts were on full display in Southern California coastal cities 
 American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science &#038; Roman Telescope First Look ObservationsNASA Administrator Jared Issacman [NASA HQ]158 – South MC12:15 PMMeeting Next-Generation Landsat Science Needs: The Sustainable Land Imaging (SLI) Commercial Transition InitiativeNina Pahlevan [NASAS HQ] Christopher Neigh [GSFC]2007 – Wes...
 
 🔗 [Link da Notícia](https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/)
+
+---
+
+### Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware
+**Fonte:** Space News
+
+...
+
+🔗 [Link da Notícia](https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/)
+
+---
+
+### The threats to space and the space industry in 2027
+**Fonte:** Space News
+
+...
+
+🔗 [Link da Notícia](https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/)
+
+---
+
+### Artemis III Crew Inspects Orion
+**Fonte:** Nasa News
+
+In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/)
+
+---
+
+### NASA, Italy to Provide Update on Moon Base Plans
+**Fonte:** Nasa News
+
+NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/)
+
+---
+
+### NASA Volunteers Tracked Artemis II, Could Help Future Missions
+**Fonte:** Nasa News
+
+As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/)
+
+---
+
+### APOD: 2026 December 4 – Northern Mercury from BepiColombo
+**Fonte:** Nasa News
+
+APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Northern Mercury from [&#8230;]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/)
+
+---
+
+### Major Storm Soaks Southern California
+**Fonte:** Nasa News
+
+A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions....
+
+🔗 [Link da Notícia](https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/)
+
+---
+
+### NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years
+**Fonte:** Nasa News
+
+Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/)
+
+---
+
+### Pixels & Parcels – Managing New Mexico’s Water with Landsat
+**Fonte:** Nasa News
+
+When water is scarce, knowing exactly how it’s been used can make all the difference....
+
+🔗 [Link da Notícia](https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/)
+
+---
+
+### First Portion of NASA Hybrid Jet Engine Project Yields Successes
+**Fonte:** Nasa News
+
+For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launched roughly five years [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/)
+
+---
+
+### I Am Artemis: Patricia Ortiz
+**Fonte:** Nasa News
+
+When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmospheric entry, helping improve astronaut safety for future missions. Ortiz is acting chief of Space Projects and Partnerships at NASA’s Armstrong Flight [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/)
+
+---
+
+### Astronaut Installs IROSA
+**Fonte:** Nasa News
+
+NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. 5. 2026, photo. This final IROSA, in conjunction with seven others, increases the orbital lab&#8217;s available power for research and operations by more than 160kW. Image credit: CSA/Joshua Kutryk...
+
+🔗 [Link da Notícia](https://www.nasa.gov/image-article/astronaut-installs-irosa/)
 
 ---
 
