@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 04/12/2026 17:40
+# 📥 Balde de Notícias Brutas - 05/12/2026 17:41
 
-Atualmente existem **1243** notícias aguardando a curadoria do Editor.
+Atualmente existem **1240** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -3076,15 +3076,6 @@ Looking somewhat like a swarm of bees returning to their hive, this NASA&#160;Hu
 
 ---
 
-### Chinese startup Spark Space tests engine, raises funds for electric-pump rocket
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/chinese-startup-spark-space-tests-engine-raises-funds-for-electric-pump-rocket/)
-
----
-
 ### A legacy to help solve the space workforce pipeline
 **Fonte:** Space News
 
@@ -5946,15 +5937,6 @@ Western Iceland and northern Spain are among the few Northern Hemisphere locatio
 This article is&#160;for students grades 5-8. The Nancy Grace Roman Space Telescope is NASA’s newest astrophysics observatory. The telescope will scan large sections of space. Roman will help astronomers answer questions about dark energy, dark matter, exoplanets, and more. ______________________________________________________________________ Words to Know Astrophysics: a branch of space science ...
 
 🔗 [Link da Notícia](https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-the-nancy-grace-roman-space-telescope-grades-5-8/)
-
----
-
-### Lion Nebula Roars in Webb’s Sights
-**Fonte:** Nasa News
-
-Observing across the starry “plains” of space, NASA’s James Webb Space Telescope has taken new images of NGC 2392, nicknamed the Lion Nebula. The nebula&#8217;s &#8220;mane&#8221; is clear and detailed in this image released on Aug. 10, 2026, due to Webb&#8217;s high-resolution imaging. See more images of the Lion Nebula from Webb. Image: NASA, ESA, [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/image-article/lion-nebula-roars-in-webbs-sights/)
 
 ---
 
@@ -11115,15 +11097,6 @@ In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Ru
 
 ---
 
-### NASA, Italy to Provide Update on Moon Base Plans
-**Fonte:** Nasa News
-
-NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/)
-
----
-
 ### NASA Volunteers Tracked Artemis II, Could Help Future Missions
 **Fonte:** Nasa News
 
@@ -11169,15 +11142,6 @@ When water is scarce, knowing exactly how it’s been used can make all the diff
 
 ---
 
-### First Portion of NASA Hybrid Jet Engine Project Yields Successes
-**Fonte:** Nasa News
-
-For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launched roughly five years [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/)
-
----
-
 ### I Am Artemis: Patricia Ortiz
 **Fonte:** Nasa News
 
@@ -11187,12 +11151,21 @@ When the Orion capsule reentered Earth’s atmosphere during the historic Artemi
 
 ---
 
-### Astronaut Installs IROSA
+### APOD: 2026 December 5 – MESSENGER’s First Day
 **Fonte:** Nasa News
 
-NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. 5. 2026, photo. This final IROSA, in conjunction with seven others, increases the orbital lab&#8217;s available power for research and operations by more than 160kW. Image credit: CSA/Joshua Kutryk...
+APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. MESSENGER&#8217;s First Day [&#8230;]...
 
-🔗 [Link da Notícia](https://www.nasa.gov/image-article/astronaut-installs-irosa/)
+🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/)
+
+---
+
+### Sols 5091-5096: The Little Camera That Could
+**Fonte:** Nasa News
+
+Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the […]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/)
 
 ---
 

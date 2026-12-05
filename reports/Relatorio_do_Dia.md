@@ -1,56 +1,56 @@
-# 🚀 Relatório da Agência Espacial - 04/12/2026 17:40
+# 🚀 Relatório da Agência Espacial - 05/12/2026 17:42
 
 Aqui estão as 5 notícias selecionadas para o seu roteiro de hoje:
 
 ---
 
-## 1. First Portion of NASA Hybrid Jet Engine Project Yields Successes
+## 1. NASA’s Neo Surveyor Sunshade
 **Fonte:** Nasa News | **Categoria:** Inovação Técnica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> O futuro da aviação acaba de ganhar um impulso elétrico. A NASA concluiu com sucesso a primeira etapa dos testes de um motor a jato híbrido inédito. Essa tecnologia, que une combustão e eletricidade, promete uma eficiência energética sem precedentes e marca o início de uma nova era para os voos comerciais.
+> A defesa do nosso planeta acaba de ganhar um escudo de peso: a NASA concluiu a inspeção do colossal protetor solar do telescópio NEO Surveyor. Com seis metros de altura, essa estrutura é projetada para manter o caçador de asteroides em temperaturas criogênicas, permitindo a detecção de objetos perigosos que o brilho do sol costuma ocultar. É a engenharia de ponta garantindo que a Terra não seja pega de surpresa.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/)
+🔗 [Ler notícia completa](https://www.nasa.gov/image-article/nasas-neo-surveyor-sunshade/)
 
 ---
 
-## 2. NASA, Italy to Provide Update on Moon Base Plans
-**Fonte:** Nasa News | **Categoria:** Mercado Espacial
+## 2. L3Harris delays missile business IPO to 2027 despite surging defense demand
+**Fonte:** Space News | **Categoria:** Mercado
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A diplomacia e a engenharia se uniram para fixar a bandeira humana na Lua. A NASA e o governo da Itália anunciaram avanços críticos no plano da Base Lunar, detalhando como a infraestrutura de habitação será construída para garantir que os astronautas da missão Artemis não apenas visitem, mas permaneçam no nosso satélite vizinho.
+> O setor de defesa espacial vive um paradoxo financeiro. A gigante L3Harris decidiu adiar o IPO de sua divisão de mísseis para 2027, mesmo com a demanda global por propulsão sólida atingindo níveis recordes. O movimento estratégico revela que, apesar do aquecimento do mercado, os gargalos na cadeia de suprimentos e a pressão por escala estão ditando o ritmo das grandes movimentações em Wall Street.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/)
+🔗 [Ler notícia completa](https://spacenews.com/l3harris-delays-missile-business-ipo-to-2027-despite-surging-defense-demand/)
 
 ---
 
-## 3. Chinese startup Spark Space tests engine, raises funds for electric-pump rocket
-**Fonte:** Space News | **Categoria:** Inovação Técnica
+## 3. NASA Data Captures El Niño’s Kelvin Waves Off California Coastline
+**Fonte:** Nasa News | **Categoria:** Ciência
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> Direto da China, uma inovação que desafia o mercado de lançamentos: a startup Spark Space testou com sucesso seu motor de foguete alimentado por bombas elétricas. Menos complexo que os sistemas tradicionais, esse avanço técnico sinaliza uma mudança radical na economia dos pequenos e médios lançadores espaciais.
+> Cientistas da NASA acabam de validar dados cruciais sobre a dinâmica dos oceanos: o satélite NISAR capturou as chamadas 'Ondas de Kelvin', pulsos térmicos que elevam o nível do mar em até 40 centímetros durante o El Niño. Essa descoberta é um divisor de águas para a previsão climática, permitindo antecipar inundações costeiras com uma precisão que nunca tivemos antes.
 
-🔗 [Ler notícia completa](https://spacenews.com/chinese-startup-spark-space-tests-engine-raises-funds-for-electric-pump-rocket/)
-
----
-
-## 4. Lion Nebula Roars in Webb’s Sights
-**Fonte:** Nasa News | **Categoria:** Descoberta Científica
-
-> 🎙️ **LEAD PARA O NARRADOR:**
-> Um mergulho profundo no rugido de uma estrela. O telescópio James Webb capturou imagens inéditas da Nebulosa do Leão, expondo jatos estelares e formações de gás com uma precisão que desafia as teorias atuais. É a ciência de ponta transformando dados em um mapa detalhado da criação do universo.
-
-🔗 [Ler notícia completa](https://www.nasa.gov/image-article/lion-nebula-roars-in-webbs-sights/)
+🔗 [Ler notícia completa](https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/)
 
 ---
 
-## 5. Astronaut Installs IROSA
+## 4. NASA Announces $1 Million to Students for Moon Base Challenge
 **Fonte:** Nasa News | **Categoria:** Inovação Técnica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> Energia total no laboratório mais caro do mundo! A conclusão da instalação dos inovadores painéis solares dobráveis IROSA na Estação Espacial Internacional representa um triunfo da manutenção orbital. Com 30% a mais de potência disponível, a estação agora tem fôlego renovado para mais décadas de pesquisa extrema.
+> A construção de uma presença humana na Lua acaba de ganhar um incentivo de um milhão de dólares. A NASA lançou o desafio 'Moon Base Student Challenge', convocando mentes brilhantes para projetar sistemas reais de geração de energia e extração de recursos no polo sul lunar. Não se trata apenas de competição, mas de terceirizar a inovação necessária para viabilizar a primeira colônia extraterrestre da humanidade.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/image-article/astronaut-installs-irosa/)
+🔗 [Ler notícia completa](https://www.nasa.gov/news-release/nasa-announces-1-million-to-students-for-moon-base-challenge/)
+
+---
+
+## 5. Skyroot prepares for first orbital launch attempt
+**Fonte:** Space News | **Categoria:** Mercado
+
+> 🎙️ **LEAD PARA O NARRADOR:**
+> A corrida espacial comercial ganha um novo e agressivo protagonista: a indiana Skyroot finaliza os preparativos para o primeiro lançamento orbital do foguete Vikram-1. O sucesso desta missão pode consolidar a Índia como o porto de saída mais econômico para constelações de satélites, desafiando diretamente o domínio das empresas americanas e europeias no mercado de cargas leves.
+
+🔗 [Ler notícia completa](https://spacenews.com/skyroot-prepares-for-first-orbital-launch-attempt/)
 
 ---
 
