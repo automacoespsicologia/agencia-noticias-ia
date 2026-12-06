@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 05/12/2026 17:41
+# 📥 Balde de Notícias Brutas - 06/12/2026 17:37
 
-Atualmente existem **1240** notícias aguardando a curadoria do Editor.
+Atualmente existem **1236** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -3951,15 +3951,6 @@ Using satellite data, researchers connected harmful algal blooms with warm water
 
 ---
 
-### Skyroot prepares for first orbital launch attempt
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/skyroot-prepares-for-first-orbital-launch-attempt/)
-
----
-
 ### D-Orbit signs launch-services contract with ArkEdge Space
 **Fonte:** Space News
 
@@ -5073,15 +5064,6 @@ Editor&#8217;s note: This media advisory was updated July 27, 2026 to reflect an
 Seaweed composing the Great Atlantic Sargassum Belt hit near-record levels in June 2026, with the Caribbean Sea and Gulf of America both reaching all-time highs....
 
 🔗 [Link da Notícia](https://science.nasa.gov/earth/earth-observatory/sizing-up-the-sargassum-belt/)
-
----
-
-### L3Harris delays missile business IPO to 2027 despite surging defense demand
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/l3harris-delays-missile-business-ipo-to-2027-despite-surging-defense-demand/)
 
 ---
 
@@ -9621,15 +9603,6 @@ The four volunteers who lived and worked in a simulated NASA Mars mission for mo
 
 ---
 
-### NASA’s Neo Surveyor Sunshade
-**Fonte:** Nasa News
-
-A technician inspects the large sunshade of NASA’s Near-Earth Object (NEO) Surveyor mission in this image released on Oct. 26, 2026. The sunshade structure, which stands 20 feet (6 meters) tall and measures 8 feet (2.4 meters) wide at its base, will keep the infrared space telescope cool as it searches for near-Earth asteroids and [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/image-article/nasas-neo-surveyor-sunshade/)
-
----
-
 ### Advice for optimizing the space industry with Laura Crabtree
 **Fonte:** Space News
 
@@ -10014,15 +9987,6 @@ APOD Science APOD APOD: 2026 November 7 –… Today’s APOD Archive Submission
 Supercomputing 2026 Join NASA in the Exhibit Hall (Booth #4038) for presentations by NASA experts. Full Tech Demo schedule below. TUESDAY, NOVEMBER 17 10:00 AMType-safe Templates in Fortran 2028Tom Clune10:30 AMType-safe Templates in Fortran 2028Tom Clune11:00 AM Type-safe Templates in Fortran 2028Tom Clune1:00PM Mixing and Matching and Multiple Versions, Oh My!Brad Richardson1:30 PMMixing and Mat...
 
 🔗 [Link da Notícia](https://science.nasa.gov/earth/supercomputing-tech-demo-schedule/)
-
----
-
-### NASA Announces $1 Million to Students for Moon Base Challenge
-**Fonte:** Nasa News
-
-On Sunday, NASA announced the opening of its $1 million Moon Base Student Challenge during a MAX POWER event at Kennedy Space Center Visitor Complex in Florida. As part of a Golden Age of Science, the competition invites student teams at U.S. high schools and post-secondary schools to contribute designs for the Moon Base. “We’re [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-announces-1-million-to-students-for-moon-base-challenge/)
 
 ---
 
@@ -11052,15 +11016,6 @@ In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about thr
 
 ---
 
-### NASA Data Captures El Niño’s Kelvin Waves Off California Coastline
-**Fonte:** Nasa News
-
-El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), increasing the likelihood of high-tide flooding. That Kelvin wave can be seen crawling up the coastline in [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/)
-
----
-
 ### NASA Town Hall Schedule at AGU Fall Meeting
 **Fonte:** Nasa News
 
@@ -11166,6 +11121,15 @@ APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submission
 Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the […]...
 
 🔗 [Link da Notícia](https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/)
+
+---
+
+### APOD: 2026 December 6: Parker: Sounds of the Solar Wind
+**Fonte:** Nasa News
+
+APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this [&#8230;]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/)
 
 ---
 
