@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 06/12/2026 17:37
+# 📥 Balde de Notícias Brutas - 07/12/2026 22:25
 
-Atualmente existem **1236** notícias aguardando a curadoria do Editor.
+Atualmente existem **1241** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -2842,15 +2842,6 @@ Celebrating&#160;its 90th&#160;anniversary&#160;this year,&#160;NASA’s Jet Pro
 
 ---
 
-### NASA’s Chandra Finds Unexpected Fireworks in Aftermath of Stellar Explosions
-**Fonte:** Nasa News
-
-The aftermath of a supernova, a stellar explosion, is usually a slowly fading cloud of hot gas. So when astronomers pointed NASA’s Chandra X-ray Observatory at the nearby galaxy Messier 83 (M83), they did not expect to find a population of supernova remnants, or the debris from these explosions, showing dramatic changes in their brightness. […]...
-
-🔗 [Link da Notícia](https://science.nasa.gov/missions/chandra/nasas-chandra-finds-unexpected-fireworks-in-aftermath-of-stellar-explosions/)
-
----
-
 ### NASA Astronauts to Answer Questions from New Jersey Students
 **Fonte:** Nasa News
 
@@ -3894,15 +3885,6 @@ Red, white, and blue stars glitter like a sparkler being waved on a dark night i
 ...
 
 🔗 [Link da Notícia](https://spacenews.com/centre-for-space-futures-novaspace-and-spacetech-gulf-sign-agreement-to-develop-global-space-capability-mapping-dashboard/)
-
----
-
-### NASA and Small Business Administration partner on funding key space technologies
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/nasa-and-small-business-administration-partner-on-funding-key-space-technologies/)
 
 ---
 
@@ -6396,15 +6378,6 @@ As NASA prepares to&#160;establish&#160;the&#160;Moon Base,&#160;advancing surfa
 NASA aircraft are sampling smoke lofted high into the atmosphere by one of the most formidable cloud types in the sky—towering, smoke-infused pyrocumulonimbus....
 
 🔗 [Link da Notícia](https://science.nasa.gov/earth/earth-observatory/chasing-fire-clouds-in-utah/)
-
----
-
-### Space nuclear programs face near- and long-term challenges
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/space-nuclear-programs-face-near-and-long-term-challenges/)
 
 ---
 
@@ -9297,15 +9270,6 @@ The powerful low-pressure system formed over the North Atlantic out of the remna
 
 ---
 
-### NASA Provides Progress Update on Moon Base Rovers
-**Fonte:** Nasa News
-
-As NASA works to build the Moon Base, crewed and robotic lunar rovers will play a crucial role during early development through technology demonstrations, astronaut transport, terrain mapping, scientific investigations, and resource prospecting. Data from these early missions will inform future mobility systems and infrastructure needed for astronauts to live and work on the Moon. [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/missions/moon-base/nasa-provides-progress-update-on-moon-base-rovers/)
-
----
-
 ### Webb Captures Stellar Jets
 **Fonte:** Nasa News
 
@@ -10314,15 +10278,6 @@ Ice near the summit of the Indonesian mountain peak has shrunk to scattered patc
 
 ---
 
-### Cosmo Bee to flight-test Honeybee Hall thruster with D-Orbit in 2027
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/cosmo-bee-to-flight-test-honeybee-hall-thruster-with-d-orbit-in-2027/)
-
----
-
 ### Curiosity Blog, Sols 5072-5076: The Return of the Polygons
 **Fonte:** Nasa News
 
@@ -11130,6 +11085,96 @@ Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning 
 APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this [&#8230;]...
 
 🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/)
+
+---
+
+### NASA Releases First Images From Nancy Grace Roman Space Telescope
+**Fonte:** Nasa News
+
+Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Geophysical Union Annual Meeting in San Francisco. “The [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/)
+
+---
+
+### NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth
+**Fonte:** Nasa News
+
+Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail....
+
+🔗 [Link da Notícia](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/)
+
+---
+
+### NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole
+**Fonte:** Nasa News
+
+A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets....
+
+🔗 [Link da Notícia](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/)
+
+---
+
+### NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster
+**Fonte:** Nasa News
+
+With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away....
+
+🔗 [Link da Notícia](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/)
+
+---
+
+### In Single New Image, NASA’s Roman Captures Galaxy in Flux
+**Fonte:** Nasa News
+
+On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image. ...
+
+🔗 [Link da Notícia](https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/)
+
+---
+
+### NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae 
+**Fonte:** Nasa News
+
+See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae....
+
+🔗 [Link da Notícia](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/)
+
+---
+
+### NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud
+**Fonte:** Nasa News
+
+The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation time to reveal its dense “bar” of stars in all its glory....
+
+🔗 [Link da Notícia](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/)
+
+---
+
+### NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex
+**Fonte:** Nasa News
+
+Explore this billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope, capturing a star-studded section of the Carina Nebula Complex. Roman assembled this high-resolution mini mosaic in just 9 hours....
+
+🔗 [Link da Notícia](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/)
+
+---
+
+### Satellites in the Thermosphere
+**Fonte:** Nasa News
+
+Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin, Wenbin Wang, Nikhil Rao, Michael Wiltberger, and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar flares and at least seven coronal mass ejections (CMEs) stormed toward Earth. Traveling at speeds up to 3 million mph, the CMEs bunched […]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/svs/satellites-in-the-thermosphere/)
+
+---
+
+### The Ionosphere and Thermosphere Respond to May 2024 Solar Storm
+**Fonte:** Nasa News
+
+Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin, Wenbin Wang, Nikhil Rao, Michael Wiltberger, and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar flares and at least seven coronal mass ejections (CMEs) stormed toward Earth. Traveling at speeds up to 3 million mph, the CMEs bunched […]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/svs/the-ionosphere-and-thermosphere-respond-to-may-2024-solar-storm/)
 
 ---
 
