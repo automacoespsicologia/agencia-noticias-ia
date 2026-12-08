@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 07/12/2026 22:25
+# 📥 Balde de Notícias Brutas - 08/12/2026 21:05
 
-Atualmente existem **1241** notícias aguardando a curadoria do Editor.
+Atualmente existem **1247** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -3681,15 +3681,6 @@ NASA&#8217;s Earth-observing satellites track an enormous range of phenomena: ho
 
 ---
 
-### NextSTEP-3 A: Lunar Enabling Technology
-**Fonte:** Nasa News
-
-Solicitation Number: 80GRC026R0008 May 19, 2026 – Synopsis issued June 29, 2026 – Draft BAA and Appendix A Issued &#124; News Release   NASA issued a draft Broad Agency Announcement under NextSTEP‑3, Appendix A, on June 29, 2026, to advance concepts that accelerate the technological readiness of critical systems for lunar surface and cislunar architecture.&#160; This solicitation seeks to close ke...
-
-🔗 [Link da Notícia](https://www.nasa.gov/directorates/stmd/nextstep-3-a-lunar-enabling-technology/)
-
----
-
 ### TechnoMile Recognized among Notable Vendors in Contract Lifecycle Management Platforms Landscape Report
 **Fonte:** Space News
 
@@ -6327,15 +6318,6 @@ By Susanne P. Schwenzer, Professor of Planetary Mineralogy at The Open Universit
 
 ---
 
-### NASA Selects Companies to Provide Payload Processing Services
-**Fonte:** Nasa News
-
-NASA has selected four companies to provide payload processing facilities under the Spacecraft Processing Operations Contract on‑ramp provision. The provision enables qualified providers to offer commercial payload processing services for agency missions launching from multiple locations where capabilities were not available at the time of the initial contract award. Contract awardees are: Through...
-
-🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-selects-companies-to-provide-payload-processing-services/)
-
----
-
 ### NASA Mission Studies Air Pollution Over Ethiopia
 **Fonte:** Nasa News
 
@@ -8142,15 +8124,6 @@ APOD Science APOD APOD: 2026 September 27 –… Today’s APOD Archive Submissi
 ...
 
 🔗 [Link da Notícia](https://spacenews.com/agile-space-industries-expands-leadership-structure-to-support-next-phase-of-growth/)
-
----
-
-### Meet NASA’s Artemis II Crew During Houston Public Event
-**Fonte:** Nasa News
-
-The four astronauts of NASA’s Artemis II mission will participate in an event hosted by industry and community partners at the University of Houston to discuss their mission around the Moon aboard the Orion spacecraft. It will be the first event in Houston for the public following their lunar mission earlier this year and marks [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/news-release/meet-nasas-artemis-ii-crew-during-houston-public-event/)
 
 ---
 
@@ -9999,15 +9972,6 @@ Thousands gathered over several days in early November to experience MAX POWER �
 
 ---
 
-### CHAPEA Mission 2 Crew Reflects After 378 Days on Simulated Mars 
-**Fonte:** Nasa News
-
-After 378 days without windows, the sounds of the outside world, or real-time calls with family and friends, four research volunteers stepped out of NASA’s Mars Dune Alpha habitat on Oct. 31, completing the agency’s second yearlong Mars surface simulation.&#160; Ross Elder, Ellen Ellis, James Spicer, and Matthew Montgomery&#160;entered the roughly 1,700-square-foot, 3D-printed habitat at [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/centers-and-facilities/johnson/chapea-mission-2-crew-reflects-after-378-days-on-simulated-mars/)
-
----
-
 ### APOD: 2026 November 9 – Rigel and the Witch Head Nebula
 **Fonte:** Nasa News
 
@@ -11088,15 +11052,6 @@ APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submi
 
 ---
 
-### NASA Releases First Images From Nancy Grace Roman Space Telescope
-**Fonte:** Nasa News
-
-Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Geophysical Union Annual Meeting in San Francisco. “The [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/)
-
----
-
 ### NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth
 **Fonte:** Nasa News
 
@@ -11175,6 +11130,105 @@ Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific
 Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific consulting by: Slava Merkin, Wenbin Wang, Nikhil Rao, Michael Wiltberger, and Katherine Garcia-Sage From May 7-11, 2024, multiple strong solar flares and at least seven coronal mass ejections (CMEs) stormed toward Earth. Traveling at speeds up to 3 million mph, the CMEs bunched […]...
 
 🔗 [Link da Notícia](https://science.nasa.gov/svs/the-ionosphere-and-thermosphere-respond-to-may-2024-solar-storm/)
+
+---
+
+### Craft Prospect builds the foundations of Smart, Secure, Space
+**Fonte:** Space News
+
+...
+
+🔗 [Link da Notícia](https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/)
+
+---
+
+### NASA Selects First Vendors for Space Weather Constellation
+**Fonte:** Nasa News
+
+The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission operators better protect our society from its harmful [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/)
+
+---
+
+### NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’
+**Fonte:** Nasa News
+
+Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Perseverance’s wheel tracks is visible at lower left. The panorama is composed of […]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/)
+
+---
+
+### NASA’s IMAP Reveals New Structures at Solar System’s Edge
+**Fonte:** Nasa News
+
+Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos. “The IMAP mission is giving […]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/)
+
+---
+
+### NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region
+**Fonte:** Nasa News
+
+Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi.” The composite was generated using 88 images taken by the rover’s Mastcam-Z instrument on Feb. 5, 2026, the 1,764th Martian day, or sol, of the mission. This is an enhanced-color version, which had its color bands processed to improve visual contrast […]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/)
+
+---
+
+### Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia
+**Fonte:** Nasa News
+
+Description NASA’s Perseverance Mars rover captured this close-up view of a rock target nicknamed “Mafotini” on Oct. 4, 2026, the 1,999th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s 7-foot-long […]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/)
+
+---
+
+### Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch
+**Fonte:** Nasa News
+
+Description NASA’s Perseverance Mars rover captured this close-up view of a rock abrasion patch nicknamed “Pumbe” on Oct. 17, 2026, the 2,011th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s […]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/)
+
+---
+
+### Technicians Prepare Electra-Lite Radio for NASA’s Perseverance
+**Fonte:** Nasa News
+
+Description Clean room technicians clean and inspect an Electra-Lite UHF radio transceiver on Dec. 6, 2018, during pre-launch preparations for NASA’s Perseverance Mars rover. Measuring about 8 by 5.2 by 4.3 inches (20.3 by 13.1 by 10.8 centimeters) and weighing about 6.6 pounds (3 kilograms), the compact gold-colored unit is one of two Electra-Lite radios […]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/)
+
+---
+
+### Perseverance Captures a Record-Breaking Drive
+**Fonte:** Nasa News
+
+Description NASA’s Perseverance Mars rover captured this movie showing the landscape where it set the record for greatest distance ever driven on another world. The rover reached a distance of 28.10 miles (45.22 kilometers) on Oct. 11, 2026, eclipsing the record of 28.06 miles (45.16 kilometers) set by NASA’s Opportunity rover, which explored Mars from […]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/)
+
+---
+
+### Curiosity’s Close-Up of the ‘Nazca’ Drill Hole
+**Fonte:** Nasa News
+
+Description NASA’s Curiosity Mars rover captured this close-up of the 49th successful hole it drilled on the Red Planet. The image of the hole and rock target, nicknamed “Nazca,” was captured Nov. 7, 2026, the 5,065th Martian day, or sol, of the mission. The rock surface includes crystal forms about the size of rolled oats […]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/)
+
+---
+
+### Curiosity’s Close-up of Crystal Forms on ‘Nazca’
+**Fonte:** Nasa News
+
+Description NASA’s Curiosity Mars rover captured this close-up look at bumpy crystal forms on a rock target nicknamed “Nazca” on Nov. 7, 2026, the 5,067th Martian day, or sol, of the mission. These crystal forms are not like the sparkling gemstones one sees in a cave on Earth. About the size of rolled oats or […]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/photojournal/curiositys-close-up-of-crystal-forms-on-nazca/)
 
 ---
 

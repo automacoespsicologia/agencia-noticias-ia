@@ -1,56 +1,56 @@
-# 🚀 Relatório da Agência Espacial - 07/12/2026 22:26
+# 🚀 Relatório da Agência Espacial - 08/12/2026 21:05
 
 Aqui estão as 5 notícias selecionadas para o seu roteiro de hoje:
 
 ---
 
-## 1. NASA Releases First Images From Nancy Grace Roman Space Telescope
+## 1. NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole
 **Fonte:** Nasa News | **Categoria:** Ciência
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> O universo como você nunca viu: a NASA acaba de revelar as primeiras imagens do Telescópio Espacial Nancy Grace Roman. Com uma visão panorâmica cem vezes maior que a do Hubble e resolução sem precedentes, essa nova joia da astrofísica provou sua tecnologia e está pronta para decifrar os mistérios da energia escura e dos exoplanetas.
+> O Telescópio Espacial Nancy Grace Roman acaba de abrir as cortinas para uma nova era da astronomia. A NASA revelou imagens inéditas e detalhadas do coração da Via Láctea, capturando o brilho de milhões de estrelas ao redor do buraco negro central. Este 'primeiro olhar' não é apenas uma foto, mas o início de uma missão que promete encontrar milhares de novos planetas e desvendar os mistérios da energia escura.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/)
+🔗 [Ler notícia completa](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/)
 
 ---
 
-## 2. CHAPEA Mission 2 Crew Reflects After 378 Days on Simulated Mars 
+## 2. NASA Selects First Vendors for Space Weather Constellation
+**Fonte:** Nasa News | **Categoria:** Negócios
+
+> 🎙️ **LEAD PARA O NARRADOR:**
+> A corrida pelo domínio da órbita baixa extrema deu um salto estratégico. A NASA selecionou a Rocket Lab e a Impulse Space para liderar a nova constelação de dinâmica geoespacial. O projeto, apelidado de Sword and Shield, marca uma movimentação crucial no mercado, transferindo para empresas privadas o monitoramento vital do clima espacial que protege as redes de comunicação e energia da Terra.
+
+🔗 [Ler notícia completa](https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/)
+
+---
+
+## 3. NASA’s IMAP Reveals New Structures at Solar System’s Edge
 **Fonte:** Nasa News | **Categoria:** Ciência
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> Mais de um ano em isolamento total: quatro voluntários da missão CHAPEA completaram 378 dias vivendo em um habitat que simula rigorosamente as condições de Marte. Sem janelas e com comunicação atrasada, a equipe entregou à NASA os dados definitivos sobre saúde e performance humana necessários para o salto real rumo ao Planeta Vermelho.
+> A fronteira final do nosso sistema solar está sendo redesenhada. Dados da missão IMAP revelaram estruturas nunca antes vistas na heliosfera, a bolha magnética que protege a Terra da radiação cósmica. Essa descoberta científica validada muda fundamentalmente nossa compreensão sobre como o Sol interage com o espaço interestelar e quais são os reais riscos para futuras viagens tripuladas a Marte.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/centers-and-facilities/johnson/chapea-mission-2-crew-reflects-after-378-days-on-simulated-mars/)
-
----
-
-## 3. Meet NASA’s Artemis II Crew During Houston Public Event
-**Fonte:** Nasa News | **Categoria:** Missões
-
-> 🎙️ **LEAD PARA O NARRADOR:**
-> A história foi escrita na órbita lunar e os heróis voltaram para contar como foi. A tripulação da Artemis II, a primeira missão tripulada a contornar a Lua em mais de meio século, participa de seu primeiro grande evento público para detalhar os desafios técnicos superados e como o sucesso da Orion pavimentou o caminho para o pouso no polo sul.
-
-🔗 [Ler notícia completa](https://www.nasa.gov/news-release/meet-nasas-artemis-ii-crew-during-houston-public-event/)
+🔗 [Ler notícia completa](https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/)
 
 ---
 
-## 4. NASA Selects Companies to Provide Payload Processing Services
-**Fonte:** Nasa News | **Categoria:** Mercado
+## 4. Perseverance Captures a Record-Breaking Drive
+**Fonte:** Nasa News | **Categoria:** Inovação Técnica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A logística espacial ganha uma nova musculatura comercial com a NASA selecionando quatro empresas para assumir o processamento de cargas úteis em múltiplos locais de lançamento. O contrato expande a infraestrutura privada necessária para sustentar a cadência acelerada de missões científicas e a crescente economia orbital.
+> O rover Perseverance acaba de cravar seu nome na história da engenharia robótica. Ao atingir a marca de 45,22 quilômetros percorridos na cratera Jezero, em Marte, ele estabeleceu o novo recorde mundial de maior distância dirigida em outro corpo celeste. O feito prova que a nova geração de sondas autônomas possui uma durabilidade técnica que supera todas as expectativas das missões anteriores.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/news-release/nasa-selects-companies-to-provide-payload-processing-services/)
+🔗 [Ler notícia completa](https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/)
 
 ---
 
-## 5. NextSTEP-3 A: Lunar Enabling Technology
-**Fonte:** Nasa News | **Categoria:** Inovação
+## 5. NASA Volunteers Tracked Artemis II, Could Help Future Missions
+**Fonte:** Nasa News | **Categoria:** Inovação Técnica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> Rumo à permanência definitiva na Lua: a NASA lançou oficialmente as diretrizes do programa NextSTEP-3 para acelerar o desenvolvimento de tecnologias de infraestrutura lunar. O objetivo é claro: garantir autonomia técnica em geração de energia e extração de recursos, transformando a Lua de um destino de visita em um posto avançado sustentável.
+> A futura Base Lunar acaba de ganhar seu alicerce de comunicações. A NASA concluiu uma análise rigorosa dos dados de rastreamento da missão Artemis II, validando novas tecnologias de conectividade em rede desenvolvidas por voluntários e parceiros globais. Esse avanço técnico garante que as próximas tripulações na Lua terão comunicação de alta banda e baixa latência, um pré-requisito para a presença humana sustentável fora da Terra.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/directorates/stmd/nextstep-3-a-lunar-enabling-technology/)
+🔗 [Ler notícia completa](https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/)
 
 ---
 

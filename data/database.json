@@ -9632,6 +9632,71 @@
       "lead": "Rumo à permanência definitiva na Lua: a NASA lançou oficialmente as diretrizes do programa NextSTEP-3 para acelerar o desenvolvimento de tecnologias de infraestrutura lunar. O objetivo é claro: garantir autonomia técnica em geração de energia e extração de recursos, transformando a Lua de um destino de visita em um posto avançado sustentável.",
       "category": "Inovação",
       "data_publicacao": "2026-12-07 22:26"
+    },
+    {
+      "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+      "description": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
+      "pub_date": "Mon, 07 Dec 2026 20:36:13 +0000",
+      "source": "Nasa News",
+      "data_coleta": "2026-12-07",
+      "tentativas": 0,
+      "status": "publicado",
+      "lead": "O Telescópio Espacial Nancy Grace Roman acaba de abrir as cortinas para uma nova era da astronomia. A NASA revelou imagens inéditas e detalhadas do coração da Via Láctea, capturando o brilho de milhões de estrelas ao redor do buraco negro central. Este 'primeiro olhar' não é apenas uma foto, mas o início de uma missão que promete encontrar milhares de novos planetas e desvendar os mistérios da energia escura.",
+      "category": "Ciência",
+      "data_publicacao": "2026-12-08 21:05"
+    },
+    {
+      "title": "NASA Selects First Vendors for Space Weather Constellation",
+      "link": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+      "description": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission operators better protect our society from its harmful [&#8230;]",
+      "pub_date": "Tue, 08 Dec 2026 21:00:31 +0000",
+      "source": "Nasa News",
+      "data_coleta": "2026-12-08",
+      "tentativas": 0,
+      "status": "publicado",
+      "lead": "A corrida pelo domínio da órbita baixa extrema deu um salto estratégico. A NASA selecionou a Rocket Lab e a Impulse Space para liderar a nova constelação de dinâmica geoespacial. O projeto, apelidado de Sword and Shield, marca uma movimentação crucial no mercado, transferindo para empresas privadas o monitoramento vital do clima espacial que protege as redes de comunicação e energia da Terra.",
+      "category": "Negócios",
+      "data_publicacao": "2026-12-08 21:05"
+    },
+    {
+      "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+      "link": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+      "description": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos. “The IMAP mission is giving […]",
+      "pub_date": "Tue, 08 Dec 2026 18:00:51 +0000",
+      "source": "Nasa News",
+      "data_coleta": "2026-12-08",
+      "tentativas": 0,
+      "status": "publicado",
+      "lead": "A fronteira final do nosso sistema solar está sendo redesenhada. Dados da missão IMAP revelaram estruturas nunca antes vistas na heliosfera, a bolha magnética que protege a Terra da radiação cósmica. Essa descoberta científica validada muda fundamentalmente nossa compreensão sobre como o Sol interage com o espaço interestelar e quais são os reais riscos para futuras viagens tripuladas a Marte.",
+      "category": "Ciência",
+      "data_publicacao": "2026-12-08 21:05"
+    },
+    {
+      "title": "Perseverance Captures a Record-Breaking Drive",
+      "link": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/",
+      "description": "Description NASA’s Perseverance Mars rover captured this movie showing the landscape where it set the record for greatest distance ever driven on another world. The rover reached a distance of 28.10 miles (45.22 kilometers) on Oct. 11, 2026, eclipsing the record of 28.06 miles (45.16 kilometers) set by NASA’s Opportunity rover, which explored Mars from […]",
+      "pub_date": "Tue, 08 Dec 2026 17:47:41 +0000",
+      "source": "Nasa News",
+      "data_coleta": "2026-12-08",
+      "tentativas": 0,
+      "status": "publicado",
+      "lead": "O rover Perseverance acaba de cravar seu nome na história da engenharia robótica. Ao atingir a marca de 45,22 quilômetros percorridos na cratera Jezero, em Marte, ele estabeleceu o novo recorde mundial de maior distância dirigida em outro corpo celeste. O feito prova que a nova geração de sondas autônomas possui uma durabilidade técnica que supera todas as expectativas das missões anteriores.",
+      "category": "Inovação Técnica",
+      "data_publicacao": "2026-12-08 21:05"
+    },
+    {
+      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+      "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+      "description": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond [&#8230;]",
+      "pub_date": "Fri, 04 Dec 2026 15:01:22 +0000",
+      "source": "Nasa News",
+      "data_coleta": "2026-12-04",
+      "tentativas": 0,
+      "status": "publicado",
+      "lead": "A futura Base Lunar acaba de ganhar seu alicerce de comunicações. A NASA concluiu uma análise rigorosa dos dados de rastreamento da missão Artemis II, validando novas tecnologias de conectividade em rede desenvolvidas por voluntários e parceiros globais. Esse avanço técnico garante que as próximas tripulações na Lua terão comunicação de alta banda e baixa latência, um pré-requisito para a presença humana sustentável fora da Terra.",
+      "category": "Inovação Técnica",
+      "data_publicacao": "2026-12-08 21:05"
     }
   ]
 }
