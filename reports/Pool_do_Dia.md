@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 08/12/2026 21:05
+# 📥 Balde de Notícias Brutas - 09/12/2026 23:51
 
-Atualmente existem **1247** notícias aguardando a curadoria do Editor.
+Atualmente existem **1254** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -10971,15 +10971,6 @@ In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Ru
 
 ---
 
-### NASA Volunteers Tracked Artemis II, Could Help Future Missions
-**Fonte:** Nasa News
-
-As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/)
-
----
-
 ### APOD: 2026 December 4 – Northern Mercury from BepiColombo
 **Fonte:** Nasa News
 
@@ -11061,15 +11052,6 @@ Explore Roman’s Orion image to learn how the observatory extends the patchwork
 
 ---
 
-### NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole
-**Fonte:** Nasa News
-
-A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets....
-
-🔗 [Link da Notícia](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/)
-
----
-
 ### NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster
 **Fonte:** Nasa News
 
@@ -11142,30 +11124,12 @@ Visualizations by: AJ Christensen Produced by: Lacey Young and Joy Ng Scientific
 
 ---
 
-### NASA Selects First Vendors for Space Weather Constellation
-**Fonte:** Nasa News
-
-The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission operators better protect our society from its harmful [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/)
-
----
-
 ### NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’
 **Fonte:** Nasa News
 
 Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Perseverance’s wheel tracks is visible at lower left. The panorama is composed of […]...
 
 🔗 [Link da Notícia](https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/)
-
----
-
-### NASA’s IMAP Reveals New Structures at Solar System’s Edge
-**Fonte:** Nasa News
-
-Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills the cosmos. “The IMAP mission is giving […]...
-
-🔗 [Link da Notícia](https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/)
 
 ---
 
@@ -11205,15 +11169,6 @@ Description Clean room technicians clean and inspect an Electra-Lite UHF radio t
 
 ---
 
-### Perseverance Captures a Record-Breaking Drive
-**Fonte:** Nasa News
-
-Description NASA’s Perseverance Mars rover captured this movie showing the landscape where it set the record for greatest distance ever driven on another world. The rover reached a distance of 28.10 miles (45.22 kilometers) on Oct. 11, 2026, eclipsing the record of 28.06 miles (45.16 kilometers) set by NASA’s Opportunity rover, which explored Mars from […]...
-
-🔗 [Link da Notícia](https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/)
-
----
-
 ### Curiosity’s Close-Up of the ‘Nazca’ Drill Hole
 **Fonte:** Nasa News
 
@@ -11229,6 +11184,114 @@ Description NASA’s Curiosity Mars rover captured this close-up of the 49th suc
 Description NASA’s Curiosity Mars rover captured this close-up look at bumpy crystal forms on a rock target nicknamed “Nazca” on Nov. 7, 2026, the 5,067th Martian day, or sol, of the mission. These crystal forms are not like the sparkling gemstones one sees in a cave on Earth. About the size of rolled oats or […]...
 
 🔗 [Link da Notícia](https://science.nasa.gov/photojournal/curiositys-close-up-of-crystal-forms-on-nazca/)
+
+---
+
+### Finding the gaps in space situational awareness
+**Fonte:** Space News
+
+...
+
+🔗 [Link da Notícia](https://spacenews.com/finding-the-gaps-in-space-situational-awareness/)
+
+---
+
+### AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale
+**Fonte:** Space News
+
+...
+
+🔗 [Link da Notícia](https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/)
+
+---
+
+### NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life
+**Fonte:** Nasa News
+
+In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school focused on place-based learning, contributing to this study – which was part […]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/)
+
+---
+
+### NASA Awards Moon Base Transportation Engineering Support Contract
+**Fonte:** Nasa News
+
+NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) award [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/)
+
+---
+
+### NASA Upgrades Weather Models for Weeks, Months Ahead
+**Fonte:** Nasa News
+
+NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge....
+
+🔗 [Link da Notícia](https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/)
+
+---
+
+### NASA Invites Media to Artemis III Short Stack Tanking Test
+**Fonte:** Nasa News
+
+Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. The short stack consists of the core [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/)
+
+---
+
+### NASA’s Chandra Confirms Record-Breaking Black Hole Pair
+**Fonte:** Nasa News
+
+Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of any confirmed black hole pair at its distance, when the universe […]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/)
+
+---
+
+### Texas A&M University Opens Space Institute Near NASA Johnson
+**Fonte:** Nasa News
+
+The future of space exploration is taking shape in Houston.&#160;&#160; The Texas A&#38;M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, government, and industry partners to advance human spaceflight.&#160; The institute is the first building at Exploration Park, a 240-acre development outside Johnson’s gates designed ...
+
+🔗 [Link da Notícia](https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/)
+
+---
+
+### A Colorful View from the International Space Station
+**Fonte:** Nasa News
+
+The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the space station let us see how our planet changes over time. In combination with NASA-developed technologies, these observations provide the foundation needed [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/)
+
+---
+
+### NASA Missions Benefit US Economy with Jobs, New Technologies
+**Fonte:** Nasa News
+
+NASA&#8217;s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday. The agency&#8217;s fourth economic impact report also shows that, with an investment of less than one-half of 1% of the federal budget, [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/)
+
+---
+
+### NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon
+**Fonte:** Nasa News
+
+NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec. 3, using our home planet’s gravity for a boost on its way to the Jupiter system. The spacecraft will conduct dozens of flybys of Jupiter’s moon Europa after entering orbit around the giant planet in April 2030, using its suite of [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/)
+
+---
+
+### NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope
+**Fonte:** Nasa News
+
+Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system. This sequence of observations of the spacecraft was taken about 36 hours after its gravity assist by the Wafer-Scale camera for […]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/)
 
 ---
 
