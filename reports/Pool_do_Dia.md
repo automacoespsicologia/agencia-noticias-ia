@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 09/12/2026 23:51
+# 📥 Balde de Notícias Brutas - 11/12/2026 02:15
 
-Atualmente existem **1254** notícias aguardando a curadoria do Editor.
+Atualmente existem **1257** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -5526,15 +5526,6 @@ The coastal dune field in Brazil looks like a desert but fills with freshwater l
 
 ---
 
-### Senate installs new chiefs for U.S. military space acquisition, spy satellites
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/senate-installs-new-chiefs-for-u-s-military-space-acquisition-spy-satellites/)
-
----
-
 ### FCC Space Bureau deputy takes the reins amid licensing overhaul
 **Fonte:** Space News
 
@@ -11043,15 +11034,6 @@ APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submi
 
 ---
 
-### NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth
-**Fonte:** Nasa News
-
-Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail....
-
-🔗 [Link da Notícia](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/)
-
----
-
 ### NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster
 **Fonte:** Nasa News
 
@@ -11241,15 +11223,6 @@ Media accreditation is open for activities surrounding NASA’s Artemis III shor
 
 ---
 
-### NASA’s Chandra Confirms Record-Breaking Black Hole Pair
-**Fonte:** Nasa News
-
-Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of any confirmed black hole pair at its distance, when the universe […]...
-
-🔗 [Link da Notícia](https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/)
-
----
-
 ### Texas A&M University Opens Space Institute Near NASA Johnson
 **Fonte:** Nasa News
 
@@ -11268,30 +11241,84 @@ The colorful lights of fishing boats and cities across Southeast Asia illuminate
 
 ---
 
-### NASA Missions Benefit US Economy with Jobs, New Technologies
-**Fonte:** Nasa News
-
-NASA&#8217;s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday. The agency&#8217;s fourth economic impact report also shows that, with an investment of less than one-half of 1% of the federal budget, [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/)
-
----
-
-### NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon
-**Fonte:** Nasa News
-
-NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec. 3, using our home planet’s gravity for a boost on its way to the Jupiter system. The spacecraft will conduct dozens of flybys of Jupiter’s moon Europa after entering orbit around the giant planet in April 2030, using its suite of [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/)
-
----
-
 ### NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope
 **Fonte:** Nasa News
 
 Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system. This sequence of observations of the spacecraft was taken about 36 hours after its gravity assist by the Wafer-Scale camera for […]...
 
 🔗 [Link da Notícia](https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/)
+
+---
+
+### Space Force targets budget and procurement rules in next phase of reforms
+**Fonte:** Space News
+
+...
+
+🔗 [Link da Notícia](https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/)
+
+---
+
+### A new test for Space Force acquisition
+**Fonte:** Space News
+
+...
+
+🔗 [Link da Notícia](https://spacenews.com/a-new-test-for-space-force-acquisition/)
+
+---
+
+### More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers
+**Fonte:** Nasa News
+
+After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of these papers have volunteers as first authors! These volunteers made incredible contributions like: And all of them saw their passion and […]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/)
+
+---
+
+### NASA’s Space Station Research Advances Future Moon, Mars Infrastructure
+**Fonte:** Nasa News
+
+Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping advance the tools and capabilities future explorers will [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/)
+
+---
+
+### Replica Spacesuit at Embassy of Italy
+**Fonte:** Nasa News
+
+A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event, formalizing Italy&#8217;s role in supporting NASA&#8217;s Moon Base [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/)
+
+---
+
+### NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies
+**Fonte:** Nasa News
+
+NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrations planned for 2028 and 2029.&#160; The progress was highlighted during a technical review and working group meetings held Nov. 3-5 at NASA’s Langley Research Center [&...
+
+🔗 [Link da Notícia](https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/)
+
+---
+
+### APOD: 2026 December 10 – Toward the Galactic Center Roman
+**Fonte:** Nasa News
+
+APOD Science APOD APOD: 2026 December 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Toward the Galactic [&#8230;]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/)
+
+---
+
+### A Wet Turnaround for the Four Corners
+**Fonte:** Nasa News
+
+Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest....
+
+🔗 [Link da Notícia](https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/)
 
 ---
 

@@ -1,56 +1,56 @@
-# 🚀 Relatório da Agência Espacial - 09/12/2026 23:51
+# 🚀 Relatório da Agência Espacial - 11/12/2026 02:15
 
 Aqui estão as 5 notícias selecionadas para o seu roteiro de hoje:
 
 ---
 
-## 1. NASA’s Chandra Confirms Record-Breaking Black Hole Pair
-**Fonte:** Nasa News | **Categoria:** Ciência
+## 1. NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster
+**Fonte:** Nasa News | **Categoria:** Descoberta Científica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> Um recorde cósmico acaba de ser quebrado: astrônomos utilizando o observatório Chandra confirmaram a descoberta do par de buracos negros supermassivos mais próximo já registrado. Distantes apenas 570 anos-luz um do outro, esses gigantes estão em uma espiral de fusão inevitável, oferecendo aos cientistas uma oportunidade inédita de estudar o fim da vida das galáxias e a evolução final do tecido do universo.
+> O universo acaba de ficar muito mais nítido. O novo Telescópio Espacial Nancy Grace Roman, da NASA, entregou suas primeiras imagens de campo amplo, revelando um 'confete cósmico' de galáxias a 800 milhões de anos-luz de distância. É o início de uma nova era que promete decifrar os mistérios da energia escura e da expansão do cosmos.
 
-🔗 [Ler notícia completa](https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/)
+🔗 [Ler notícia completa](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/)
 
 ---
 
-## 2. NASA Missions Benefit US Economy with Jobs, New Technologies
-**Fonte:** Nasa News | **Categoria:** Negócios
+## 2. AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale
+**Fonte:** Space News | **Categoria:** Inovação Técnica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> O espaço não é apenas exploração, é um negócio multibilionário. Um novo relatório de impacto econômico revela que a NASA gerou mais de 73 bilhões de dólares em produção econômica total apenas no último ano fiscal. Com a sustentação de mais de 271 mil empregos nos Estados Unidos, os dados provam que cada dólar investido na fronteira final impulsiona diretamente a inovação tecnológica e a estabilidade do mercado de trabalho aqui na Terra.
+> A AnySignal acaba de quebrar uma barreira tecnológica crítica na comunicação orbital. Com o lançamento do AstroModem S1, a empresa introduz o primeiro rádio comercial do mundo totalmente compatível com redes definidas por software em escala, permitindo que satélites sejam reconfigurados em tempo real diretamente do espaço.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/)
+🔗 [Ler notícia completa](https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/)
 
 ---
 
-## 3. NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth
+## 3. NASA Awards Moon Base Transportation Engineering Support Contract
+**Fonte:** Nasa News | **Categoria:** Mercado Espacial
+
+> 🎙️ **LEAD PARA O NARRADOR:**
+> A economia cislunar ganha um novo pilar logístico. A NASA selecionou oficialmente a empresa a.i. solutions para gerenciar o suporte de engenharia e as operações de transporte da futura Base Lunar. O contrato é um passo decisivo para garantir que suprimentos e equipamentos cheguem com precisão cirúrgica ao polo sul da Lua.
+
+🔗 [Ler notícia completa](https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/)
+
+---
+
+## 4. NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope
+**Fonte:** Nasa News | **Categoria:** Descoberta Científica
+
+> 🎙️ **LEAD PARA O NARRADOR:**
+> Confirmado: a missão Europa Clipper está oficialmente acelerada rumo ao sistema de Júpiter. Após um voo rasante pela Terra para assistência gravitacional, observatórios terrestres capturaram o momento exato em que a sonda ganhou o impulso final necessário para iniciar sua jornada de caça à vida em mundos oceânicos.
+
+🔗 [Ler notícia completa](https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/)
+
+---
+
+## 5. NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies
 **Fonte:** Nasa News | **Categoria:** Inovação Técnica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> O sucessor espiritual do Hubble deu o seu primeiro grande passo. O Telescópio Espacial Nancy Grace Roman enviou suas primeiras imagens de teste, revelando uma capacidade de campo amplo que promete mapear o universo com uma velocidade mil vezes superior à de seus predecessores. A nitidez observada na Nebulosa de Órion marca o início de uma nova era na busca por energia escura e mundos habitáveis fora do nosso sistema solar.
+> A fabricação aeroespacial está prestes a mudar para sempre. O projeto HiCAM da NASA alcançou um marco técnico fundamental ao consolidar o design de estruturas em larga escala para asas e fuselagens. O objetivo é permitir uma cadência de produção inédita através de novos materiais compostos, transformando a agilidade da indústria de aeronaves e foguetes.
 
-🔗 [Ler notícia completa](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/)
-
----
-
-## 4. NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon
-**Fonte:** Nasa News | **Categoria:** Inovação Técnica
-
-> 🎙️ **LEAD PARA O NARRADOR:**
-> A caminho de Júpiter, a sonda Europa Clipper acaba de completar uma manobra de precisão absoluta. Ao utilizar a gravidade da Terra como um 'estilingue espacial' em um sobrevoo rasante, a espaçonave ganhou o impulso necessário para sua jornada de milhões de quilômetros. Agora, a missão entra em sua fase mais veloz rumo à lua gelada Europa, onde investigará a existência de oceanos subterrâneos capazes de abrigar vida.
-
-🔗 [Ler notícia completa](https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/)
-
----
-
-## 5. Senate installs new chiefs for U.S. military space acquisition, spy satellites
-**Fonte:** Space News | **Categoria:** Negócios
-
-> 🎙️ **LEAD PARA O NARRADOR:**
-> Mudança radical na governança do espaço militar: o Senado dos Estados Unidos confirmou novos chefes para os setores de aquisição espacial e satélites de espionagem. Esta reestruturação no topo da cadeia de comando sinaliza uma agressiva mudança de estratégia para acelerar a integração de tecnologias privadas de satélites em infraestruturas de defesa, redesenhando como o setor aeroespacial comercial interage com a segurança nacional.
-
-🔗 [Ler notícia completa](https://spacenews.com/senate-installs-new-chiefs-for-u-s-military-space-acquisition-spy-satellites/)
+🔗 [Ler notícia completa](https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/)
 
 ---
 
