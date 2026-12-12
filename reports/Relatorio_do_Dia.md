@@ -1,56 +1,56 @@
-# 🚀 Relatório da Agência Espacial - 11/12/2026 02:15
+# 🚀 Relatório da Agência Espacial - 12/12/2026 02:04
 
 Aqui estão as 5 notícias selecionadas para o seu roteiro de hoje:
 
 ---
 
-## 1. NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster
-**Fonte:** Nasa News | **Categoria:** Descoberta Científica
+## 1. NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex
+**Fonte:** Nasa News | **Categoria:** Ciência e Tecnologia
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> O universo acaba de ficar muito mais nítido. O novo Telescópio Espacial Nancy Grace Roman, da NASA, entregou suas primeiras imagens de campo amplo, revelando um 'confete cósmico' de galáxias a 800 milhões de anos-luz de distância. É o início de uma nova era que promete decifrar os mistérios da energia escura e da expansão do cosmos.
+> O futuro da astronomia de alta velocidade acaba de mostrar suas garras. O Telescópio Espacial Nancy Grace Roman montou um mosaico impressionante de um bilhão de pixels da Nebulosa de Carina em apenas nove horas de observação. Esse teste técnico prova que o Roman será capaz de mapear o universo com uma rapidez e profundidade sem precedentes, transformando décadas de pesquisa em apenas alguns dias de trabalho.
 
-🔗 [Ler notícia completa](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/)
+🔗 [Ler notícia completa](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/)
 
 ---
 
-## 2. AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale
-**Fonte:** Space News | **Categoria:** Inovação Técnica
+## 2. Replica Spacesuit at Embassy of Italy
+**Fonte:** Nasa News | **Categoria:** Infraestrutura Espacial
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A AnySignal acaba de quebrar uma barreira tecnológica crítica na comunicação orbital. Com o lançamento do AstroModem S1, a empresa introduz o primeiro rádio comercial do mundo totalmente compatível com redes definidas por software em escala, permitindo que satélites sejam reconfigurados em tempo real diretamente do espaço.
+> A presença humana permanente na Lua deu um passo decisivo hoje. NASA e a Agência Espacial Italiana formalizaram o acordo para o desenvolvimento do Módulo de Habitação Multipropósito, o pilar central que abrigará os astronautas na superfície lunar. É a arquitetura do programa Artemis saindo do papel e se transformando no primeiro endereço fixo da humanidade em outro mundo.
 
-🔗 [Ler notícia completa](https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/)
+🔗 [Ler notícia completa](https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/)
 
 ---
 
-## 3. NASA Awards Moon Base Transportation Engineering Support Contract
-**Fonte:** Nasa News | **Categoria:** Mercado Espacial
+## 3. Space Force awards five companies $60 million for multi-vendor satellite network tests
+**Fonte:** Space News | **Categoria:** Mercado de Defesa
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A economia cislunar ganha um novo pilar logístico. A NASA selecionou oficialmente a empresa a.i. solutions para gerenciar o suporte de engenharia e as operações de transporte da futura Base Lunar. O contrato é um passo decisivo para garantir que suprimentos e equipamentos cheguem com precisão cirúrgica ao polo sul da Lua.
+> A Força Espacial dos Estados Unidos está sacudindo o mercado de satélites com um investimento de 60 milhões de dólares para integrar redes de múltiplos fornecedores. O movimento busca romper o isolamento de sistemas proprietários e criar uma infraestrutura de comunicação híbrida e resiliente. Para as empresas do setor, a mensagem é clara: a interoperabilidade agora é a chave para os contratos de defesa mais lucrativos.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/)
+🔗 [Ler notícia completa](https://spacenews.com/space-force-awards-five-companies-60-million-for-multi-vendor-satellite-network-tests/)
 
 ---
 
-## 4. NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope
-**Fonte:** Nasa News | **Categoria:** Descoberta Científica
+## 4. Space Force targets budget and procurement rules in next phase of reforms
+**Fonte:** Space News | **Categoria:** Mercado e Estratégia
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> Confirmado: a missão Europa Clipper está oficialmente acelerada rumo ao sistema de Júpiter. Após um voo rasante pela Terra para assistência gravitacional, observatórios terrestres capturaram o momento exato em que a sonda ganhou o impulso final necessário para iniciar sua jornada de caça à vida em mundos oceânicos.
+> A burocracia do Pentágono está sendo redesenhada para a era da agilidade. A Força Espacial anunciou reformas profundas em suas regras de aquisição e orçamento, visando acelerar a compra de tecnologias comerciais e escalar a produção em massa. É o fim dos contratos de décadas e o início de um ciclo de mercado focado em velocidade total para manter a supremacia em órbita.
 
-🔗 [Ler notícia completa](https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/)
+🔗 [Ler notícia completa](https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/)
 
 ---
 
-## 5. NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies
-**Fonte:** Nasa News | **Categoria:** Inovação Técnica
+## 5. New NASA Seed Funding Primes Small Businesses for Innovation
+**Fonte:** Nasa News | **Categoria:** Negócios e Inovação
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A fabricação aeroespacial está prestes a mudar para sempre. O projeto HiCAM da NASA alcançou um marco técnico fundamental ao consolidar o design de estruturas em larga escala para asas e fuselagens. O objetivo é permitir uma cadência de produção inédita através de novos materiais compostos, transformando a agilidade da indústria de aeronaves e foguetes.
+> A NASA acaba de injetar um combustível poderoso no ecossistema de startups espaciais. Mais de 300 pequenas empresas foram selecionadas para desenvolver tecnologias essenciais para as missões rumo a Marte e à Lua. Com esse financiamento semente, a agência não apenas garante inovações técnicas de baixo custo, mas sustenta a base industrial privada que está transformando o espaço na nova fronteira da economia global.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/)
+🔗 [Ler notícia completa](https://www.nasa.gov/directorates/rtmd/new-nasa-seed-funding-primes-small-businesses-for-innovation/)
 
 ---
 

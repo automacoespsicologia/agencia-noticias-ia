@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 11/12/2026 02:15
+# 📥 Balde de Notícias Brutas - 12/12/2026 02:04
 
-Atualmente existem **1257** notícias aguardando a curadoria do Editor.
+Atualmente existem **1263** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -11034,15 +11034,6 @@ APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submi
 
 ---
 
-### NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster
-**Fonte:** Nasa News
-
-With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away....
-
-🔗 [Link da Notícia](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/)
-
----
-
 ### In Single New Image, NASA’s Roman Captures Galaxy in Flux
 **Fonte:** Nasa News
 
@@ -11178,30 +11169,12 @@ Description NASA’s Curiosity Mars rover captured this close-up look at bumpy c
 
 ---
 
-### AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/)
-
----
-
 ### NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life
 **Fonte:** Nasa News
 
 In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school focused on place-based learning, contributing to this study – which was part […]...
 
 🔗 [Link da Notícia](https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/)
-
----
-
-### NASA Awards Moon Base Transportation Engineering Support Contract
-**Fonte:** Nasa News
-
-NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) award [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/)
 
 ---
 
@@ -11238,15 +11211,6 @@ The future of space exploration is taking shape in Houston.&#160;&#160; The Texa
 The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the space station let us see how our planet changes over time. In combination with NASA-developed technologies, these observations provide the foundation needed [&#8230;]...
 
 🔗 [Link da Notícia](https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/)
-
----
-
-### NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope
-**Fonte:** Nasa News
-
-Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system. This sequence of observations of the spacecraft was taken about 36 hours after its gravity assist by the Wafer-Scale camera for […]...
-
-🔗 [Link da Notícia](https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/)
 
 ---
 
@@ -11295,15 +11259,6 @@ A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Wash
 
 ---
 
-### NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies
-**Fonte:** Nasa News
-
-NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrations planned for 2028 and 2029.&#160; The progress was highlighted during a technical review and working group meetings held Nov. 3-5 at NASA’s Langley Research Center [&...
-
-🔗 [Link da Notícia](https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/)
-
----
-
 ### APOD: 2026 December 10 – Toward the Galactic Center Roman
 **Fonte:** Nasa News
 
@@ -11319,6 +11274,105 @@ APOD Science APOD APOD: 2026 December 10 –… Today’s APOD Archive Submissio
 Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest....
 
 🔗 [Link da Notícia](https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/)
+
+---
+
+### What comes next for the Space Development Agency
+**Fonte:** Space News
+
+...
+
+🔗 [Link da Notícia](https://spacenews.com/what-comes-next-for-the-space-development-agency/)
+
+---
+
+### Historical Wind Tunnel Gallery
+**Fonte:** Nasa News
+
+BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gallery Kirkwood High School Wind Tunnel Under the direction of [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/)
+
+---
+
+### Basic Object Motion
+**Fonte:** Nasa News
+
+BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object&#160;translates, or changes&#160;location, from one point to another. And an object&#160;rotates, or changes its&#160;attitude. In general, the motion of any object involves [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/)
+
+---
+
+### Motion of Free Falling Object
+**Fonte:** Nasa News
+
+BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external&#160;force,&#160;the gravitational force, expressed as the&#160;weight&#160;of the object. An object that is moving only because of the action of gravity is said to be&#160;free falling&#160;and its motion is described by Newton’s&#160;second law&#160;o...
+
+🔗 [Link da Notícia](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/)
+
+---
+
+### Free Fall without Air Resistance
+**Fonte:** Nasa News
+
+BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that&#160;falls through a vacuum&#160;is subjected to only one external&#160;force, the gravitational force, expressed as the&#160;weight&#160;of the object. The&#160;weight equation&#160;defines the weight&#160;W&#160;to be equal to the mass of the object&#160;m&#160;times the gravitational acceleration&#16...
+
+🔗 [Link da Notícia](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/)
+
+---
+
+### Falling Object with Air Resistance
+**Fonte:** Nasa News
+
+BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the&#160;atmosphere&#160;is subjected to two external&#160;forces.&#160;The first force is the gravitational force, expressed as the&#160;weight&#160;of the object, and the second force is the aerodynamic&#160;drag&#160;of the object. The&#160;weight equation&#160;defines the weight&#160;W&#1...
+
+🔗 [Link da Notícia](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/)
+
+---
+
+### Aircraft Motion – Newton’s first law
+**Fonte:** Nasa News
+
+BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion –&#160;Newton&#8217;s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three&#160;laws of motion&#160;in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/)
+
+---
+
+### Aircraft Translations
+**Fonte:** Nasa News
+
+BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can&#160;translate, or change&#160;location, from one point to another. And an object can&#160;rotate, or change its&#160;attitude. In general, the motion of an object [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/)
+
+---
+
+### Airplane Parts and Function
+**Fonte:** Nasa News
+
+BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to&#160;move&#160;people and cargo from one place to another. Airplanes come in many&#160;different&#160;shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/)
+
+---
+
+### Fuselage
+**Fonte:** Nasa News
+
+BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes&#160;are transportation devices which are designed to&#160;move&#160;people and cargo from one place to another. Airplanes come in many&#160;different&#160;shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which has been chosen as a representative aircraft. Fuselage T...
+
+🔗 [Link da Notícia](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/)
+
+---
+
+### Winglets
+**Fonte:** Nasa News
+
+BEGINNER’S GUIDE TO AERONAUTICS Winglets Factors of Aerodynamic Drag There are many&#160;factors&#160;which influence the amount of aerodynamic&#160;drag&#160;which a body generates. Drag depends on the&#160;shape,&#160;size,&#160;and&#160;inclination,&#160;of the object, and on&#160;flow conditions&#160;of the air passing the object. For a three dimensional wing, there is an additional component ...
+
+🔗 [Link da Notícia](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/)
 
 ---
 
