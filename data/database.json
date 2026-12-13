@@ -9892,6 +9892,71 @@
       "lead": "A NASA acaba de injetar um combustível poderoso no ecossistema de startups espaciais. Mais de 300 pequenas empresas foram selecionadas para desenvolver tecnologias essenciais para as missões rumo a Marte e à Lua. Com esse financiamento semente, a agência não apenas garante inovações técnicas de baixo custo, mas sustenta a base industrial privada que está transformando o espaço na nova fronteira da economia global.",
       "category": "Negócios e Inovação",
       "data_publicacao": "2026-12-12 02:04"
+    },
+    {
+      "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae ",
+      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
+      "description": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.",
+      "pub_date": "Mon, 07 Dec 2026 20:31:28 +0000",
+      "source": "Nasa News",
+      "data_coleta": "2026-12-07",
+      "tentativas": 0,
+      "status": "publicado",
+      "lead": "Imagine apagar a luz de um farol para enxergar um vaga-lume ao lado dele. Foi exatamente isso que o Telescópio Nancy Grace Roman fez com o brilho da estrela Beta Carinae. Essa inovação técnica de coronagrafia é o divisor de águas que finalmente permitirá à humanidade fotografar exoplanetas similares à Terra, escondidos pelo brilho de seus próprios sóis.",
+      "category": "Inovação Técnica",
+      "data_publicacao": "2026-12-13 00:49"
+    },
+    {
+      "title": "Space Force’s new MUOS satellites to use Boeing’s 702MP spacecraft platform",
+      "link": "https://spacenews.com/space-forces-new-muos-satellites-to-use-boeings-702mp-spacecraft-platform/",
+      "description": "<figure><img width=\"1024\" height=\"575\" src=\"https://i0.wp.com/spacenews.com/wp-content/uploads/2026/06/Picture1000hiresolution-scaled.jpg?fit=1024%2C575&amp;ssl=1\" class=\"attachment-rss-image-size size-rss-image-size wp-post-image\" alt=\"\" decoding=\"async\" loading=\"lazy\" srcset=\"https://i0.wp.com/spacenews.com/wp-content/uploads/2026/06/Picture1000hiresolution-scaled.jpg?w=2560&amp;ssl=1 2560w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/06/Picture1000hiresolution-scaled.jpg?resize=300%2C169&amp;ssl=1 300w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/06/Picture1000hiresolution-scaled.jpg?resize=1024%2C575&amp;ssl=1 1024w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/06/Picture1000hiresolution-scaled.jpg?resize=768%2C432&amp;ssl=1 768w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/06/Picture1000hiresolution-scaled.jpg?resize=1536%2C863&amp;ssl=1 1536w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/06/Picture1000hiresolution-scaled.jpg?resize=2048%2C1151&amp;ssl=1 2048w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/06/Picture1000hiresolution-scaled.jpg?resize=1200%2C674&amp;ssl=1 1200w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/06/Picture1000hiresolution-scaled.jpg?resize=2000%2C1124&amp;ssl=1 2000w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/06/Picture1000hiresolution-scaled.jpg?resize=780%2C438&amp;ssl=1 780w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/06/Picture1000hiresolution-scaled.jpg?resize=400%2C225&amp;ssl=1 400w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/06/Picture1000hiresolution-scaled.jpg?resize=706%2C397&amp;ssl=1 706w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/06/Picture1000hiresolution-scaled.jpg?w=2340&amp;ssl=1 2340w, https://i0.wp.com/spacenews.com/wp-content/uploads/2026/06/Picture1000hiresolution-scaled.jpg?fit=1024%2C575&amp;ssl=1&amp;w=370 370w\" sizes=\"(max-width: 34.9rem) calc(100vw - 2rem), (max-width: 53rem) calc(8 * (100vw / 12)), (min-width: 53rem) calc(6 * (100vw / 12)), 100vw\" /></figure>\n<p>Boeing's 702MP platform has been used for commercial and wideband military missions</p>\n<p>The post <a href=\"https://spacenews.com/space-forces-new-muos-satellites-to-use-boeings-702mp-spacecraft-platform/\">Space Force&#8217;s new MUOS satellites to use Boeing&#8217;s 702MP spacecraft platform</a> appeared first on <a href=\"https://spacenews.com\">SpaceNews</a>.</p>\n",
+      "pub_date": "Thu, 25 Jun 2026 21:53:39 +0000",
+      "source": "Space News",
+      "data_coleta": "2026-06-26",
+      "tentativas": 0,
+      "status": "publicado",
+      "lead": "A Força Espacial dos Estados Unidos acaba de definir o futuro das comunicações seguras em órbita. Com a escolha da plataforma 702MP da Boeing para os novos satélites MUOS, o mercado de defesa consolida uma infraestrutura de comunicação móvel ultra-robusta, unindo escala industrial à proteção contra as crescentes ameaças cibernéticas no espaço.",
+      "category": "Mercado",
+      "data_publicacao": "2026-12-13 00:49"
+    },
+    {
+      "title": "Advanced Mini-laboratories Automate Space Station Research",
+      "link": "https://www.nasa.gov/image-article/advanced-mini-laboratories-automate-space-station-research/",
+      "description": "The International Space Station hosts hundreds of science experiments at a time. Some experiments can take hours to perform, and researchers need to account for astronauts’ limited time. Fully automated devices, like Redwire’s &#160;ADvanced Space Experiment Processors (ADSEPs), have been designed to conduct more space science with less crew time. Within each ADSEP facility there [&#8230;]",
+      "pub_date": "Wed, 05 Aug 2026 14:00:00 +0000",
+      "source": "Nasa News",
+      "data_coleta": "2026-08-06",
+      "tentativas": 0,
+      "status": "publicado",
+      "lead": "A rotina na Estação Espacial Internacional acaba de ganhar um aliado robótico de alta precisão. Novos mini-laboratórios totalmente automatizados da Redwire estão assumindo o trabalho pesado da pesquisa científica, provando que o futuro da exploração orbital depende de máquinas que operam sozinhas enquanto a tripulação foca em missões de longa distância.",
+      "category": "Inovação Técnica",
+      "data_publicacao": "2026-12-13 00:49"
+    },
+    {
+      "title": "NASA Highlights Lessons Learned From Swift Boost Mission",
+      "link": "https://science.nasa.gov/missions/swift/nasa-highlights-lessons-learned-from-swift-boost-mission/",
+      "description": "A commercial mission to boost NASA’s Swift observatory concluded without raising the spacecraft’s orbit, but the agency and industry vendor gained valuable experience that will benefit future in-space servicing programs.",
+      "pub_date": "Mon, 28 Sep 2026 17:44:33 +0000",
+      "source": "Nasa News",
+      "data_coleta": "2026-09-29",
+      "tentativas": 0,
+      "status": "publicado",
+      "lead": "A era do 'mecânico espacial' deixou de ser ficção científica. A conclusão da missão comercial de manutenção do observatório Swift entregou à NASA lições técnicas cruciais sobre como consertar e prolongar a vida útil de ativos bilionários no vácuo, estabelecendo os pilares fundamentais para a nova e lucrativa economia de serviços em órbita.",
+      "category": "Inovação Técnica",
+      "data_publicacao": "2026-12-13 00:49"
+    },
+    {
+      "title": "NASA Invites Media to Crew Completion of Yearlong Mars Simulation",
+      "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-crew-completion-of-yearlong-mars-simulation/",
+      "description": "The four volunteers who lived and worked in a simulated NASA Mars mission for more than a year will exit their habitat on Saturday, Oct. 31, after 378 days of isolation in a facility at the agency’s Johnson Space Center in Houston. Health and performance data collected from the simulation can help NASA develop methods [&#8230;]",
+      "pub_date": "Tue, 27 Oct 2026 19:27:22 +0000",
+      "source": "Nasa News",
+      "data_coleta": "2026-10-28",
+      "tentativas": 0,
+      "status": "publicado",
+      "lead": "Após 378 dias de isolamento absoluto em uma base que simula o solo marciano, quatro voluntários da missão CHAPEA retornaram hoje à sociedade. Os resultados validados desse experimento fornecem à NASA os dados definitivos sobre o comportamento e a saúde humana no limite, servindo como o ensaio final para o primeiro passo real da humanidade no Planeta Vermelho.",
+      "category": "Descoberta Científica",
+      "data_publicacao": "2026-12-13 00:49"
     }
   ]
 }

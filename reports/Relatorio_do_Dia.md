@@ -1,56 +1,56 @@
-# 🚀 Relatório da Agência Espacial - 12/12/2026 02:04
+# 🚀 Relatório da Agência Espacial - 13/12/2026 00:49
 
 Aqui estão as 5 notícias selecionadas para o seu roteiro de hoje:
 
 ---
 
-## 1. NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex
-**Fonte:** Nasa News | **Categoria:** Ciência e Tecnologia
+## 1. NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae 
+**Fonte:** Nasa News | **Categoria:** Inovação Técnica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> O futuro da astronomia de alta velocidade acaba de mostrar suas garras. O Telescópio Espacial Nancy Grace Roman montou um mosaico impressionante de um bilhão de pixels da Nebulosa de Carina em apenas nove horas de observação. Esse teste técnico prova que o Roman será capaz de mapear o universo com uma rapidez e profundidade sem precedentes, transformando décadas de pesquisa em apenas alguns dias de trabalho.
+> Imagine apagar a luz de um farol para enxergar um vaga-lume ao lado dele. Foi exatamente isso que o Telescópio Nancy Grace Roman fez com o brilho da estrela Beta Carinae. Essa inovação técnica de coronagrafia é o divisor de águas que finalmente permitirá à humanidade fotografar exoplanetas similares à Terra, escondidos pelo brilho de seus próprios sóis.
 
-🔗 [Ler notícia completa](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/)
+🔗 [Ler notícia completa](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/)
 
 ---
 
-## 2. Replica Spacesuit at Embassy of Italy
-**Fonte:** Nasa News | **Categoria:** Infraestrutura Espacial
+## 2. Space Force’s new MUOS satellites to use Boeing’s 702MP spacecraft platform
+**Fonte:** Space News | **Categoria:** Mercado
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A presença humana permanente na Lua deu um passo decisivo hoje. NASA e a Agência Espacial Italiana formalizaram o acordo para o desenvolvimento do Módulo de Habitação Multipropósito, o pilar central que abrigará os astronautas na superfície lunar. É a arquitetura do programa Artemis saindo do papel e se transformando no primeiro endereço fixo da humanidade em outro mundo.
+> A Força Espacial dos Estados Unidos acaba de definir o futuro das comunicações seguras em órbita. Com a escolha da plataforma 702MP da Boeing para os novos satélites MUOS, o mercado de defesa consolida uma infraestrutura de comunicação móvel ultra-robusta, unindo escala industrial à proteção contra as crescentes ameaças cibernéticas no espaço.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/)
+🔗 [Ler notícia completa](https://spacenews.com/space-forces-new-muos-satellites-to-use-boeings-702mp-spacecraft-platform/)
 
 ---
 
-## 3. Space Force awards five companies $60 million for multi-vendor satellite network tests
-**Fonte:** Space News | **Categoria:** Mercado de Defesa
+## 3. Advanced Mini-laboratories Automate Space Station Research
+**Fonte:** Nasa News | **Categoria:** Inovação Técnica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A Força Espacial dos Estados Unidos está sacudindo o mercado de satélites com um investimento de 60 milhões de dólares para integrar redes de múltiplos fornecedores. O movimento busca romper o isolamento de sistemas proprietários e criar uma infraestrutura de comunicação híbrida e resiliente. Para as empresas do setor, a mensagem é clara: a interoperabilidade agora é a chave para os contratos de defesa mais lucrativos.
+> A rotina na Estação Espacial Internacional acaba de ganhar um aliado robótico de alta precisão. Novos mini-laboratórios totalmente automatizados da Redwire estão assumindo o trabalho pesado da pesquisa científica, provando que o futuro da exploração orbital depende de máquinas que operam sozinhas enquanto a tripulação foca em missões de longa distância.
 
-🔗 [Ler notícia completa](https://spacenews.com/space-force-awards-five-companies-60-million-for-multi-vendor-satellite-network-tests/)
+🔗 [Ler notícia completa](https://www.nasa.gov/image-article/advanced-mini-laboratories-automate-space-station-research/)
 
 ---
 
-## 4. Space Force targets budget and procurement rules in next phase of reforms
-**Fonte:** Space News | **Categoria:** Mercado e Estratégia
+## 4. NASA Highlights Lessons Learned From Swift Boost Mission
+**Fonte:** Nasa News | **Categoria:** Inovação Técnica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A burocracia do Pentágono está sendo redesenhada para a era da agilidade. A Força Espacial anunciou reformas profundas em suas regras de aquisição e orçamento, visando acelerar a compra de tecnologias comerciais e escalar a produção em massa. É o fim dos contratos de décadas e o início de um ciclo de mercado focado em velocidade total para manter a supremacia em órbita.
+> A era do 'mecânico espacial' deixou de ser ficção científica. A conclusão da missão comercial de manutenção do observatório Swift entregou à NASA lições técnicas cruciais sobre como consertar e prolongar a vida útil de ativos bilionários no vácuo, estabelecendo os pilares fundamentais para a nova e lucrativa economia de serviços em órbita.
 
-🔗 [Ler notícia completa](https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/)
+🔗 [Ler notícia completa](https://science.nasa.gov/missions/swift/nasa-highlights-lessons-learned-from-swift-boost-mission/)
 
 ---
 
-## 5. New NASA Seed Funding Primes Small Businesses for Innovation
-**Fonte:** Nasa News | **Categoria:** Negócios e Inovação
+## 5. NASA Invites Media to Crew Completion of Yearlong Mars Simulation
+**Fonte:** Nasa News | **Categoria:** Descoberta Científica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A NASA acaba de injetar um combustível poderoso no ecossistema de startups espaciais. Mais de 300 pequenas empresas foram selecionadas para desenvolver tecnologias essenciais para as missões rumo a Marte e à Lua. Com esse financiamento semente, a agência não apenas garante inovações técnicas de baixo custo, mas sustenta a base industrial privada que está transformando o espaço na nova fronteira da economia global.
+> Após 378 dias de isolamento absoluto em uma base que simula o solo marciano, quatro voluntários da missão CHAPEA retornaram hoje à sociedade. Os resultados validados desse experimento fornecem à NASA os dados definitivos sobre o comportamento e a saúde humana no limite, servindo como o ensaio final para o primeiro passo real da humanidade no Planeta Vermelho.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/directorates/rtmd/new-nasa-seed-funding-primes-small-businesses-for-innovation/)
+🔗 [Ler notícia completa](https://www.nasa.gov/news-release/nasa-invites-media-to-crew-completion-of-yearlong-mars-simulation/)
 
 ---
 

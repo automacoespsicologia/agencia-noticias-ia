@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 12/12/2026 02:04
+# 📥 Balde de Notícias Brutas - 13/12/2026 00:49
 
-Atualmente existem **1263** notícias aguardando a curadoria do Editor.
+Atualmente existem **1259** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -6030,15 +6030,6 @@ CSDA’s assessment reports help inform the user community about the quality of 
 
 ---
 
-### Space Force awards five companies $60 million for multi-vendor satellite network tests
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/space-force-awards-five-companies-60-million-for-multi-vendor-satellite-network-tests/)
-
----
-
 ### Space Command expands Alabama footprint as headquarters relocation advances
 **Fonte:** Space News
 
@@ -10503,15 +10494,6 @@ Description NASA’s Curiosity Mars rover captured these drifting clouds on Oct.
 
 ---
 
-### New NASA Seed Funding Primes Small Businesses for Innovation
-**Fonte:** Nasa News
-
-Awards to small businesses around the country are addressing some of NASA’s most crucial technology needs for exploration of the Moon and Mars while fueling the U.S. space economy. NASA’s Small Business Innovation Research/Small Business Technology Transfer (SBIR/STTR) program recently selected 302 innovative projects, for a total investment of up to $171 million in seed [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/directorates/rtmd/new-nasa-seed-funding-primes-small-businesses-for-innovation/)
-
----
-
 ### APOD: 2026 November 22 – Swirls and Colors on Jupiter from Juno
 **Fonte:** Nasa News
 
@@ -11061,15 +11043,6 @@ The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Tele
 
 ---
 
-### NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex
-**Fonte:** Nasa News
-
-Explore this billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope, capturing a star-studded section of the Carina Nebula Complex. Roman assembled this high-resolution mini mosaic in just 9 hours....
-
-🔗 [Link da Notícia](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/)
-
----
-
 ### Satellites in the Thermosphere
 **Fonte:** Nasa News
 
@@ -11214,15 +11187,6 @@ The colorful lights of fishing boats and cities across Southeast Asia illuminate
 
 ---
 
-### Space Force targets budget and procurement rules in next phase of reforms
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/)
-
----
-
 ### A new test for Space Force acquisition
 **Fonte:** Space News
 
@@ -11247,15 +11211,6 @@ After a recent count, NASA is proud to report that more than 1000 people who hav
 Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping advance the tools and capabilities future explorers will [&#8230;]...
 
 🔗 [Link da Notícia](https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/)
-
----
-
-### Replica Spacesuit at Embassy of Italy
-**Fonte:** Nasa News
-
-A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event, formalizing Italy&#8217;s role in supporting NASA&#8217;s Moon Base [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/)
 
 ---
 
@@ -11373,6 +11328,15 @@ BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes&#160;are transport
 BEGINNER’S GUIDE TO AERONAUTICS Winglets Factors of Aerodynamic Drag There are many&#160;factors&#160;which influence the amount of aerodynamic&#160;drag&#160;which a body generates. Drag depends on the&#160;shape,&#160;size,&#160;and&#160;inclination,&#160;of the object, and on&#160;flow conditions&#160;of the air passing the object. For a three dimensional wing, there is an additional component ...
 
 🔗 [Link da Notícia](https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/)
+
+---
+
+### APOD: 2026 December 12 – Phaethon’s Brood
+**Fonte:** Nasa News
+
+APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon&#8217;s Brood Explanation: [&#8230;]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/)
 
 ---
 
