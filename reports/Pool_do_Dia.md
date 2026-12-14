@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 13/12/2026 00:49
+# 📥 Balde de Notícias Brutas - 14/12/2026 00:26
 
-Atualmente existem **1259** notícias aguardando a curadoria do Editor.
+Atualmente existem **1256** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -3474,15 +3474,6 @@ What does an electrician do? Electricity powers the world, and electricians are 
 
 ---
 
-### Space Force’s new MUOS satellites to use Boeing’s 702MP spacecraft platform
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/space-forces-new-muos-satellites-to-use-boeings-702mp-spacecraft-platform/)
-
----
-
 ### Botswana signs the Artemis Accords
 **Fonte:** Space News
 
@@ -5496,15 +5487,6 @@ Wildland fires in early August 2026 pushed air quality to unhealthy levels, dest
 Description This composite of seven images from the Mastcam-Z instrument aboard NASA’s Perseverance Mars rover shows Earth, visible as a small bright dot moving from upper left to lower right, passing behind the Martian moon Phobos on July 2, 2026, 1,907th Martian day, or sol, of the mission. The black background is the result of […]...
 
 🔗 [Link da Notícia](https://science.nasa.gov/photojournal/nasas-perseverance-captures-phobos-and-earth/)
-
----
-
-### Advanced Mini-laboratories Automate Space Station Research
-**Fonte:** Nasa News
-
-The International Space Station hosts hundreds of science experiments at a time. Some experiments can take hours to perform, and researchers need to account for astronauts’ limited time. Fully automated devices, like Redwire’s &#160;ADvanced Space Experiment Processors (ADSEPs), have been designed to conduct more space science with less crew time. Within each ADSEP facility there [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/image-article/advanced-mini-laboratories-automate-space-station-research/)
 
 ---
 
@@ -8244,15 +8226,6 @@ On Sept. 30, 1946, five National Advisory Committee of Aeronautics (NACA) engine
 
 ---
 
-### NASA Highlights Lessons Learned From Swift Boost Mission
-**Fonte:** Nasa News
-
-A commercial mission to boost NASA’s Swift observatory concluded without raising the spacecraft’s orbit, but the agency and industry vendor gained valuable experience that will benefit future in-space servicing programs....
-
-🔗 [Link da Notícia](https://science.nasa.gov/missions/swift/nasa-highlights-lessons-learned-from-swift-boost-mission/)
-
----
-
 ### Quantum Space Executes Launch Processing Agreement with All Points Logistics for Prime Mission
 **Fonte:** Space News
 
@@ -9510,15 +9483,6 @@ APOD Science APOD APOD: 2026 October 28 – The… Today’s APOD Archive Submis
 A national monument since the 1920s, Chiricahua is America’s newest national park....
 
 🔗 [Link da Notícia](https://science.nasa.gov/earth/earth-observatory/the-land-of-the-standing-up-rocks/)
-
----
-
-### NASA Invites Media to Crew Completion of Yearlong Mars Simulation
-**Fonte:** Nasa News
-
-The four volunteers who lived and worked in a simulated NASA Mars mission for more than a year will exit their habitat on Saturday, Oct. 31, after 378 days of isolation in a facility at the agency’s Johnson Space Center in Houston. Health and performance data collected from the simulation can help NASA develop methods [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-invites-media-to-crew-completion-of-yearlong-mars-simulation/)
 
 ---
 
@@ -11025,15 +10989,6 @@ On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a tur
 
 ---
 
-### NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae 
-**Fonte:** Nasa News
-
-See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae....
-
-🔗 [Link da Notícia](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/)
-
----
-
 ### NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud
 **Fonte:** Nasa News
 
@@ -11337,6 +11292,24 @@ BEGINNER’S GUIDE TO AERONAUTICS Winglets Factors of Aerodynamic Drag There are
 APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Phaethon&#8217;s Brood Explanation: [&#8230;]...
 
 🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/)
+
+---
+
+### Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year 
+**Fonte:** Nasa News
+
+The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year.&#160; Kazakhstan [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/)
+
+---
+
+### APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes
+**Fonte:** Nasa News
+
+APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminid Meteors over [&#8230;]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/)
 
 ---
 
