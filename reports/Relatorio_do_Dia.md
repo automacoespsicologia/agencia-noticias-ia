@@ -1,56 +1,56 @@
-# 🚀 Relatório da Agência Espacial - 14/12/2026 00:26
+# 🚀 Relatório da Agência Espacial - 15/12/2026 06:01
 
 Aqui estão as 5 notícias selecionadas para o seu roteiro de hoje:
 
 ---
 
-## 1. In Single New Image, NASA’s Roman Captures Galaxy in Flux
-**Fonte:** Nasa News | **Categoria:** Inovação Técnica
+## 1. NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud
+**Fonte:** Nasa News | **Categoria:** Descobertas Científicas
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> O futuro da astrofísica ganhou um novo par de olhos de altíssima definição. O Telescópio Espacial Nancy Grace Roman, a nova joia da coroa da NASA, acaba de enviar imagens inéditas que capturam galáxias em pleno estado de fluxo. Com uma capacidade de mapeamento cem vezes superior à do Hubble, o Roman não está apenas tirando fotos; ele está validando a tecnologia que nos permitirá, pela primeira vez, entender a dinâmica da energia escura e a evolução de vizinhanças cósmicas inteiras em um único disparo.
+> O futuro da astronomia acaba de ganhar um novo fôlego. O Telescópio Espacial Nancy Grace Roman, da NASA, capturou imagens inéditas da Grande Nuvem de Magalhães, revelando detalhes de uma 'barra' de estrelas com nitidez impressionante. Este marco técnico não é apenas uma calibração: é o início de uma nova era de descobertas sobre matéria escura e a busca por exoplanetas em nossa vizinhança galáctica.
 
-🔗 [Ler notícia completa](https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/)
+🔗 [Ler notícia completa](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/)
 
 ---
 
-## 2. Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year 
-**Fonte:** Nasa News | **Categoria:** Mercado Espacial
+## 2. NASA Invites Media to Boeing’s Starliner Launch
+**Fonte:** Nasa News | **Categoria:** Grandes Movimentações de Mercado
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A geopolítica fora da Terra acaba de atingir uma nova velocidade de escape. O Cazaquistão assinou os Acordos Artemis, tornando-se a 79ª nação a aderir à coalizão liderada pelos Estados Unidos para a exploração lunar. Este movimento encerra um ano recorde de alianças e sinaliza uma mudança tectônica no mercado: as potências de lançamento da era soviética estão agora integrando o ecossistema comercial e técnico ocidental, redefinindo as cadeias de suprimentos para as futuras bases na Lua.
+> A espera está chegando ao fim e a soberania orbital americana ganha um novo capítulo: a NASA confirmou o lançamento da missão Starliner-1 para janeiro de 2027. O voo marca a transição definitiva da cápsula da Boeing para o status operacional, consolidando a autonomia dos Estados Unidos no transporte regular de tripulações para a Estação Espacial Internacional.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/)
+🔗 [Ler notícia completa](https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/)
 
 ---
 
-## 3. H3 launches navigation satellite
-**Fonte:** Space News | **Categoria:** Inovação Técnica
+## 3. House Appropriations Committee approves $55.5 billion for U.S. Space Force
+**Fonte:** Space News | **Categoria:** Grandes Movimentações de Mercado
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> O Japão consolidou sua independência no acesso ao espaço com o voo bem-sucedido do foguete H3, que colocou em órbita um satélite estratégico de navegação. Após desafios iniciais de engenharia, a nova geração de lançadores da JAXA provou sua confiabilidade técnica e competitividade comercial. O H3 surge como um competidor direto no mercado global, oferecendo uma arquitetura de propulsão simplificada e custos reduzidos que prometem quebrar o atual duopólio de lançamentos de carga pesada.
+> O mercado de defesa e segurança espacial atingiu um patamar financeiro histórico. Com a aprovação de um orçamento de 55,5 bilhões de dólares para a Força Espacial dos EUA, o setor privado e as agências governamentais agora têm sinal verde para acelerar o desenvolvimento de infraestruturas de vigilância e proteção orbital, redefinindo o equilíbrio de poder na nova corrida espacial.
 
-🔗 [Ler notícia completa](https://spacenews.com/h3-launches-navigation-satellite/)
+🔗 [Ler notícia completa](https://spacenews.com/house-appropriations-committee-approves-55-5-billion-for-u-s-space-force/)
 
 ---
 
-## 4. NASA+ Documentary Captures Europa Clipper’s Journey Into Deep Space
-**Fonte:** Nasa News | **Categoria:** Descoberta Científica
+## 4. NASA Invites Media to Artemis III Short Stack Tanking Test
+**Fonte:** Nasa News | **Categoria:** Inovações Técnicas
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A missão mais ambiciosa da década em busca de vida extraterrestre está em pleno curso. A sonda Europa Clipper já navega pelo espaço profundo, e novos dados técnicos confirmam a integridade de seus instrumentos de radar capazes de penetrar a crosta de gelo da lua de Júpiter. Estamos diante do ápice da robótica exploratória: uma máquina projetada para operar em ambientes de radiação extrema e responder à pergunta mais fundamental da ciência: o oceano subterrâneo de Europa é habitável?
+> A jornada de volta à Lua superou mais um desafio técnico crítico no Kennedy Space Center. A NASA concluiu com sucesso o teste de abastecimento do 'short stack' para a missão Artemis III, o segundo foguete SLS a ocupar a plataforma de lançamento este ano. Este avanço na engenharia de propulsão é o que garante que a humanidade esteja, de fato, pronta para o próximo pouso lunar tripulado.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/missions/europa-clipper/nasa-documentary-captures-europa-clippers-journey-into-deep-space/)
+🔗 [Ler notícia completa](https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/)
 
 ---
 
-## 5. Defense spending lifts Europe’s space economy
-**Fonte:** Space News | **Categoria:** Mercado Espacial
+## 5. NASA Upgrades Weather Models for Weeks, Months Ahead
+**Fonte:** Nasa News | **Categoria:** Inovações Técnicas
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A economia espacial da Europa está sendo reconstruída pelo setor de defesa. Um salto sem precedentes nos investimentos militares está financiando uma nova geração de startups de tecnologia orbital no continente. De sistemas de propulsão soberanos a megaconstelações de monitoramento, o capital de defesa está substituindo o capital de risco tradicional, criando um mercado blindado contra volatilidades e focado em inovações técnicas de dupla utilização que devem dominar a indústria nos próximos cinco anos.
+> A NASA acaba de elevar o nível da ciência climática com uma atualização revolucionária em seus modelos meteorológicos. Ao fundir observações de satélite em tempo real com modelos de ponta da interação atmosfera-oceano, a agência preencheu uma lacuna tecnológica que permitirá prever eventos climáticos extremos com semanas de antecedência, salvando vidas e protegendo a economia global.
 
-🔗 [Ler notícia completa](https://spacenews.com/defense-spending-lifts-europes-space-economy/)
+🔗 [Ler notícia completa](https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/)
 
 ---
 

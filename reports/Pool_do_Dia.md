@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 14/12/2026 00:26
+# 📥 Balde de Notícias Brutas - 15/12/2026 06:01
 
-Atualmente existem **1256** notícias aguardando a curadoria do Editor.
+Atualmente existem **1258** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -4167,15 +4167,6 @@ The waxing gibbous moon is nestled in the darkness of space in this June 26, 202
 
 ---
 
-### Defense spending lifts Europe’s space economy
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/defense-spending-lifts-europes-space-economy/)
-
----
-
 ### Poland to host new ESA center as government boosts investments in space
 **Fonte:** Space News
 
@@ -5667,15 +5658,6 @@ APOD Science APOD APOD: 2026 August 7 –… Today’s APOD Archive Submissions 
 APOD Science APOD APOD: 2026 August 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD APOD: 2026 August 10 – Three Galaxy Pairs Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. [&#8230;]...
 
 🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod/apod-2026-august-10-three-galaxy-pairs/)
-
----
-
-### H3 launches navigation satellite
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/h3-launches-navigation-satellite/)
 
 ---
 
@@ -10476,15 +10458,6 @@ This Nov. 19, 2026, image shows gastric microtumors grown within an Encapsulates
 
 ---
 
-### NASA+ Documentary Captures Europa Clipper’s Journey Into Deep Space
-**Fonte:** Nasa News
-
-NASA invites the world behind the scenes to witness the story of Europa Clipper’s journey from a far-off vision to a cutting-edge deep space exploration mission with the release of the agency’s newest documentary, “The Europa Concept.” The documentary will air on NASA+, the NASA app, and the agency’s website starting Monday, Nov. 23, and [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/missions/europa-clipper/nasa-documentary-captures-europa-clippers-journey-into-deep-space/)
-
----
-
 ### APOD: 2026 November 23 – The Emergence of Dark Nebula Lynds 1251
 **Fonte:** Nasa News
 
@@ -10980,15 +10953,6 @@ APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submi
 
 ---
 
-### In Single New Image, NASA’s Roman Captures Galaxy in Flux
-**Fonte:** Nasa News
-
-On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image. ...
-
-🔗 [Link da Notícia](https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/)
-
----
-
 ### NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud
 **Fonte:** Nasa News
 
@@ -11295,21 +11259,75 @@ APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissio
 
 ---
 
-### Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year 
-**Fonte:** Nasa News
-
-The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year.&#160; Kazakhstan [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/)
-
----
-
 ### APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes
 **Fonte:** Nasa News
 
 APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminid Meteors over [&#8230;]...
 
 🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/)
+
+---
+
+### APOD: 2026 December 15 – Filaments on the Rotating Sun
+**Fonte:** Nasa News
+
+APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Filaments on the [&#8230;]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/)
+
+---
+
+### Many Shades of Lake Magadi
+**Fonte:** Nasa News
+
+The hypersaline lake in southern Kenya displays various pinks, greens, and reds....
+
+🔗 [Link da Notícia](https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/)
+
+---
+
+### NASA Invites Media to Boeing’s Starliner Launch
+**Fonte:** Nasa News
+
+Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical performance and inform planned spacecraft redesigns needed [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/)
+
+---
+
+### Cyclones Spinning in Opposite Directions
+**Fonte:** Nasa News
+
+The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise. Learn more. Text credit: NASA/Kathryn [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/)
+
+---
+
+### NASA Data to Discovery Challenge
+**Fonte:** Nasa News
+
+The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions....
+
+🔗 [Link da Notícia](https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/)
+
+---
+
+### APOD: 2026 December 14 – Wings of the Seagull Nebula
+**Fonte:** Nasa News
+
+APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Wings of the [&#8230;]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/)
+
+---
+
+### Record Heat in California’s Coastal Waters
+**Fonte:** Nasa News
+
+El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs....
+
+🔗 [Link da Notícia](https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/)
 
 ---
 
