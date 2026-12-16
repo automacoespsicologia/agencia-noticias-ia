@@ -1,56 +1,56 @@
-# 🚀 Relatório da Agência Espacial - 15/12/2026 06:01
+# 🚀 Relatório da Agência Espacial - 16/12/2026 04:03
 
 Aqui estão as 5 notícias selecionadas para o seu roteiro de hoje:
 
 ---
 
-## 1. NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud
-**Fonte:** Nasa News | **Categoria:** Descobertas Científicas
+## 1. Multimedia: NASA Finds New Structures at Solar System’s Edge
+**Fonte:** Nasa News | **Categoria:** Descoberta Científica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> O futuro da astronomia acaba de ganhar um novo fôlego. O Telescópio Espacial Nancy Grace Roman, da NASA, capturou imagens inéditas da Grande Nuvem de Magalhães, revelando detalhes de uma 'barra' de estrelas com nitidez impressionante. Este marco técnico não é apenas uma calibração: é o início de uma nova era de descobertas sobre matéria escura e a busca por exoplanetas em nossa vizinhança galáctica.
+> A fronteira do nosso sistema solar acaba de ficar muito mais nítida. A sonda IMAP da NASA detectou estruturas inéditas na heliosfera, a gigantesca bolha magnética que protege a Terra da radiação cósmica profunda. Essa descoberta não apenas redefine os livros de astronomia, mas é um passo vital para garantir a segurança dos futuros astronautas que se aventurarem além da nossa órbita, revelando detalhes cruciais sobre como o Sol interage com o vácuo interestelar.
 
-🔗 [Ler notícia completa](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/)
+🔗 [Ler notícia completa](https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/)
 
 ---
 
-## 2. NASA Invites Media to Boeing’s Starliner Launch
-**Fonte:** Nasa News | **Categoria:** Grandes Movimentações de Mercado
+## 2. HEO to use Planet satellites for non-Earth imaging
+**Fonte:** Space News | **Categoria:** Inovação Técnica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A espera está chegando ao fim e a soberania orbital americana ganha um novo capítulo: a NASA confirmou o lançamento da missão Starliner-1 para janeiro de 2027. O voo marca a transição definitiva da cápsula da Boeing para o status operacional, consolidando a autonomia dos Estados Unidos no transporte regular de tripulações para a Estação Espacial Internacional.
+> Olhar para a Terra não é mais o único objetivo dos satélites. Em um movimento técnico revolucionário, a HEO fechou uma parceria com a gigante Planet para usar satélites de observação terrestre para fotografar outros objetos no espaço. É o nascimento de uma 'fotografia espacial de vigilância' que permite inspecionar satélites e detritos em tempo real, criando uma camada de segurança essencial para o tráfego orbital intenso que estamos construindo.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/)
+🔗 [Ler notícia completa](https://spacenews.com/heo-to-use-planet-satellites-for-non-earth-imaging/)
 
 ---
 
-## 3. House Appropriations Committee approves $55.5 billion for U.S. Space Force
-**Fonte:** Space News | **Categoria:** Grandes Movimentações de Mercado
+## 3. America’s next economic frontier is 240,000 miles away
+**Fonte:** Space News | **Categoria:** Mercado Espacial
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> O mercado de defesa e segurança espacial atingiu um patamar financeiro histórico. Com a aprovação de um orçamento de 55,5 bilhões de dólares para a Força Espacial dos EUA, o setor privado e as agências governamentais agora têm sinal verde para acelerar o desenvolvimento de infraestruturas de vigilância e proteção orbital, redefinindo o equilíbrio de poder na nova corrida espacial.
+> A nova fronteira econômica da humanidade está a 384 mil quilômetros de distância. Com o avanço de hardware como o lander Blue Ghost da Firefly, a economia cislunar — o espaço entre a Terra e a Lua — está deixando de ser um conceito teórico para se tornar um mercado multibilionário. De logística lunar a mineração e energia solar espacial, estamos presenciando o nascimento de uma infraestrutura industrial que promete transformar a Lua no próximo grande polo comercial do século.
 
-🔗 [Ler notícia completa](https://spacenews.com/house-appropriations-committee-approves-55-5-billion-for-u-s-space-force/)
+🔗 [Ler notícia completa](https://spacenews.com/americas-next-economic-frontier-is-240000-miles-away/)
 
 ---
 
-## 4. NASA Invites Media to Artemis III Short Stack Tanking Test
-**Fonte:** Nasa News | **Categoria:** Inovações Técnicas
+## 4. I Am Artemis: Peter Rossoni
+**Fonte:** Nasa News | **Categoria:** Inovação Técnica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A jornada de volta à Lua superou mais um desafio técnico crítico no Kennedy Space Center. A NASA concluiu com sucesso o teste de abastecimento do 'short stack' para a missão Artemis III, o segundo foguete SLS a ocupar a plataforma de lançamento este ano. Este avanço na engenharia de propulsão é o que garante que a humanidade esteja, de fato, pronta para o próximo pouso lunar tripulado.
+> A comunicação no espaço profundo está prestes a ganhar o equivalente à sua primeira rede de fibra óptica. O sistema de comunicações ópticas da missão Artemis II, liderado por Peter Rossoni, substitui as antigas ondas de rádio por lasers de alta precisão. Essa inovação técnica vai permitir que a humanidade receba transmissões de vídeo em 4K e dados científicos massivos da Lua quase instantaneamente, quebrando o gargalo de dados que limitava a exploração espacial há décadas.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/)
+🔗 [Ler notícia completa](https://www.nasa.gov/missions/artemis/i-am-artemis/i-am-artemis-peter-rossoni/)
 
 ---
 
-## 5. NASA Upgrades Weather Models for Weeks, Months Ahead
-**Fonte:** Nasa News | **Categoria:** Inovações Técnicas
+## 5. Simera Sense and IDOM partner to develop and produce xScape350 optical system as demand for high-resolution EO imagery surges
+**Fonte:** Space News | **Categoria:** Mercado Espacial
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A NASA acaba de elevar o nível da ciência climática com uma atualização revolucionária em seus modelos meteorológicos. Ao fundir observações de satélite em tempo real com modelos de ponta da interação atmosfera-oceano, a agência preencheu uma lacuna tecnológica que permitirá prever eventos climáticos extremos com semanas de antecedência, salvando vidas e protegendo a economia global.
+> A corrida pela ultra-resolução orbital ganhou um novo peso pesado. A parceria estratégica entre a Simera Sense e a IDOM para produzir o sistema óptico xScape350 sinaliza uma movimentação agressiva no mercado de observação terrestre. À medida que governos e empresas privadas exigem imagens cada vez mais detalhadas para defesa e agricultura de precisão, essa colaboração industrial coloca a tecnologia de sensores de próxima geração em escala de produção em massa.
 
-🔗 [Ler notícia completa](https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/)
+🔗 [Ler notícia completa](https://spacenews.com/simera-sense-and-idom-partner-to-develop-and-produce-xscape350-optical-system-as-demand-for-high-resolution-eo-imagery-surges/)
 
 ---
 

@@ -1,4 +1,4 @@
-# 📥 Balde de Notícias Brutas - 15/12/2026 06:01
+# 📥 Balde de Notícias Brutas - 16/12/2026 04:02
 
 Atualmente existem **1258** notícias aguardando a curadoria do Editor.
 
@@ -3363,15 +3363,6 @@ Jason Peterson’s responsibilities for NASA’s Artemis II mission went beyond 
 Peterson credits his military experience with preparing him for the 12-to-16-hour workdays that helped bring the Artemis II test flight around the Moon and into view for audiences around the world....
 
 🔗 [Link da Notícia](https://www.nasa.gov/humans-in-space/i-am-artemis-jason-peterson/)
-
----
-
-### House Appropriations Committee approves $55.5 billion for U.S. Space Force
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/house-appropriations-committee-approves-55-5-billion-for-u-s-space-force/)
 
 ---
 
@@ -10953,15 +10944,6 @@ APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submi
 
 ---
 
-### NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud
-**Fonte:** Nasa News
-
-The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation time to reveal its dense “bar” of stars in all its glory....
-
-🔗 [Link da Notícia](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/)
-
----
-
 ### Satellites in the Thermosphere
 **Fonte:** Nasa News
 
@@ -11067,24 +11049,6 @@ Description NASA’s Curiosity Mars rover captured this close-up look at bumpy c
 In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school focused on place-based learning, contributing to this study – which was part […]...
 
 🔗 [Link da Notícia](https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/)
-
----
-
-### NASA Upgrades Weather Models for Weeks, Months Ahead
-**Fonte:** Nasa News
-
-NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge....
-
-🔗 [Link da Notícia](https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/)
-
----
-
-### NASA Invites Media to Artemis III Short Stack Tanking Test
-**Fonte:** Nasa News
-
-Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. The short stack consists of the core [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/)
 
 ---
 
@@ -11286,15 +11250,6 @@ The hypersaline lake in southern Kenya displays various pinks, greens, and reds.
 
 ---
 
-### NASA Invites Media to Boeing’s Starliner Launch
-**Fonte:** Nasa News
-
-Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical performance and inform planned spacecraft redesigns needed [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/)
-
----
-
 ### Cyclones Spinning in Opposite Directions
 **Fonte:** Nasa News
 
@@ -11328,6 +11283,51 @@ APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissio
 El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs....
 
 🔗 [Link da Notícia](https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/)
+
+---
+
+### Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors 
+**Fonte:** Nasa News
+
+Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration.&#160;&#160; The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who [&#82...
+
+🔗 [Link da Notícia](https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/)
+
+---
+
+### NASA Sets Coverage for Crew-13 Dragon Space Station Relocation
+**Fonte:** Nasa News
+
+Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module&#8217;s forward port for upcoming spacecraft operations. [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/)
+
+---
+
+### Great Egret at NASA Kennedy
+**Fonte:** Nasa News
+
+A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy egret, and herons are some of the more than 330 native and migratory bird species, 25 [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/)
+
+---
+
+### Multimedia: NASA Finds New Structures at Solar System’s Edge
+**Fonte:** Nasa News
+
+During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos. The data unveiled structures like […]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/)
+
+---
+
+### Hubble Reveals the Darker Side of Star Formation
+**Fonte:** Nasa News
+
+This Hubble image features a rarely seen site of star formation, the Coalsack Nebula....
+
+🔗 [Link da Notícia](https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/)
 
 ---
 
