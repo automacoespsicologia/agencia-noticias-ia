@@ -1,56 +1,56 @@
-# 🚀 Relatório da Agência Espacial - 16/12/2026 04:03
+# 🚀 Relatório da Agência Espacial - 16/12/2026 19:15
 
 Aqui estão as 5 notícias selecionadas para o seu roteiro de hoje:
 
 ---
 
-## 1. Multimedia: NASA Finds New Structures at Solar System’s Edge
-**Fonte:** Nasa News | **Categoria:** Descoberta Científica
-
-> 🎙️ **LEAD PARA O NARRADOR:**
-> A fronteira do nosso sistema solar acaba de ficar muito mais nítida. A sonda IMAP da NASA detectou estruturas inéditas na heliosfera, a gigantesca bolha magnética que protege a Terra da radiação cósmica profunda. Essa descoberta não apenas redefine os livros de astronomia, mas é um passo vital para garantir a segurança dos futuros astronautas que se aventurarem além da nossa órbita, revelando detalhes cruciais sobre como o Sol interage com o vácuo interestelar.
-
-🔗 [Ler notícia completa](https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/)
-
----
-
-## 2. HEO to use Planet satellites for non-Earth imaging
+## 1. MVPCU: The Game-Changing Centralized Power Conditioning Unit
 **Fonte:** Space News | **Categoria:** Inovação Técnica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> Olhar para a Terra não é mais o único objetivo dos satélites. Em um movimento técnico revolucionário, a HEO fechou uma parceria com a gigante Planet para usar satélites de observação terrestre para fotografar outros objetos no espaço. É o nascimento de uma 'fotografia espacial de vigilância' que permite inspecionar satélites e detritos em tempo real, criando uma camada de segurança essencial para o tráfego orbital intenso que estamos construindo.
+> A Airbus acaba de apresentar a MVPCU, uma inovação que promete revolucionar a arquitetura elétrica dos satélites modernos. Ao centralizar o condicionamento de energia em uma única unidade de alta performance, essa tecnologia reduz drasticamente a massa e a complexidade das espaçonaves. É um salto de eficiência que permite missões mais ambiciosas e com maior vida útil no ambiente hostil do espaço.
 
-🔗 [Ler notícia completa](https://spacenews.com/heo-to-use-planet-satellites-for-non-earth-imaging/)
-
----
-
-## 3. America’s next economic frontier is 240,000 miles away
-**Fonte:** Space News | **Categoria:** Mercado Espacial
-
-> 🎙️ **LEAD PARA O NARRADOR:**
-> A nova fronteira econômica da humanidade está a 384 mil quilômetros de distância. Com o avanço de hardware como o lander Blue Ghost da Firefly, a economia cislunar — o espaço entre a Terra e a Lua — está deixando de ser um conceito teórico para se tornar um mercado multibilionário. De logística lunar a mineração e energia solar espacial, estamos presenciando o nascimento de uma infraestrutura industrial que promete transformar a Lua no próximo grande polo comercial do século.
-
-🔗 [Ler notícia completa](https://spacenews.com/americas-next-economic-frontier-is-240000-miles-away/)
+🔗 [Ler notícia completa](https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/)
 
 ---
 
-## 4. I Am Artemis: Peter Rossoni
-**Fonte:** Nasa News | **Categoria:** Inovação Técnica
+## 2. Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt
+**Fonte:** Nasa News | **Categoria:** Ciência
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A comunicação no espaço profundo está prestes a ganhar o equivalente à sua primeira rede de fibra óptica. O sistema de comunicações ópticas da missão Artemis II, liderado por Peter Rossoni, substitui as antigas ondas de rádio por lasers de alta precisão. Essa inovação técnica vai permitir que a humanidade receba transmissões de vídeo em 4K e dados científicos massivos da Lua quase instantaneamente, quebrando o gargalo de dados que limitava a exploração espacial há décadas.
+> Como identificar se um planeta distante é habitável? A resposta pode estar no brilho das águas. Cientistas da NASA validaram uma técnica inovadora que utiliza o reflexo da luz solar em superfícies líquidas para caçar oceanos extraterrestres. Usando a sonda OSIRIS-APEX para observar a Terra de uma distância épica, a agência confirmou que esse 'brilho oceânico' é o farol definitivo para encontrarmos nossa próxima casa entre as estrelas.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/missions/artemis/i-am-artemis/i-am-artemis-peter-rossoni/)
+🔗 [Ler notícia completa](https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/)
 
 ---
 
-## 5. Simera Sense and IDOM partner to develop and produce xScape350 optical system as demand for high-resolution EO imagery surges
-**Fonte:** Space News | **Categoria:** Mercado Espacial
+## 3. WRC-27: the next arena for U.S.-China space competition
+**Fonte:** Space News | **Categoria:** Geopolítica e Mercado
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A corrida pela ultra-resolução orbital ganhou um novo peso pesado. A parceria estratégica entre a Simera Sense e a IDOM para produzir o sistema óptico xScape350 sinaliza uma movimentação agressiva no mercado de observação terrestre. À medida que governos e empresas privadas exigem imagens cada vez mais detalhadas para defesa e agricultura de precisão, essa colaboração industrial coloca a tecnologia de sensores de próxima geração em escala de produção em massa.
+> O próximo grande campo de batalha entre as superpotências não será por território, mas por frequências. A conferência WRC-27 surge como o novo ringue estratégico onde Estados Unidos e China disputarão o controle do espectro de rádio. Quem dominar essas larguras de banda definirá os padrões de comunicação, navegação e defesa global para a próxima década de infraestrutura espacial.
 
-🔗 [Ler notícia completa](https://spacenews.com/simera-sense-and-idom-partner-to-develop-and-produce-xscape350-optical-system-as-demand-for-high-resolution-eo-imagery-surges/)
+🔗 [Ler notícia completa](https://spacenews.com/wrc-27-the-next-arena-for-u-s-china-space-competition/)
+
+---
+
+## 4. Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Mission Solution
+**Fonte:** Space News | **Categoria:** Movimentação de Mercado
+
+> 🎙️ **LEAD PARA O NARRADOR:**
+> Consolidação de elite na Europa: quatro gigantes da tecnologia espacial — Simera Sense, Spacemanic, Zaitra e World from Space — uniram forças para criar uma solução de missão de ponta a ponta. A aliança foca em missões 'dual-use', integrando sensores ópticos avançados e inteligência artificial processada em órbita, respondendo diretamente à crescente demanda por autonomia e soberania de dados espaciais.
+
+🔗 [Ler notícia completa](https://spacenews.com/simera-sense-spacemanic-zaitra-and-world-from-space-join-forces-on-an-end-to-end-dual-use-mission-solution/)
+
+---
+
+## 5. The MEO durability crisis: why LEO hardware will fail the new orbital economy 
+**Fonte:** Space News | **Categoria:** Inovação Técnica
+
+> 🎙️ **LEAD PARA O NARRADOR:**
+> A indústria espacial enfrenta um alerta crítico: a crise de durabilidade na Órbita Média, a MEO. Especialistas revelam que hardwares projetados para a órbita baixa estão falhando sob a radiação intensa da órbita média, ameaçando os investimentos da nova economia orbital. A descoberta está forçando uma corrida tecnológica para redesenhar componentes eletrônicos que possam, de fato, sobreviver ao próximo grande salto comercial do setor.
+
+🔗 [Ler notícia completa](https://spacenews.com/the-meo-durability-crisis-why-leo-hardware-will-fail-the-new-orbital-economy/)
 
 ---
 

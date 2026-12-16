@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 16/12/2026 04:02
+# 📥 Balde de Notícias Brutas - 16/12/2026 19:15
 
-Atualmente existem **1258** notícias aguardando a curadoria do Editor.
+Atualmente existem **1262** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -406,15 +406,6 @@ As part of NASA’s SpaceX Crew-13 mission, four crew members from three space a
 The Hashemite Kingdom of Jordan signed the Artemis Accords&#160;Thursday&#160;during a ceremony&#160;hosted by NASA&#160;at the agency’s headquarters in Washington,&#160;becoming the&#160;latest&#160;nation to commit to responsible space exploration to benefit humanity.&#160; &#8220;It is my privilege to welcome Jordan as the newest signatory to the Artemis Accords,&#8221; said NASA Administrator ...
 
 🔗 [Link da Notícia](https://www.nasa.gov/organizations/oiir/nasa-welcomes-jordan-as-63rd-artemis-accords-signatory/)
-
----
-
-### I Am Artemis: Peter Rossoni
-**Fonte:** Nasa News
-
-Listen to this audio excerpt from Peter Rossoni, Orion Artemis II Optical Communications System flight manager: As a child, Peter Rossoni watched the Apollo missions launch with his family. In April 2026, he became a part of NASA’s Artemis II mission, helping enable communications as astronauts journeyed around the Moon. Rossoni’s path to NASA began [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/missions/artemis/i-am-artemis/i-am-artemis-peter-rossoni/)
 
 ---
 
@@ -2983,15 +2974,6 @@ The aurora australis arcs over Earth during an active solar event in this photog
 ...
 
 🔗 [Link da Notícia](https://spacenews.com/blue-origin-begins-rebuilding-new-glenn-pad/)
-
----
-
-### America’s next economic frontier is 240,000 miles away
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/americas-next-economic-frontier-is-240000-miles-away/)
 
 ---
 
@@ -6183,15 +6165,6 @@ APOD Science APOD APOD: 2026 August 17 – A… Today’s APOD Archive Submissio
 
 ---
 
-### HEO to use Planet satellites for non-Earth imaging
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/heo-to-use-planet-satellites-for-non-earth-imaging/)
-
----
-
 ### New EU sanctions target leaders of Russia’s space industry
 **Fonte:** Space News
 
@@ -7593,15 +7566,6 @@ NASA recently awarded $10.5 million to seven organizations nationwide through it
 As part of NASA’s new Inspiration Tour, Reid Wiseman, NASA astronaut and commander of the agency’s Artemis II mission, will highlight America’s strengths in space exploration and aeronautics innovation at the Baltimore Ravens vs. New Orleans Saints game in Baltimore on Sunday, Sept. 20. A Baltimore native, Wiseman is a 27-year Navy veteran and NASA [&#8230;]...
 
 🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-astronaut-reid-wiseman-to-join-nfl-fans-in-baltimore/)
-
----
-
-### Simera Sense and IDOM partner to develop and produce xScape350 optical system as demand for high-resolution EO imagery surges
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/simera-sense-and-idom-partner-to-develop-and-produce-xscape350-optical-system-as-demand-for-high-resolution-eo-imagery-surges/)
 
 ---
 
@@ -11313,21 +11277,93 @@ A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Is
 
 ---
 
-### Multimedia: NASA Finds New Structures at Solar System’s Edge
-**Fonte:** Nasa News
-
-During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos. The data unveiled structures like […]...
-
-🔗 [Link da Notícia](https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/)
-
----
-
 ### Hubble Reveals the Darker Side of Star Formation
 **Fonte:** Nasa News
 
 This Hubble image features a rarely seen site of star formation, the Coalsack Nebula....
 
 🔗 [Link da Notícia](https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/)
+
+---
+
+### MVPCU: The Game-Changing Centralized Power Conditioning Unit
+**Fonte:** Space News
+
+...
+
+🔗 [Link da Notícia](https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/)
+
+---
+
+### Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities
+**Fonte:** Space News
+
+...
+
+🔗 [Link da Notícia](https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/)
+
+---
+
+### The Space Industry’s Next Giant Leap Starts at Purdue
+**Fonte:** Space News
+
+...
+
+🔗 [Link da Notícia](https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/)
+
+---
+
+### OSIRIS-APEX Sees Earth from a Distance
+**Fonte:** Nasa News
+
+NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025,&#160;as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-APEX instrument deck in the foreground while providing a view [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/)
+
+---
+
+### Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt
+**Fonte:** Nasa News
+
+Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth. The findings were published on De...
+
+🔗 [Link da Notícia](https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/)
+
+---
+
+### Contractor to Civil Servant: NASA Welcomes Micah Jones
+**Fonte:** Nasa News
+
+What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For nearly three decades, he has helped build and maintain complex systems, component tubing, and metal piping [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/)
+
+---
+
+### NASA’s Hubble Catches an Exploding Star
+**Fonte:** Nasa News
+
+This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant....
+
+🔗 [Link da Notícia](https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/)
+
+---
+
+### APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula
+**Fonte:** Nasa News
+
+APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. LBN 777: [&#8230;]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/)
+
+---
+
+### Aqua Satellite Eyes Punjab Fires
+**Fonte:** Nasa News
+
+The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India....
+
+🔗 [Link da Notícia](https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/)
 
 ---
 
