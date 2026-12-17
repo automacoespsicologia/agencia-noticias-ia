@@ -1,4 +1,4 @@
-# 📥 Balde de Notícias Brutas - 16/12/2026 19:15
+# 📥 Balde de Notícias Brutas - 17/12/2026 15:34
 
 Atualmente existem **1262** notícias aguardando a curadoria do Editor.
 
@@ -2320,15 +2320,6 @@ One year after Gemini IV astronaut Edward H. White completed NASA’s first spac
 
 ---
 
-### WRC-27: the next arena for U.S.-China space competition
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/wrc-27-the-next-arena-for-u-s-china-space-competition/)
-
----
-
 ### Speed as a Strategic Advantage in Border Monitoring
 **Fonte:** Space News
 
@@ -3091,15 +3082,6 @@ Written by William Farrand, Senior Research Scientist, Space Science Institute E
 Rohit Goeptar was born into a poor family in Suriname, South America,&#160;the kind where both parents work three jobs and they still can only provide food and shelter for their family. At around age six, his family moved to California to start a new life. Only two years later, he moved back to South America [&#8230;]...
 
 🔗 [Link da Notícia](https://www.nasa.gov/centers-and-facilities/kennedy/from-suriname-to-space-rohit-goeptars-shares-his-journey-to-nasa/)
-
----
-
-### The MEO durability crisis: why LEO hardware will fail the new orbital economy 
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/the-meo-durability-crisis-why-leo-hardware-will-fail-the-new-orbital-economy/)
 
 ---
 
@@ -10431,15 +10413,6 @@ For 65 years, NASA’s Johnson Space Center in Houston has helped shape human sp
 
 ---
 
-### Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Mission Solution
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/simera-sense-spacemanic-zaitra-and-world-from-space-join-forces-on-an-end-to-end-dual-use-mission-solution/)
-
----
-
 ### NASA’s Northrop Grumman CRS-25 Mission Overview 
 **Fonte:** Nasa News
 
@@ -11286,15 +11259,6 @@ This Hubble image features a rarely seen site of star formation, the Coalsack Ne
 
 ---
 
-### MVPCU: The Game-Changing Centralized Power Conditioning Unit
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/)
-
----
-
 ### Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities
 **Fonte:** Space News
 
@@ -11319,15 +11283,6 @@ This Hubble image features a rarely seen site of star formation, the Coalsack Ne
 NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025,&#160;as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-APEX instrument deck in the foreground while providing a view [&#8230;]...
 
 🔗 [Link da Notícia](https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/)
-
----
-
-### Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt
-**Fonte:** Nasa News
-
-Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth. The findings were published on De...
-
-🔗 [Link da Notícia](https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/)
 
 ---
 
@@ -11364,6 +11319,51 @@ APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submi
 The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India....
 
 🔗 [Link da Notícia](https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/)
+
+---
+
+### APOD: 2026 December 17 – Geminids Between Winter Walnut Trees
+**Fonte:** Nasa News
+
+APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Between Winter [&#8230;]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/)
+
+---
+
+### Terra’s Parting Shot
+**Fonte:** Nasa News
+
+The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere....
+
+🔗 [Link da Notícia](https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/)
+
+---
+
+### Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim
+**Fonte:** Nasa News
+
+Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover. About one […]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/)
+
+---
+
+### NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!
+**Fonte:** Nasa News
+
+Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power to unravel mysteries from dark energy to distant worlds. Checked out and ready: Roman has […]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/)
+
+---
+
+### EIC: BioSCape – Tracking Biodiversity Using NASA Satellites
+**Fonte:** Nasa News
+
+Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remote sensing to measure and monitor ecosystems. To learn more about […]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/)
 
 ---
 
