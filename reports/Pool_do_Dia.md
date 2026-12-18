@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 17/12/2026 15:34
+# 📥 Balde de Notícias Brutas - 18/12/2026 15:33
 
-Atualmente existem **1262** notícias aguardando a curadoria do Editor.
+Atualmente existem **1270** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -3996,15 +3996,6 @@ Your challenge is to tell us the location of the satellite image and why it is i
 
 ---
 
-### Where Venezuela’s Earthquakes Shifted the Ground
-**Fonte:** Nasa News
-
-Radar data from the NISAR satellite show that La Guaira and nearby areas experienced significant ground displacement from the June 2026 temblors....
-
-🔗 [Link da Notícia](https://science.nasa.gov/earth/earth-observatory/where-venezuelas-earthquakes-shifted-the-ground/)
-
----
-
 ### Principal Investigator and Quality Assessment Reports Evaluate Umbra Synthetic Aperture Radar Data
 **Fonte:** Nasa News
 
@@ -4776,15 +4767,6 @@ Crews at NASA’s Michoud Assembly Facility in New Orleans transport the 130-f
 After eight months aboard the International Space Station for his first mission, NASA astronaut Chris Williams is preparing to return to Earth. During his assignment, Williams contributed to research for new cancer treatments, advanced the production of materials to improve computers and electronics, ventured into the vacuum of space to complete two spacewalks, and much [&#8230;]...
 
 🔗 [Link da Notícia](https://www.nasa.gov/missions/station/iss-research/nasa-astronaut-chris-williams-closes-out-space-station-mission/)
-
----
-
-### ULA deals with financial challenges caused by Vulcan grounding
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/ula-deals-with-financial-challenges-caused-by-vulcan-grounding/)
 
 ---
 
@@ -5829,15 +5811,6 @@ As NASA&#160;prepares&#160;to return astronauts to the lunar surface&#160;for&#1
 The International Space Station has been busy throughout 2026, as it continues to be a bustling workspace for astronauts conducting a variety of scientific experiments that lay the groundwork for missions to the Moon and beyond. NASA’s Artemis II mission in April was the first crewed flight around the Moon in more than 50 years, [&#8230;]...
 
 🔗 [Link da Notícia](https://www.nasa.gov/missions/station/iss-research/nasa-shares-station-research-today-supporting-moon-mars-tomorrow/)
-
----
-
-### Virgin Galactic delays resumption of commercial flights to 2027
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/virgin-galactic-delays-resumption-of-commercial-flights-to-2027/)
 
 ---
 
@@ -11331,15 +11304,6 @@ APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissio
 
 ---
 
-### Terra’s Parting Shot
-**Fonte:** Nasa News
-
-The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere....
-
-🔗 [Link da Notícia](https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/)
-
----
-
 ### Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim
 **Fonte:** Nasa News
 
@@ -11349,21 +11313,129 @@ Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In 
 
 ---
 
-### NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!
-**Fonte:** Nasa News
-
-Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power to unravel mysteries from dark energy to distant worlds. Checked out and ready: Roman has […]...
-
-🔗 [Link da Notícia](https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/)
-
----
-
 ### EIC: BioSCape – Tracking Biodiversity Using NASA Satellites
 **Fonte:** Nasa News
 
 Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remote sensing to measure and monitor ecosystems. To learn more about […]...
 
 🔗 [Link da Notícia](https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/)
+
+---
+
+### Using space to fix the weather forecast with Rei Goffer
+**Fonte:** Space News
+
+...
+
+🔗 [Link da Notícia](https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/)
+
+---
+
+### Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem
+**Fonte:** Space News
+
+...
+
+🔗 [Link da Notícia](https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/)
+
+---
+
+### Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission
+**Fonte:** Space News
+
+...
+
+🔗 [Link da Notícia](https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/)
+
+---
+
+### Venus Atmosphere and Cloud Particle Sample Return for Astrobiology
+**Fonte:** Nasa News
+
+Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/)
+
+---
+
+### The Ribbon: Structure Free Sail for Solar Polar Observation
+**Fonte:** Nasa News
+
+Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement, the key questions remaining after Phase I (in which a practical [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/)
+
+---
+
+### Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)
+**Fonte:** Nasa News
+
+Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science with a [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/)
+
+---
+
+### LEAP: Legged Exploration Across the Plume
+**Fonte:** Nasa News
+
+Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn&#8217;s icy moon Enceladus. In phase I of this work, we identified scientific objectives for studying Enceladus&#8217; jets and candidate instruments for doing so; studied the feasibility of designing [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/)
+
+---
+
+### A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]
+**Fonte:** Nasa News
+
+Ryan SprengerFauna Bio Inc. The overall purpose of this program is to apply hibernation in space travel while concurrently enhancing real-time physiological recording capabilities in space. The necessity of whole-organism, physiological recording for countermeasure development remains despite advances in cell and tissue techniques that do not recapitulate true system physiology where complex, mult...
+
+🔗 [Link da Notícia](https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/)
+
+---
+
+### Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice
+**Fonte:** Nasa News
+
+Jan SpacekFoundation for Applied Molecular Evolution The Agnostic Life Finder, or ALF, provides a new way to search for life in Martian ice by including unknown life forms in the search and improving detection sensitivity by orders of magnitude.&#160;ALF is based on the Polyelectrolyte Theory of the Gene, which proposes that Darwinian evolution universally requires [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/)
+
+---
+
+### Hybrid Observatory for Earthlike Exoplanets (HOEE)
+**Fonte:** Nasa News
+
+John MatherNASA Goddard Space Flight Center&#160; The objective of this Phase II study is to advance the mission architecture for the Hybrid Observatory for Earthlike Exoplanets (HOEE). HOEE combines a 100-meter-diameter deployable starshade in space with the world&#8217;s largest upcoming ground-based telescopes, the European Extremely Large Telescope (EELT) and the Giant Magellan Telescope (GMT)...
+
+🔗 [Link da Notícia](https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/)
+
+---
+
+### ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond LaunchVehicle Constraints
+**Fonte:** Nasa News
+
+Dakota LabineThinkOrbital Incorporated ThinkOrbital proposes continuing feasibility development of ThinkPlatform, a Space DryDock concept for constructing very large spacecraft and orbital infrastructure in space. The Phase I study found that in-space welded construction is not always superior to terrestrial manufacturing, but becomes compelling when mission volume exceeds practical launch-vehicle...
+
+🔗 [Link da Notícia](https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints/)
+
+---
+
+### MitoMars Phase II: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance
+**Fonte:** Nasa News
+
+Robert Hinshaw&#160;NASA Ames Research Center&#160; MitoMars Phase II aims to further establish the biological and engineering feasibility of mitochondrial replacement therapy as a reactive countermeasure to space radiation exposure enabling sustained human space exploration. Astronauts on deep space missions will be subject to cellular degeneration akin to accelerated aging due in large part to r...
+
+🔗 [Link da Notícia](https://www.nasa.gov/general/mitomars-phase-ii-targeted-mitochondria-replacement-therapy-to-boost-deep-space-endurance/)
+
+---
+
+### Exploring Venus with Electrolysis (EVE)
+**Fonte:** Nasa News
+
+Michael HechtPlanetary Science Institute In Phase I studies of Exploring Venus with Electrolysis (EVE), we demonstrated the viability of using solid oxide electrolysis (SOE) to replenish buoyant gases in a Venus balloon as they leak from pinholes in the balloon envelope, and reversal of that process to provide nightside power with a solid oxide fuel [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/directorates/stmd/niac/exploring-venus-with-electrolysis-eve-2/)
 
 ---
 
