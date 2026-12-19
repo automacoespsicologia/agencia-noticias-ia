@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 18/12/2026 15:33
+# 📥 Balde de Notícias Brutas - 19/12/2026 14:51
 
-Atualmente existem **1270** notícias aguardando a curadoria do Editor.
+Atualmente existem **1274** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -11358,24 +11358,6 @@ Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venu
 
 ---
 
-### The Ribbon: Structure Free Sail for Solar Polar Observation
-**Fonte:** Nasa News
-
-Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement, the key questions remaining after Phase I (in which a practical [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/)
-
----
-
-### Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)
-**Fonte:** Nasa News
-
-Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science with a [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/)
-
----
-
 ### LEAP: Legged Exploration Across the Plume
 **Fonte:** Nasa News
 
@@ -11394,15 +11376,6 @@ Ryan SprengerFauna Bio Inc. The overall purpose of this program is to apply hibe
 
 ---
 
-### Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice
-**Fonte:** Nasa News
-
-Jan SpacekFoundation for Applied Molecular Evolution The Agnostic Life Finder, or ALF, provides a new way to search for life in Martian ice by including unknown life forms in the search and improving detection sensitivity by orders of magnitude.&#160;ALF is based on the Polyelectrolyte Theory of the Gene, which proposes that Darwinian evolution universally requires [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/)
-
----
-
 ### Hybrid Observatory for Earthlike Exoplanets (HOEE)
 **Fonte:** Nasa News
 
@@ -11412,30 +11385,93 @@ John MatherNASA Goddard Space Flight Center&#160; The objective of this Phase II
 
 ---
 
-### ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond LaunchVehicle Constraints
-**Fonte:** Nasa News
-
-Dakota LabineThinkOrbital Incorporated ThinkOrbital proposes continuing feasibility development of ThinkPlatform, a Space DryDock concept for constructing very large spacecraft and orbital infrastructure in space. The Phase I study found that in-space welded construction is not always superior to terrestrial manufacturing, but becomes compelling when mission volume exceeds practical launch-vehicle...
-
-🔗 [Link da Notícia](https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints/)
-
----
-
-### MitoMars Phase II: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance
-**Fonte:** Nasa News
-
-Robert Hinshaw&#160;NASA Ames Research Center&#160; MitoMars Phase II aims to further establish the biological and engineering feasibility of mitochondrial replacement therapy as a reactive countermeasure to space radiation exposure enabling sustained human space exploration. Astronauts on deep space missions will be subject to cellular degeneration akin to accelerated aging due in large part to r...
-
-🔗 [Link da Notícia](https://www.nasa.gov/general/mitomars-phase-ii-targeted-mitochondria-replacement-therapy-to-boost-deep-space-endurance/)
-
----
-
 ### Exploring Venus with Electrolysis (EVE)
 **Fonte:** Nasa News
 
 Michael HechtPlanetary Science Institute In Phase I studies of Exploring Venus with Electrolysis (EVE), we demonstrated the viability of using solid oxide electrolysis (SOE) to replenish buoyant gases in a Venus balloon as they leak from pinholes in the balloon envelope, and reversal of that process to provide nightside power with a solid oxide fuel [&#8230;]...
 
 🔗 [Link da Notícia](https://www.nasa.gov/directorates/stmd/niac/exploring-venus-with-electrolysis-eve-2/)
+
+---
+
+### APOD: 2026 December 19 – Pinhole Panorama Solargraph
+**Fonte:** Nasa News
+
+APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama [&#8230;]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/)
+
+---
+
+### Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data
+**Fonte:** Nasa News
+
+Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/)
+
+---
+
+### Space Technology Early Stage Innovations Smallsat Technology Partnerships Released
+**Fonte:** Nasa News
+
+The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled "Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).” ...
+
+🔗 [Link da Notícia](https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/)
+
+---
+
+### NASA-Supported Mission to Test Cryogenic Propellant Technologies 
+**Fonte:** Nasa News
+
+An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.&#160; Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta&#160;Space in collaboration with NASA, [...
+
+🔗 [Link da Notícia](https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/)
+
+---
+
+### NASA Takes Quantum Communications to Skies
+**Fonte:** Nasa News
+
+In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/aeronautics/quantum-communications-first/)
+
+---
+
+### Space Station Festivities
+**Fonte:** Nasa News
+
+NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station&#8217;s Unity module on Dec. 14, 2026. Image credit: NASA...
+
+🔗 [Link da Notícia](https://www.nasa.gov/image-article/space-station-festivities/)
+
+---
+
+### NASA’s Dragonfly Gears Up to Probe Titan, Element by Element
+**Fonte:** Nasa News
+
+Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July […]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/)
+
+---
+
+### EIC: Earth Science Technology Office
+**Fonte:** Nasa News
+
+The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the […]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/svs/eic-earth-science-technology-office/)
+
+---
+
+### NASA Announces New Awards for 11 Innovative Aerospace Concepts 
+**Fonte:** Nasa News
+
+NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons.&#160; The multi-phase program funds early-stage ideas that could transform future NASA missions [...
+
+🔗 [Link da Notícia](https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/)
 
 ---
 

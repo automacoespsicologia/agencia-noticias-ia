@@ -1,56 +1,56 @@
-# 🚀 Relatório da Agência Espacial - 18/12/2026 15:33
+# 🚀 Relatório da Agência Espacial - 19/12/2026 14:51
 
 Aqui estão as 5 notícias selecionadas para o seu roteiro de hoje:
 
 ---
 
-## 1. Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)
+## 1. NASA Takes Quantum Communications to Skies
 **Fonte:** Nasa News | **Categoria:** Inovação Técnica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> Imagine um avião movido a energia solar sobrevoando as vastas crateras de Marte. O conceito MAGGIE acaba de provar sua viabilidade técnica, prometendo uma revolução na exploração aérea do Planeta Vermelho com decolagens verticais e um alcance científico sem precedentes, indo muito além do que o helicóptero Ingenuity jamais sonhou.
+> A NASA acaba de quebrar uma barreira fundamental na segurança de dados: a primeira comunicação quântica bem-sucedida entre um avião em voo e uma base terrestre. Usando partículas individuais de luz para transmitir informações, os pesquisadores do Glenn Research Center estão pavimentando o caminho para uma internet espacial impossível de ser hackeada, garantindo o futuro das comunicações sigilosas em órbita.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/)
-
----
-
-## 2. ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond LaunchVehicle Constraints
-**Fonte:** Nasa News | **Categoria:** Movimentação de Mercado
-
-> 🎙️ **LEAD PARA O NARRADOR:**
-> A construção no espaço está prestes a abandonar as limitações dos tamanhos dos foguetes terrestres. Com o projeto ThinkPlatform, a visão de 'estaleiros orbitais' autônomos ganha força total, permitindo que megestruturas e naves gigantescas sejam soldadas e montadas diretamente no vácuo, transformando a logística da economia interplanetária.
-
-🔗 [Ler notícia completa](https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints/)
+🔗 [Ler notícia completa](https://www.nasa.gov/aeronautics/quantum-communications-first/)
 
 ---
 
-## 3. MitoMars Phase II: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance
+## 2. NASA’s Dragonfly Gears Up to Probe Titan, Element by Element
 **Fonte:** Nasa News | **Categoria:** Descoberta Científica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A sobrevivência humana em missões para Marte pode depender de uma inovação radical na biologia celular. A NASA está avançando na Fase II da terapia MitoMars, uma técnica de substituição mitocondrial projetada para atuar como um escudo biológico, protegendo e restaurando o corpo dos astronautas contra os danos devastadores da radiação cósmica profunda.
+> A missão mais ambiciosa para os confins do Sistema Solar ganha corpo: a NASA concluiu a integração do espectrômetro de raios gama e nêutrons no Dragonfly, o drone que explorará Titã. Estamos um passo mais perto de analisar, elemento por elemento, a química orgânica da lua de Saturno que mais se assemelha à Terra primitiva, em busca de pistas sobre a origem da vida.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/general/mitomars-phase-ii-targeted-mitochondria-replacement-therapy-to-boost-deep-space-endurance/)
+🔗 [Ler notícia completa](https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/)
 
 ---
 
-## 4. The Ribbon: Structure Free Sail for Solar Polar Observation
+## 3. NASA Announces New Awards for 11 Innovative Aerospace Concepts 
 **Fonte:** Nasa News | **Categoria:** Inovação Técnica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> Uma nova forma de navegar pelo sistema solar acaba de surgir, rompendo com décadas de limitações na engenharia. A tecnologia 'The Ribbon' utiliza uma vela solar difrativa sem estrutura rígida para observar os polos do Sol, uma solução elegante e leve que abre caminho para manobras orbitais que antes eram consideradas impossíveis.
+> Robôs saltadores em luas geladas e novas terapias de proteção contra radiação para astronautas: o programa NIAC da NASA acaba de selecionar 11 conceitos revolucionários que parecem saídos da ficção científica. São investimentos estratégicos em tecnologias de 'alto risco e alto retorno' que podem redefinir completamente os limites da exploração humana no espaço profundo.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/)
+🔗 [Ler notícia completa](https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/)
 
 ---
 
-## 5. Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice
-**Fonte:** Nasa News | **Categoria:** Descoberta Científica
+## 4. NASA-Supported Mission to Test Cryogenic Propellant Technologies 
+**Fonte:** Nasa News | **Categoria:** Inovação Técnica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A caçada por vida em Marte acaba de ganhar uma ferramenta definitiva. O sistema Agnostic Life Finder, ou ALF, utiliza uma nova teoria de polieletrolitos para buscar assinaturas biológicas no gelo marciano, sendo capaz de detectar inclusive formas de vida com química completamente diferente da Terra, elevando a sensibilidade da detecção a níveis históricos.
+> O grande gargalo das viagens interplanetárias está prestes a ser resolvido. A missão LOXSAT, que será lançada da Nova Zelândia, vai testar em órbita tecnologias críticas de gerenciamento de propelentes criogênicos. Dominar o armazenamento e transferência desses combustíveis supergelados no vácuo é o que permitirá que a humanidade finalmente estabeleça postos avançados na Lua e em Marte.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/)
+🔗 [Ler notícia completa](https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/)
+
+---
+
+## 5. A Collage Showing 49 Drill Holes Made by NASA’s Curiosity Mars Rover
+**Fonte:** Nasa News | **Categoria:** Ciência
+
+> 🎙️ **LEAD PARA O NARRADOR:**
+> Cinco mil dias e 49 perfurações depois, o Curiosity prova que é o geólogo mais resiliente da história de Marte. Uma nova colagem revelada pela NASA mostra o legado de amostras coletadas pelo robô, transformando cada buraco no solo marciano em um capítulo essencial para entendermos se o Planeta Vermelho já teve condições de sustentar vida microbiana.
+
+🔗 [Ler notícia completa](https://science.nasa.gov/photojournal/a-collage-showing-49-drill-holes-made-by-nasas-curiosity-mars-rover/)
 
 ---
 

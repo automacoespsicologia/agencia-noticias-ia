@@ -10108,15 +10108,6 @@
       "tentativas": 0
     },
     {
-      "title": "A Collage Showing 49 Drill Holes Made by NASA’s Curiosity Mars Rover",
-      "link": "https://science.nasa.gov/photojournal/a-collage-showing-49-drill-holes-made-by-nasas-curiosity-mars-rover/",
-      "description": "Description This collage shows 49 drill holes captured by NASA’s Curiosity Mars rover as of November 2026. Each hole represents a sample collected from rocks on the Martian surface; Curiosity’s drill, located on the end of its robotic arm, drops pulverized rock samples into instruments in its belly that analyze their composition. These images were […]",
-      "pub_date": "Mon, 16 Nov 2026 22:05:23 +0000",
-      "source": "Nasa News",
-      "data_coleta": "2026-11-17",
-      "tentativas": 0
-    },
-    {
       "title": "NASA Receives 16th Consecutive ‘Clean’ Financial Audit Opinion",
       "link": "https://www.nasa.gov/news-release/nasa-receives-16th-consecutive-clean-financial-audit-opinion/",
       "description": "For the 16th consecutive year, NASA has received an unmodified, or “clean,” opinion from an external auditor on its fiscal year 2026 financial statements. The rating is the best possible audit opinion, certifying that NASA’s financial statements conform with Generally Accepted Accounting Principles for federal agencies and accurately present the agency’s financial position. “Our responsibility [&#8230;]",
@@ -11383,6 +11374,51 @@
       "pub_date": "Fri, 18 Dec 2026 15:17:31 +0000",
       "source": "Nasa News",
       "data_coleta": "2026-12-18",
+      "tentativas": 0
+    },
+    {
+      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+      "description": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama [&#8230;]",
+      "pub_date": "Sat, 19 Dec 2026 05:05:00 +0000",
+      "source": "Nasa News",
+      "data_coleta": "2026-12-19",
+      "tentativas": 0
+    },
+    {
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+      "description": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due [&#8230;]",
+      "pub_date": "Sat, 19 Dec 2026 03:21:02 +0000",
+      "source": "Nasa News",
+      "data_coleta": "2026-12-19",
+      "tentativas": 0
+    },
+    {
+      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+      "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+      "description": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).” ",
+      "pub_date": "Fri, 18 Dec 2026 23:22:21 +0000",
+      "source": "Nasa News",
+      "data_coleta": "2026-12-19",
+      "tentativas": 0
+    },
+    {
+      "title": "Space Station Festivities",
+      "link": "https://www.nasa.gov/image-article/space-station-festivities/",
+      "description": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station&#8217;s Unity module on Dec. 14, 2026. Image credit: NASA",
+      "pub_date": "Fri, 18 Dec 2026 17:10:13 +0000",
+      "source": "Nasa News",
+      "data_coleta": "2026-12-19",
+      "tentativas": 0
+    },
+    {
+      "title": "EIC: Earth Science Technology Office",
+      "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+      "description": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the […]",
+      "pub_date": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "source": "Nasa News",
+      "data_coleta": "2026-12-19",
       "tentativas": 0
     }
   ]
