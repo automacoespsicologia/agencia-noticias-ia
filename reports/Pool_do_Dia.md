@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 19/12/2026 14:51
+# 📥 Balde de Notícias Brutas - 20/12/2026 15:00
 
-Atualmente existem **1274** notícias aguardando a curadoria do Editor.
+Atualmente existem **1270** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -10116,15 +10116,6 @@ For many astronauts, the spectacular sight of lightning stands out when looking 
 
 ---
 
-### A Collage Showing 49 Drill Holes Made by NASA’s Curiosity Mars Rover
-**Fonte:** Nasa News
-
-Description This collage shows 49 drill holes captured by NASA’s Curiosity Mars rover as of November 2026. Each hole represents a sample collected from rocks on the Martian surface; Curiosity’s drill, located on the end of its robotic arm, drops pulverized rock samples into instruments in its belly that analyze their composition. These images were […]...
-
-🔗 [Link da Notícia](https://science.nasa.gov/photojournal/a-collage-showing-49-drill-holes-made-by-nasas-curiosity-mars-rover/)
-
----
-
 ### NASA Receives 16th Consecutive ‘Clean’ Financial Audit Opinion
 **Fonte:** Nasa News
 
@@ -11421,39 +11412,12 @@ The National Aeronautics and Space Administration (NASA) Headquarters has releas
 
 ---
 
-### NASA-Supported Mission to Test Cryogenic Propellant Technologies 
-**Fonte:** Nasa News
-
-An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.&#160; Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta&#160;Space in collaboration with NASA, [...
-
-🔗 [Link da Notícia](https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/)
-
----
-
-### NASA Takes Quantum Communications to Skies
-**Fonte:** Nasa News
-
-In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/aeronautics/quantum-communications-first/)
-
----
-
 ### Space Station Festivities
 **Fonte:** Nasa News
 
 NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station&#8217;s Unity module on Dec. 14, 2026. Image credit: NASA...
 
 🔗 [Link da Notícia](https://www.nasa.gov/image-article/space-station-festivities/)
-
----
-
-### NASA’s Dragonfly Gears Up to Probe Titan, Element by Element
-**Fonte:** Nasa News
-
-Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July […]...
-
-🔗 [Link da Notícia](https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/)
 
 ---
 
@@ -11466,12 +11430,12 @@ The Earth Science Technology Office (ESTO) is a NASA program within the Earth Sc
 
 ---
 
-### NASA Announces New Awards for 11 Innovative Aerospace Concepts 
+### APOD: 2026 December 20 – Solstice: A Year of California Sunsets
 **Fonte:** Nasa News
 
-NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons.&#160; The multi-phase program funds early-stage ideas that could transform future NASA missions [...
+APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year [&#8230;]...
 
-🔗 [Link da Notícia](https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/)
+🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/)
 
 ---
 

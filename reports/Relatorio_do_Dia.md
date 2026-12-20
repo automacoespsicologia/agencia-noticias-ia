@@ -1,56 +1,56 @@
-# 🚀 Relatório da Agência Espacial - 19/12/2026 14:51
+# 🚀 Relatório da Agência Espacial - 20/12/2026 15:00
 
 Aqui estão as 5 notícias selecionadas para o seu roteiro de hoje:
 
 ---
 
-## 1. NASA Takes Quantum Communications to Skies
+## 1. A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]
 **Fonte:** Nasa News | **Categoria:** Inovação Técnica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A NASA acaba de quebrar uma barreira fundamental na segurança de dados: a primeira comunicação quântica bem-sucedida entre um avião em voo e uma base terrestre. Usando partículas individuais de luz para transmitir informações, os pesquisadores do Glenn Research Center estão pavimentando o caminho para uma internet espacial impossível de ser hackeada, garantindo o futuro das comunicações sigilosas em órbita.
+> A hibernação humana está saindo da ficção científica e entrando nos laboratórios de elite da NASA. O novo projeto STASH está desenvolvendo uma suíte fisiológica para induzir o estado de torpor em viagens interplanetárias, o que pode reduzir drasticamente o consumo de recursos e proteger a saúde dos astronautas em missões de anos rumo ao Planeta Vermelho.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/aeronautics/quantum-communications-first/)
-
----
-
-## 2. NASA’s Dragonfly Gears Up to Probe Titan, Element by Element
-**Fonte:** Nasa News | **Categoria:** Descoberta Científica
-
-> 🎙️ **LEAD PARA O NARRADOR:**
-> A missão mais ambiciosa para os confins do Sistema Solar ganha corpo: a NASA concluiu a integração do espectrômetro de raios gama e nêutrons no Dragonfly, o drone que explorará Titã. Estamos um passo mais perto de analisar, elemento por elemento, a química orgânica da lua de Saturno que mais se assemelha à Terra primitiva, em busca de pistas sobre a origem da vida.
-
-🔗 [Ler notícia completa](https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/)
+🔗 [Ler notícia completa](https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/)
 
 ---
 
-## 3. NASA Announces New Awards for 11 Innovative Aerospace Concepts 
+## 2. Exploring Venus with Electrolysis (EVE)
 **Fonte:** Nasa News | **Categoria:** Inovação Técnica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> Robôs saltadores em luas geladas e novas terapias de proteção contra radiação para astronautas: o programa NIAC da NASA acaba de selecionar 11 conceitos revolucionários que parecem saídos da ficção científica. São investimentos estratégicos em tecnologias de 'alto risco e alto retorno' que podem redefinir completamente os limites da exploração humana no espaço profundo.
+> Explorar Vênus acaba de se tornar uma possibilidade real com uma nova quebra de paradigma químico. O projeto EVE validou o uso de eletrólise de óxido sólido para reaproveitar gases em balões de exploração, permitindo que sondas científicas sobrevivam por longos períodos na atmosfera ácida e hostil do nosso vizinho planetário.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/)
+🔗 [Ler notícia completa](https://www.nasa.gov/directorates/stmd/niac/exploring-venus-with-electrolysis-eve-2/)
 
 ---
 
-## 4. NASA-Supported Mission to Test Cryogenic Propellant Technologies 
-**Fonte:** Nasa News | **Categoria:** Inovação Técnica
+## 3. SpaceX’s only problem is finding more space to work with
+**Fonte:** Space News | **Categoria:** Mercado
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> O grande gargalo das viagens interplanetárias está prestes a ser resolvido. A missão LOXSAT, que será lançada da Nova Zelândia, vai testar em órbita tecnologias críticas de gerenciamento de propelentes criogênicos. Dominar o armazenamento e transferência desses combustíveis supergelados no vácuo é o que permitirá que a humanidade finalmente estabeleça postos avançados na Lua e em Marte.
+> O império de Elon Musk enfrenta um teto inesperado: a falta de 'espaço' no espaço. Com a expansão agressiva da rede Starlink, o mercado espacial global agora corre contra o tempo para resolver o congestionamento orbital e a saturação de espectro, desafios que podem travar a próxima fase das megaconstelações satelitais.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/)
+🔗 [Ler notícia completa](https://spacenews.com/spacexs-only-problem-is-finding-more-space-to-work-with/)
 
 ---
 
-## 5. A Collage Showing 49 Drill Holes Made by NASA’s Curiosity Mars Rover
+## 4. NASA’s Hubble Offers Cosmic Sampler of Targets for Roman
 **Fonte:** Nasa News | **Categoria:** Ciência
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> Cinco mil dias e 49 perfurações depois, o Curiosity prova que é o geólogo mais resiliente da história de Marte. Uma nova colagem revelada pela NASA mostra o legado de amostras coletadas pelo robô, transformando cada buraco no solo marciano em um capítulo essencial para entendermos se o Planeta Vermelho já teve condições de sustentar vida microbiana.
+> O veterano telescópio Hubble acaba de entregar um 'mapa do tesouro' para seu sucessor, o Nancy Grace Roman. Através de um novo catálogo de lentes gravitacionais complexas, a NASA preparou o terreno para que a próxima geração de observatórios desvende os segredos da matéria escura e a expansão do nosso universo com precisão inédita.
 
-🔗 [Ler notícia completa](https://science.nasa.gov/photojournal/a-collage-showing-49-drill-holes-made-by-nasas-curiosity-mars-rover/)
+🔗 [Ler notícia completa](https://science.nasa.gov/missions/hubble/nasas-hubble-offers-cosmic-sampler-of-targets-for-roman/)
+
+---
+
+## 5. Hybrid Observatory for Earthlike Exoplanets (HOEE)
+**Fonte:** Nasa News | **Categoria:** Inovação Técnica
+
+> 🎙️ **LEAD PARA O NARRADOR:**
+> A busca por uma 'Terra 2.0' ganhou um aliado colossal. O projeto HOEE avançou no desenvolvimento de um escudo estelar de 100 metros de diâmetro que será lançado ao espaço para bloquear o brilho de estrelas distantes, permitindo que telescópios terrestres gigantes capturem fotografias diretas de exoplanetas potencialmente habitáveis.
+
+🔗 [Ler notícia completa](https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/)
 
 ---
 
