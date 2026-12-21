@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 20/12/2026 15:00
+# 📥 Balde de Notícias Brutas - 21/12/2026 18:33
 
-Atualmente existem **1270** notícias aguardando a curadoria do Editor.
+Atualmente existem **1268** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -4425,15 +4425,6 @@ The expansive mudflats, sandy beaches, and mangrove forests of the Bijagós arch
 The Republic of Serbia signed the Artemis Accords Thursday during a ceremony hosted by NASA at the agency’s Headquarters in Washington, becoming the 69th nation to join a large community of like-minded nations committed to the peaceful, transparent, and responsible exploration of space. “Serbia’s connection to NASA reaches back to the Apollo program, when the [&#8230;]...
 
 🔗 [Link da Notícia](https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-welcomes-serbia-as-newest-artemis-accords-signatory/)
-
----
-
-### SpaceX’s only problem is finding more space to work with
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/spacexs-only-problem-is-finding-more-space-to-work-with/)
 
 ---
 
@@ -9927,15 +9918,6 @@ Written by Susanne P. Schwenzer, Professor of Planetary Mineralogy at The Open U
 
 ---
 
-### NASA’s Hubble Offers Cosmic Sampler of Targets for Roman
-**Fonte:** Nasa News
-
-A gallery of gravitational lenses captured by NASA’s Hubble Space Telescope showcases the diversity of this cosmic phenomenon and lays the groundwork for follow-up observations by the Nancy Grace Roman Space Telescope....
-
-🔗 [Link da Notícia](https://science.nasa.gov/missions/hubble/nasas-hubble-offers-cosmic-sampler-of-targets-for-roman/)
-
----
-
 ### Through NASA’s Lens: Capturing Space Shuttle Endeavour’s Move to LA
 **Fonte:** Nasa News
 
@@ -11358,33 +11340,6 @@ Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine t
 
 ---
 
-### A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]
-**Fonte:** Nasa News
-
-Ryan SprengerFauna Bio Inc. The overall purpose of this program is to apply hibernation in space travel while concurrently enhancing real-time physiological recording capabilities in space. The necessity of whole-organism, physiological recording for countermeasure development remains despite advances in cell and tissue techniques that do not recapitulate true system physiology where complex, mult...
-
-🔗 [Link da Notícia](https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/)
-
----
-
-### Hybrid Observatory for Earthlike Exoplanets (HOEE)
-**Fonte:** Nasa News
-
-John MatherNASA Goddard Space Flight Center&#160; The objective of this Phase II study is to advance the mission architecture for the Hybrid Observatory for Earthlike Exoplanets (HOEE). HOEE combines a 100-meter-diameter deployable starshade in space with the world&#8217;s largest upcoming ground-based telescopes, the European Extremely Large Telescope (EELT) and the Giant Magellan Telescope (GMT)...
-
-🔗 [Link da Notícia](https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/)
-
----
-
-### Exploring Venus with Electrolysis (EVE)
-**Fonte:** Nasa News
-
-Michael HechtPlanetary Science Institute In Phase I studies of Exploring Venus with Electrolysis (EVE), we demonstrated the viability of using solid oxide electrolysis (SOE) to replenish buoyant gases in a Venus balloon as they leak from pinholes in the balloon envelope, and reversal of that process to provide nightside power with a solid oxide fuel [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/directorates/stmd/niac/exploring-venus-with-electrolysis-eve-2/)
-
----
-
 ### APOD: 2026 December 19 – Pinhole Panorama Solargraph
 **Fonte:** Nasa News
 
@@ -11436,6 +11391,33 @@ The Earth Science Technology Office (ESTO) is a NASA program within the Earth Sc
 APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year [&#8230;]...
 
 🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/)
+
+---
+
+### NASA Odyssey’s Final Images of Mars Show Cratered Landscape
+**Fonte:** Nasa News
+
+For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/)
+
+---
+
+### NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior
+**Fonte:** Nasa News
+
+Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature....
+
+🔗 [Link da Notícia](https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/)
+
+---
+
+### APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy
+**Fonte:** Nasa News
+
+APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: [&#8230;]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/)
 
 ---
 

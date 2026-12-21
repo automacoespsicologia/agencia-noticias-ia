@@ -2278,15 +2278,6 @@
       "tentativas": 0
     },
     {
-      "title": "NASA Announces Winners of 2026 University Innovation Competition ",
-      "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/nasa-announces-winners-of-2026-university-innovation-competition/",
-      "description": "NASA announced the Massachusetts Institute of Technology project, Exploration-Class Lunar Integrated Power SystEm, as the first place winner for the 2026 Revolutionary Aerospace Systems Concepts – Academic Linkage (RASC-AL) competition, which challenges students to bridge gaps in aerospace technology by innovating new system concepts and prototypes.  Another&#160;team&#160;from&#160;the same university&#160;won second place overall for their project,&#160;Mars Exploration Layered Infrastructure for Operations, Research, and Advancement,&#160;while&#160;Virginia Polytechnic Institute and State University&#160;took third&#160;place&#160;with&#160;the Mars [&#8230;]",
-      "pub_date": "Fri, 05 Jun 2026 20:17:11 +0000",
-      "source": "Nasa News",
-      "data_coleta": "2026-06-06",
-      "tentativas": 0
-    },
-    {
       "title": "NASA Concludes Antenna Mishap Investigation, Releases Report",
       "link": "https://www.nasa.gov/directorates/somd/space-communications-navigation-program/nasa-concludes-antenna-mishap-investigation-releases-report/",
       "description": "NASA has completed the investigation into the damage sustained last year at its 70-meter radio-frequency antenna, known as the Deep Space Station 14 (DSS-14), at the Goldstone Deep Space Communications Complex near Barstow, California. The agency has classified the event as a Type A mishap based on the total cost of damages. The antenna will [&#8230;]",
@@ -4417,15 +4408,6 @@
       "pub_date": "Thu, 16 Jul 2026 22:37:19 +0000",
       "source": "Nasa News",
       "data_coleta": "2026-07-17",
-      "tentativas": 0
-    },
-    {
-      "title": "Establishing a VTE Risk Score for Astronauts Algorithm",
-      "link": "https://www.nasa.gov/organizations/ochmo/establishing-a-vte-risk-score-for-astronauts-algorithm/",
-      "description": "In April 2026, NASA’s Office of the Chief Health and Medical Officer (OCHMO) initiated a working group to review updated VTE case information, additional data gathered revealing altered blood flow status within a cohort of astronauts, and discuss progress of research and clinical activities intended to mitigate the risk of VTE during spaceflight with new [&#8230;]",
-      "pub_date": "Fri, 17 Jul 2026 21:01:38 +0000",
-      "source": "Nasa News",
-      "data_coleta": "2026-07-18",
       "tentativas": 0
     },
     {
@@ -7853,15 +7835,6 @@
       "link": "https://www.nasa.gov/news-release/nasa-shares-spacex-crew-14-assignments-for-space-station-mission/",
       "description": "Four crew members from three space agencies will launch to the International Space Station no earlier than spring 2027 for a long-duration science expedition as part of NASA’s SpaceX Crew-14 mission. NASA astronauts Kayla Barron&#160;and Chris Birch&#160;will serve as spacecraft commander and pilot, with JAXA (Japan Aerospace Exploration Agency) astronaut Makoto Suwa, and Roscosmos cosmonaut [&#8230;]",
       "pub_date": "Thu, 24 Sep 2026 21:15:46 +0000",
-      "source": "Nasa News",
-      "data_coleta": "2026-09-25",
-      "tentativas": 0
-    },
-    {
-      "title": "NASA’s Machines for Mars Make Beer Bubbly ",
-      "link": "https://www.nasa.gov/technology/tech-transfer-spinoffs/nasas-machines-for-mars-make-beer-bubbly/",
-      "description": "Carbon-capture technology repurposed for breweries spreads and finds new applications",
-      "pub_date": "Thu, 24 Sep 2026 16:41:01 +0000",
       "source": "Nasa News",
       "data_coleta": "2026-09-25",
       "tentativas": 0
@@ -11383,6 +11356,15 @@
       "pub_date": "Sun, 20 Dec 2026 05:05:00 +0000",
       "source": "Nasa News",
       "data_coleta": "2026-12-20",
+      "tentativas": 0
+    },
+    {
+      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+      "description": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: [&#8230;]",
+      "pub_date": "Mon, 21 Dec 2026 05:05:00 +0000",
+      "source": "Nasa News",
+      "data_coleta": "2026-12-21",
       "tentativas": 0
     }
   ]
