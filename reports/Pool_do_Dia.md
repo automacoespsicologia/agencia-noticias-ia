@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 21/12/2026 18:33
+# 📥 Balde de Notícias Brutas - 22/12/2026 16:27
 
-Atualmente existem **1268** notícias aguardando a curadoria do Editor.
+Atualmente existem **1272** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -2284,15 +2284,6 @@ NASA&#8217;s Juno spacecraft captured this color-enhanced view of Jupiter&#8217;
 
 ---
 
-### NASA Announces Winners of 2026 University Innovation Competition 
-**Fonte:** Nasa News
-
-NASA announced the Massachusetts Institute of Technology project, Exploration-Class Lunar Integrated Power SystEm, as the first place winner for the 2026 Revolutionary Aerospace Systems Concepts – Academic Linkage (RASC-AL) competition, which challenges students to bridge gaps in aerospace technology by innovating new system concepts and prototypes.  Another&#160;team&#160;from&#160;the same unive...
-
-🔗 [Link da Notícia](https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/nasa-announces-winners-of-2026-university-innovation-competition/)
-
----
-
 ### NASA Concludes Antenna Mishap Investigation, Releases Report
 **Fonte:** Nasa News
 
@@ -4425,15 +4416,6 @@ The expansive mudflats, sandy beaches, and mangrove forests of the Bijagós arch
 The Republic of Serbia signed the Artemis Accords Thursday during a ceremony hosted by NASA at the agency’s Headquarters in Washington, becoming the 69th nation to join a large community of like-minded nations committed to the peaceful, transparent, and responsible exploration of space. “Serbia’s connection to NASA reaches back to the Apollo program, when the [&#8230;]...
 
 🔗 [Link da Notícia](https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-welcomes-serbia-as-newest-artemis-accords-signatory/)
-
----
-
-### Establishing a VTE Risk Score for Astronauts Algorithm
-**Fonte:** Nasa News
-
-In April 2026, NASA’s Office of the Chief Health and Medical Officer (OCHMO) initiated a working group to review updated VTE case information, additional data gathered revealing altered blood flow status within a cohort of astronauts, and discuss progress of research and clinical activities intended to mitigate the risk of VTE during spaceflight with new [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/organizations/ochmo/establishing-a-vte-risk-score-for-astronauts-algorithm/)
 
 ---
 
@@ -7863,15 +7845,6 @@ Several ingredients came together off the Pacific coast of Mexico to generate on
 Four crew members from three space agencies will launch to the International Space Station no earlier than spring 2027 for a long-duration science expedition as part of NASA’s SpaceX Crew-14 mission. NASA astronauts Kayla Barron&#160;and Chris Birch&#160;will serve as spacecraft commander and pilot, with JAXA (Japan Aerospace Exploration Agency) astronaut Makoto Suwa, and Roscosmos cosmonaut [&#82...
 
 🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-shares-spacex-crew-14-assignments-for-space-station-mission/)
-
----
-
-### NASA’s Machines for Mars Make Beer Bubbly 
-**Fonte:** Nasa News
-
-Carbon-capture technology repurposed for breweries spreads and finds new applications...
-
-🔗 [Link da Notícia](https://www.nasa.gov/technology/tech-transfer-spinoffs/nasas-machines-for-mars-make-beer-bubbly/)
 
 ---
 
@@ -11394,30 +11367,94 @@ APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissio
 
 ---
 
-### NASA Odyssey’s Final Images of Mars Show Cratered Landscape
-**Fonte:** Nasa News
-
-For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/)
-
----
-
-### NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior
-**Fonte:** Nasa News
-
-Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature....
-
-🔗 [Link da Notícia](https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/)
-
----
-
 ### APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy
 **Fonte:** Nasa News
 
 APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: [&#8230;]...
 
 🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/)
+
+---
+
+### Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat
+**Fonte:** Space News
+
+...
+
+🔗 [Link da Notícia](https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/)
+
+---
+
+### Space Out in the Large Magellanic Cloud
+**Fonte:** Nasa News
+
+The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/)
+
+---
+
+### APOD: 2026 December 22 – Stars Dance and Sing with Gaia
+**Fonte:** Nasa News
+
+APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and [&#8230;]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/)
+
+---
+
+### Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’
+**Fonte:** Nasa News
+
+Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/)
+
+---
+
+### NASA Awards Contracts to Expand Moon Base Development
+**Fonte:** Nasa News
+
+NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/)
+
+---
+
+### NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers
+**Fonte:** Nasa News
+
+Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/)
+
+---
+
+### NASA Looks Ahead to Moon Base Mission Control 
+**Fonte:** Nasa News
+
+NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.
+...
+
+🔗 [Link da Notícia](https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/)
+
+---
+
+### NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel
+**Fonte:** Nasa News
+
+LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use....
+
+🔗 [Link da Notícia](https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/)
+
+---
+
+### SpaceX Super Heavy Booster Heads to Launch Pad
+**Fonte:** Nasa News
+
+SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will support NASA’s [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/)
 
 ---
 
