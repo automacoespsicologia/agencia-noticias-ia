@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 22/12/2026 16:27
+# 📥 Balde de Notícias Brutas - 23/12/2026 16:14
 
-Atualmente existem **1272** notícias aguardando a curadoria do Editor.
+Atualmente existem **1274** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -11268,15 +11268,6 @@ Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Informat
 
 ---
 
-### Using space to fix the weather forecast with Rei Goffer
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/)
-
----
-
 ### Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem
 **Fonte:** Space News
 
@@ -11385,15 +11376,6 @@ APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submi
 
 ---
 
-### Space Out in the Large Magellanic Cloud
-**Fonte:** Nasa News
-
-The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/)
-
----
-
 ### APOD: 2026 December 22 – Stars Dance and Sing with Gaia
 **Fonte:** Nasa News
 
@@ -11409,15 +11391,6 @@ APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissio
 Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]...
 
 🔗 [Link da Notícia](https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/)
-
----
-
-### NASA Awards Contracts to Expand Moon Base Development
-**Fonte:** Nasa News
-
-NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/)
 
 ---
 
@@ -11440,21 +11413,66 @@ NASA leaders and Apollo flight director Gene Kranz came together at Johnson Spac
 
 ---
 
-### NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel
-**Fonte:** Nasa News
+### Italian startup Space Industries maps growth plans for new factory
+**Fonte:** Space News
 
-LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use....
+...
 
-🔗 [Link da Notícia](https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/)
+🔗 [Link da Notícia](https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/)
 
 ---
 
-### SpaceX Super Heavy Booster Heads to Launch Pad
+### NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission
 **Fonte:** Nasa News
 
-SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will support NASA’s [&#8230;]...
+On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more [&#8230;]...
 
-🔗 [Link da Notícia](https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/)
+🔗 [Link da Notícia](https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/)
+
+---
+
+### Christmas in Low Earth Orbit
+**Fonte:** Nasa News
+
+NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption &#8221; It&#8217;s beginning to look a lot like Christmas in low Earth orbit&#8230;.&#8221; International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/)
+
+---
+
+### APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7
+**Fonte:** Nasa News
+
+APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing [&#8230;]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/)
+
+---
+
+### NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage
+**Fonte:** Nasa News
+
+NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/)
+
+---
+
+### NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module
+**Fonte:** Nasa News
+
+Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/)
+
+---
+
+### NASA’s Golden Age: Historic 2026, From Moon to Mars
+**Fonte:** Nasa News
+
+2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/)
 
 ---
 

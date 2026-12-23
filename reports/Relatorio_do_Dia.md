@@ -1,56 +1,56 @@
-# 🚀 Relatório da Agência Espacial - 22/12/2026 16:28
+# 🚀 Relatório da Agência Espacial - 23/12/2026 16:14
 
 Aqui estão as 5 notícias selecionadas para o seu roteiro de hoje:
 
 ---
 
-## 1. SpaceX Super Heavy Booster Heads to Launch Pad
+## 1. NASA Welcomes Djibouti as Newest Artemis Accords Signatory  
+**Fonte:** Nasa News | **Categoria:** Geopolítica e Mercado
+
+> 🎙️ **LEAD PARA O NARRADOR:**
+> A diplomacia espacial está em ritmo acelerado: com a adesão recorde de novas nações aos Acordos Artemis, como o Djibuti e a Albânia, o mundo consolida uma coalizão global sem precedentes para estabelecer as regras da exploração sustentável e da futura economia lunar.
+
+🔗 [Ler notícia completa](https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-welcomes-djibouti-as-newest-artemis-accords-signatory/)
+
+---
+
+## 2. NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission
+**Fonte:** Nasa News | **Categoria:** Ciência e Engenharia
+
+> 🎙️ **LEAD PARA O NARRADOR:**
+> Resiliência em solo marciano: o rover Curiosity acaba de quebrar o recorde histórico como a missão de superfície mais duradoura em Marte. São mais de 14 anos de operação contínua, provando que a engenharia humana pode dominar ambientes extremos por muito mais tempo do que o planejado.
+
+🔗 [Ler notícia completa](https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/)
+
+---
+
+## 3. NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage
 **Fonte:** Nasa News | **Categoria:** Inovação Técnica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A nova era da exploração espacial acaba de ganhar um gigante em solo firme. O primeiro impulsionador Super Heavy da SpaceX chegou à histórica plataforma 39A do Kennedy Space Center. Este colosso de aço é o componente fundamental para os voos do Starship a partir da Flórida, marcando um ponto de virada técnico na nossa capacidade de levar cargas massivas — e humanos — de volta à Lua e, futuramente, a Marte.
+> O caminho para a missão Artemis III está oficialmente pavimentado. Com o início dos testes críticos de abastecimento do megasfoguete SLS, a NASA entra na contagem regressiva técnica para o retorno da humanidade à superfície lunar, desta vez com foco no Polo Sul e na presença permanente.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/)
+🔗 [Ler notícia completa](https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/)
 
 ---
 
-## 2. NASA Awards Contracts to Expand Moon Base Development
-**Fonte:** Nasa News | **Categoria:** Mercado Espacial
+## 4. New report takes closer look at the Space Force spending surge
+**Fonte:** Space News | **Categoria:** Movimentações de Mercado
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A colonização lunar deixou de ser ficção científica para se tornar um plano de negócios sólido. A NASA acaba de conceder contratos de 160 milhões de dólares para o desenvolvimento do LID-1, o primeiro demonstrador de infraestrutura no polo sul da Lua. O projeto é o alicerce para a futura Base Lunar, provando que a parceria com o setor privado é o motor que sustentará a presença humana permanente fora da Terra.
+> O setor espacial vive uma guinada estratégica: um novo relatório detalha o salto massivo nos investimentos da Força Espacial dos EUA. Esse influxo bilionário está criando uma nova classe de fornecedores de infraestrutura de defesa e redefinindo as prioridades da indústria aeroespacial para 2027.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/)
+🔗 [Ler notícia completa](https://spacenews.com/new-report-takes-closer-look-at-the-space-force-spending-surge/)
 
 ---
 
-## 3. NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel
+## 5. NASA’s Hubble Views Ocean of Stars in Groundwork for Roman
 **Fonte:** Nasa News | **Categoria:** Inovação Técnica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> Como operar uma espaçonave por décadas sem nunca reabastecer? Engenheiros da NASA acabam de desvendar o segredo da longevidade extrema com a missão LRO. Através de um novo método de navegação que elimina quase totalmente o uso de propulsores para manobras críticas, a agência estabeleceu um padrão técnico revolucionário que promete estender a vida útil de futuras frotas espaciais por gerações.
+> A sucessão do telescópio Hubble já tem cronograma definido. O projeto Nancy Grace Roman concluiu marcos técnicos essenciais em seu sensor de campo amplo, prometendo mapear o universo com uma velocidade centenas de vezes superior à atual para decifrar os mistérios da energia escura.
 
-🔗 [Ler notícia completa](https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/)
-
----
-
-## 4. Space Out in the Large Magellanic Cloud
-**Fonte:** Nasa News | **Categoria:** Descoberta Científica
-
-> 🎙️ **LEAD PARA O NARRADOR:**
-> O novo titã da astronomia, o Telescópio Espacial Nancy Grace Roman, acaba de mostrar ao mundo do que é capaz. Uma nova e massiva análise da Grande Nuvem de Magalhães revelou detalhes estelares sem precedentes, oferecendo aos cientistas um mapa de alta resolução para desvendar os mistérios da matéria escura e da evolução das galáxias vizinhas. É a ciência de ponta validando o próximo passo da nossa visão do cosmos.
-
-🔗 [Ler notícia completa](https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/)
-
----
-
-## 5. Using space to fix the weather forecast with Rei Goffer
-**Fonte:** Space News | **Categoria:** Mercado Espacial
-
-> 🎙️ **LEAD PARA O NARRADOR:**
-> O mercado de dados orbitais está transformando a economia climática. A Tomorrow.io está liderando uma movimentação estratégica para revolucionar as previsões meteorológicas globais usando uma nova constelação de radares espaciais. Esta fusão entre infraestrutura privada e precisão científica promete preencher lacunas críticas nos modelos atuais, tornando o espaço a ferramenta definitiva para a resiliência climática na Terra.
-
-🔗 [Ler notícia completa](https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/)
+🔗 [Ler notícia completa](https://science.nasa.gov/missions/hubble/nasas-hubble-views-ocean-of-stars-in-groundwork-for-roman/)
 
 ---
 
