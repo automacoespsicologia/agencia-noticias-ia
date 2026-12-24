@@ -1,56 +1,56 @@
-# 🚀 Relatório da Agência Espacial - 23/12/2026 16:14
+# 🚀 Relatório da Agência Espacial - 24/12/2026 16:04
 
 Aqui estão as 5 notícias selecionadas para o seu roteiro de hoje:
 
 ---
 
-## 1. NASA Welcomes Djibouti as Newest Artemis Accords Signatory  
-**Fonte:** Nasa News | **Categoria:** Geopolítica e Mercado
-
-> 🎙️ **LEAD PARA O NARRADOR:**
-> A diplomacia espacial está em ritmo acelerado: com a adesão recorde de novas nações aos Acordos Artemis, como o Djibuti e a Albânia, o mundo consolida uma coalizão global sem precedentes para estabelecer as regras da exploração sustentável e da futura economia lunar.
-
-🔗 [Ler notícia completa](https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-welcomes-djibouti-as-newest-artemis-accords-signatory/)
-
----
-
-## 2. NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission
-**Fonte:** Nasa News | **Categoria:** Ciência e Engenharia
-
-> 🎙️ **LEAD PARA O NARRADOR:**
-> Resiliência em solo marciano: o rover Curiosity acaba de quebrar o recorde histórico como a missão de superfície mais duradoura em Marte. São mais de 14 anos de operação contínua, provando que a engenharia humana pode dominar ambientes extremos por muito mais tempo do que o planejado.
-
-🔗 [Ler notícia completa](https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/)
-
----
-
-## 3. NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage
+## 1. NASA’s MoonFall Lunar Drones Taking Shape at JPL
 **Fonte:** Nasa News | **Categoria:** Inovação Técnica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> O caminho para a missão Artemis III está oficialmente pavimentado. Com o início dos testes críticos de abastecimento do megasfoguete SLS, a NASA entra na contagem regressiva técnica para o retorno da humanidade à superfície lunar, desta vez com foco no Polo Sul e na presença permanente.
+> O legado do helicóptero Ingenuity está prestes a saltar de Marte para a Lua. O JPL está desenvolvendo os drones 'MoonFall', uma frota autônoma projetada para mapear as sombras eternas do Polo Sul lunar. É a tecnologia de voo em baixa gravidade saindo da fase de testes para se tornar os olhos avançados da missão Artemis.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/)
+🔗 [Ler notícia completa](https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/)
 
 ---
 
-## 4. New report takes closer look at the Space Force spending surge
-**Fonte:** Space News | **Categoria:** Movimentações de Mercado
+## 2. NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere
+**Fonte:** Nasa News | **Categoria:** Descoberta Científica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> O setor espacial vive uma guinada estratégica: um novo relatório detalha o salto massivo nos investimentos da Força Espacial dos EUA. Esse influxo bilionário está criando uma nova classe de fornecedores de infraestrutura de defesa e redefinindo as prioridades da indústria aeroespacial para 2027.
+> O telescópio Hubble capturou um 'crime cósmico' em tempo real. Astrônomos validaram que uma estrela hospedeira está literalmente arrancando e sugando a atmosfera de seu próprio planeta por meio de campos magnéticos. O flagrante oferece dados cruciais sobre a sobrevivência de mundos em sistemas estelares violentos.
 
-🔗 [Ler notícia completa](https://spacenews.com/new-report-takes-closer-look-at-the-space-force-spending-surge/)
+🔗 [Ler notícia completa](https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/)
 
 ---
 
-## 5. NASA’s Hubble Views Ocean of Stars in Groundwork for Roman
+## 3. Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat
+**Fonte:** Space News | **Categoria:** Movimentação de Mercado
+
+> 🎙️ **LEAD PARA O NARRADOR:**
+> A revolução dos satélites de pequeno porte acaba de conquistar a órbita geoestacionária. Com a conclusão da primeira asa de voo Sparkwing para o HummingSat, o mercado de comunicações espaciais prova que não é mais preciso o tamanho de um ônibus para manter serviços críticos em órbita fixa, reduzindo custos de lançamento drasticamente.
+
+🔗 [Ler notícia completa](https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/)
+
+---
+
+## 4. NASA’s Space Station Research Advances Future Moon, Mars Infrastructure
 **Fonte:** Nasa News | **Categoria:** Inovação Técnica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A sucessão do telescópio Hubble já tem cronograma definido. O projeto Nancy Grace Roman concluiu marcos técnicos essenciais em seu sensor de campo amplo, prometendo mapear o universo com uma velocidade centenas de vezes superior à atual para decifrar os mistérios da energia escura.
+> A Estação Espacial Internacional mudou seu foco: de laboratório orbital para canteiro de obras de outro mundo. Novas tecnologias de manufatura de materiais e reparo de hardware no vácuo estão sendo validadas agora, criando a espinha dorsal técnica necessária para construirmos bases permanentes e sustentáveis na Lua e em Marte.
 
-🔗 [Ler notícia completa](https://science.nasa.gov/missions/hubble/nasas-hubble-views-ocean-of-stars-in-groundwork-for-roman/)
+🔗 [Ler notícia completa](https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/)
+
+---
+
+## 5. Chinese startup raises funds for space situational awareness constellation, joining commercial SSA rush
+**Fonte:** Space News | **Categoria:** Movimentação de Mercado
+
+> 🎙️ **LEAD PARA O NARRADOR:**
+> A segurança em órbita tornou-se o novo grande negócio do setor privado. Uma startup chinesa captou fundos massivos para lançar uma constelação de Consciência Situacional Espacial (SSA), intensificando a corrida global para monitorar detritos e ameaças no espaço, um mercado que deve ditar as regras de navegação na próxima década.
+
+🔗 [Ler notícia completa](https://spacenews.com/chinese-startup-raises-funds-for-space-situational-awareness-constellation-joining-commercial-ssa-rush/)
 
 ---
 

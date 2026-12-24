@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 23/12/2026 16:14
+# 📥 Balde de Notícias Brutas - 24/12/2026 16:04
 
-Atualmente existem **1274** notícias aguardando a curadoria do Editor.
+Atualmente existem **1273** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -6210,15 +6210,6 @@ NASA aircraft are sampling smoke lofted high into the atmosphere by one of the m
 
 ---
 
-### New report takes closer look at the Space Force spending surge
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/new-report-takes-closer-look-at-the-space-force-spending-surge/)
-
----
-
 ### Behind the Lens: Meet NASA Johnson’s Photographers
 **Fonte:** Nasa News
 
@@ -7341,15 +7332,6 @@ This webinar will provide an overview of the CSDA program’s goals and activiti
 NASA has selected 12 new investigations to help support human explorers in space. Six will help advance the ability to produce food off-planet, while another six advance the understanding of how unique conditions associated with space exploration can impact the health and physiology of astronauts.   The six food-focused investigations, supported by the agency’s Space […]...
 
 🔗 [Link da Notícia](https://science.nasa.gov/science-research/biological-physical-sciences/new-crops-health-research-proposals-to-help-nasa-advance-exploration/)
-
----
-
-### NASA Welcomes Djibouti as Newest Artemis Accords Signatory  
-**Fonte:** Nasa News
-
-The Republic of Djibouti became the 72nd nation and eighth African country to sign the Artemis Accords during a ceremony Monday at NASA Headquarters in Washington. The Artemis Accords are the first set of practical principles aimed at enhancing transparency, safety, and coordination among nations as they explore the Moon, Mars, and beyond. “Djibouti joins [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-welcomes-djibouti-as-newest-artemis-accords-signatory/)
 
 ---
 
@@ -10404,15 +10386,6 @@ The Richat Structure, also known as the &#8220;Eye of the Sahara,&#8221; is seen
 
 ---
 
-### NASA’s Hubble Views Ocean of Stars in Groundwork for Roman
-**Fonte:** Nasa News
-
-These Hubble observations are part of a survey that will help researchers better interpret upcoming Nancy Grace Roman Space Telescope observations as they seek to characterize the stars and search for exoplanets in this busy region of our galaxy....
-
-🔗 [Link da Notícia](https://science.nasa.gov/missions/hubble/nasas-hubble-views-ocean-of-stars-in-groundwork-for-roman/)
-
----
-
 ### APOD: 2026 November 25 – SPHEREx Seeing Through Dust
 **Fonte:** Nasa News
 
@@ -11422,15 +11395,6 @@ NASA leaders and Apollo flight director Gene Kranz came together at Johnson Spac
 
 ---
 
-### NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission
-**Fonte:** Nasa News
-
-On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/)
-
----
-
 ### Christmas in Low Earth Orbit
 **Fonte:** Nasa News
 
@@ -11449,15 +11413,6 @@ APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submi
 
 ---
 
-### NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage
-**Fonte:** Nasa News
-
-NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/)
-
----
-
 ### NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module
 **Fonte:** Nasa News
 
@@ -11473,6 +11428,42 @@ Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the late
 2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space [&#8230;]...
 
 🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/)
+
+---
+
+### NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere
+**Fonte:** Nasa News
+
+Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field....
+
+🔗 [Link da Notícia](https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/)
+
+---
+
+### APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays
+**Fonte:** Nasa News
+
+APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + [&#8230;]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/)
+
+---
+
+### Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars
+**Fonte:** Nasa News
+
+Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/)
+
+---
+
+### NASA’s MoonFall Lunar Drones Taking Shape at JPL
+**Fonte:** Nasa News
+
+Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/)
 
 ---
 
