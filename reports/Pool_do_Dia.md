@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 24/12/2026 16:04
+# 📥 Balde de Notícias Brutas - 25/12/2026 16:11
 
-Atualmente existem **1273** notícias aguardando a curadoria do Editor.
+Atualmente existem **1269** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -4884,15 +4884,6 @@ Editor&#8217;s note: This media advisory was updated July 27, 2026 to reflect an
 ...
 
 🔗 [Link da Notícia](https://spacenews.com/boeing-still-working-with-nasa-to-schedule-next-starliner-flight/)
-
----
-
-### Chinese startup raises funds for space situational awareness constellation, joining commercial SSA rush
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/chinese-startup-raises-funds-for-space-situational-awareness-constellation-joining-commercial-ssa-rush/)
 
 ---
 
@@ -10917,15 +10908,6 @@ After a recent count, NASA is proud to report that more than 1000 people who hav
 
 ---
 
-### NASA’s Space Station Research Advances Future Moon, Mars Infrastructure
-**Fonte:** Nasa News
-
-Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping advance the tools and capabilities future explorers will [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/)
-
----
-
 ### APOD: 2026 December 10 – Toward the Galactic Center Roman
 **Fonte:** Nasa News
 
@@ -11340,15 +11322,6 @@ APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submi
 
 ---
 
-### Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/)
-
----
-
 ### APOD: 2026 December 22 – Stars Dance and Sing with Gaia
 **Fonte:** Nasa News
 
@@ -11431,15 +11404,6 @@ Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the late
 
 ---
 
-### NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere
-**Fonte:** Nasa News
-
-Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field....
-
-🔗 [Link da Notícia](https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/)
-
----
-
 ### APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays
 **Fonte:** Nasa News
 
@@ -11458,12 +11422,12 @@ Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick
 
 ---
 
-### NASA’s MoonFall Lunar Drones Taking Shape at JPL
+### APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel
 **Fonte:** Nasa News
 
-Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s [&#8230;]...
+APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region [&#8230;]...
 
-🔗 [Link da Notícia](https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/)
+🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/)
 
 ---
 
