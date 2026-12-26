@@ -1,56 +1,56 @@
-# 🚀 Relatório da Agência Espacial - 25/12/2026 16:11
+# 🚀 Relatório da Agência Espacial - 26/12/2026 15:29
 
 Aqui estão as 5 notícias selecionadas para o seu roteiro de hoje:
 
 ---
 
-## 1. NASA’s Golden Age: Historic 2026, From Moon to Mars
-**Fonte:** Nasa News | **Categoria:** Ciência e Exploração
+## 1. Space is having its internet moment. Investors should act accordingly.
+**Fonte:** Space News | **Categoria:** Negócios
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> O ano de 2026 entra para a história como o verdadeiro início da 'Era de Ouro' da exploração espacial. Com o sucesso absoluto da missão Artemis II, que levou humanos de volta à órbita lunar após meio século, a NASA agora acelera o passo para estabelecer a primeira base permanente na superfície da Lua, pavimentando um caminho sem volta em direção a Marte.
+> O setor espacial está vivendo o seu próprio 'momento internet'. Especialistas comparam a atual explosão das constelações de satélites à revolução digital dos anos 90. Preparem-se: o que antes era exclusividade de governos, agora segue o rastro de empresas como a Amazon, transformando a órbita baixa na infraestrutura econômica mais valiosa do século 21.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/)
+🔗 [Ler notícia completa](https://spacenews.com/space-is-having-its-internet-moment-investors-should-act-accordingly/)
 
 ---
 
-## 2. China’s iSpace raises first batch of series E funding for reusable rocketry
-**Fonte:** Space News | **Categoria:** Mercado Espacial
+## 2. NGSO trade association launches without industry giant SpaceX
+**Fonte:** Space News | **Categoria:** Negócios
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A corrida pelos foguetes reutilizáveis ganha um novo e agressivo capítulo no Oriente. A chinesa iSpace acaba de garantir uma rodada massiva de financiamento Série E para consolidar sua tecnologia de pouso vertical. O movimento sinaliza que a competição pelo acesso barato ao espaço não é mais um monólogo da SpaceX, mas um campo de batalha global bilionário.
+> Uma nova e poderosa união comercial acaba de nascer para representar as operadoras de satélites, mas com uma ausência que ecoa por toda a indústria: a SpaceX ficou de fora. Esse racha estratégico sinaliza uma batalha feroz por regulamentações e dominância de mercado, colocando os gigantes da órbita em campos de jogo opostos.
 
-🔗 [Ler notícia completa](https://spacenews.com/chinas-ispace-raises-first-batch-of-series-e-funding-for-reusable-rocketry/)
+🔗 [Ler notícia completa](https://spacenews.com/ngso-trade-association-launches-without-industry-giant-spacex/)
 
 ---
 
-## 3. Vandenberg offers new launch site for small and medium rockets
-**Fonte:** Space News | **Categoria:** Infraestrutura
+## 3. NASA’s X-59 Gets Freedom 250 Logo
+**Fonte:** Nasa News | **Categoria:** Inovação Técnica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A logística de lançamentos nos Estados Unidos acaba de ganhar um reforço estratégico. A Base de Vandenberg abriu oficialmente um novo sítio de lançamento dedicado exclusivamente a foguetes de pequeno e médio porte. A medida é uma resposta direta à explosão das megaconstelações de satélites, que hoje lutam por uma janela de decolagem em um mercado saturado.
+> O som do futuro será um sussurro. O avião experimental X-59 da NASA, a ponta de lança da missão Quesst, já está pronto para provar que é possível voar acima da velocidade do som sem o estrondo ensurdecedor. Com sua nova pintura oficial revelada, a aeronave entra na fase final para reabrir as rotas supersônicas sobre o solo firme.
 
-🔗 [Ler notícia completa](https://spacenews.com/vandenberg-offers-new-launch-site-for-small-and-medium-rockets/)
+🔗 [Ler notícia completa](https://www.nasa.gov/image-article/nasas-x-59-gets-freedom-250-logo/)
 
 ---
 
-## 4. Accel and Prosus backed QOSMIC raises $3.33 Million to Build Optical Ground Stations for the Orbital Data Economy
-**Fonte:** Space News | **Categoria:** Inovação Técnica
+## 4. More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers
+**Fonte:** Nasa News | **Categoria:** Ciência
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> Esqueça as ondas de rádio tradicionais; o futuro da comunicação espacial é a luz. A startup QOSMIC captou milhões de dólares para construir uma rede de estações terrestres ópticas, prometendo transformar a economia de dados em órbita com links de laser ultravelozes que podem transmitir volumes massivos de informação quase instantaneamente.
+> A barreira entre o amador e o profissional acaba de cair. A NASA atingiu a marca histórica de mil voluntários civis que se tornaram coautores de artigos científicos validados. De entusiastas a descobridores reais, essa legião de cidadãos-cientistas está reescrevendo o que sabemos sobre o universo através da análise massiva de dados.
 
-🔗 [Ler notícia completa](https://spacenews.com/accel-and-prosus-backed-qosmic-raises-3-33-million-to-build-optical-ground-stations-for-the-orbital-data-economy/)
+🔗 [Ler notícia completa](https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/)
 
 ---
 
-## 5. Spirit Electronics Announces Managed Access to U.S.-Based Advanced Semiconductor Manufacturing for Aerospace and Defense Programs
-**Fonte:** Space News | **Categoria:** Inovação Técnica
+## 5. Roadmap for a space-to-space economy
+**Fonte:** Space News | **Categoria:** Negócios
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A indústria aeroespacial está atacando seu maior ponto cego: a crise dos semicondutores. A Spirit Electronics anunciou uma nova estrutura de manufatura doméstica de chips avançados e resistentes à radiação. É um avanço técnico crítico que garante soberania e segurança para os sistemas eletrônicos das missões mais ambiciosas da defesa e da ciência profunda.
+> O foco do mercado espacial mudou: o segredo não é mais apenas como chegar lá, mas o que fazer uma vez que estamos em órbita. Um novo roadmap para a economia 'espaço-para-espaço' detalha como a manutenção e o processamento de dados fora da Terra serão os verdadeiros motores financeiros da década, criando um ecossistema industrial totalmente independente do solo.
 
-🔗 [Ler notícia completa](https://spacenews.com/spirit-electronics-announces-managed-access-to-u-s-based-advanced-semiconductor-manufacturing-for-aerospace-and-defense-programs/)
+🔗 [Ler notícia completa](https://spacenews.com/roadmap-for-a-space-to-space-economy/)
 
 ---
 

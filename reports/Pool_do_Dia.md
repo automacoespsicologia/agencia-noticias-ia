@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 25/12/2026 16:11
+# 📥 Balde de Notícias Brutas - 26/12/2026 15:29
 
-Atualmente existem **1269** notícias aguardando a curadoria do Editor.
+Atualmente existem **1265** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -2572,15 +2572,6 @@ During the 2025-2026 school year, educators from the NASA Science Activation Pro
 
 ---
 
-### Vandenberg offers new launch site for small and medium rockets
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/vandenberg-offers-new-launch-site-for-small-and-medium-rockets/)
-
----
-
 ### Understanding what’s next for orbital data centers
 **Fonte:** Space News
 
@@ -3870,15 +3861,6 @@ Using satellite data, researchers connected harmful algal blooms with warm water
 
 ---
 
-### Spirit Electronics Announces Managed Access to U.S.-Based Advanced Semiconductor Manufacturing for Aerospace and Defense Programs
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/spirit-electronics-announces-managed-access-to-u-s-based-advanced-semiconductor-manufacturing-for-aerospace-and-defense-programs/)
-
----
-
 ### Apolink makes contact with first relay satellite
 **Fonte:** Space News
 
@@ -4110,15 +4092,6 @@ The waxing gibbous moon is nestled in the darkness of space in this June 26, 202
 ...
 
 🔗 [Link da Notícia](https://spacenews.com/poland-to-host-new-esa-center-as-government-boosts-investments-in-space/)
-
----
-
-### Accel and Prosus backed QOSMIC raises $3.33 Million to Build Optical Ground Stations for the Orbital Data Economy
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/accel-and-prosus-backed-qosmic-raises-3-33-million-to-build-optical-ground-stations-for-the-orbital-data-economy/)
 
 ---
 
@@ -5802,15 +5775,6 @@ The International Space Station has been busy throughout 2026, as it continues t
 ...
 
 🔗 [Link da Notícia](https://spacenews.com/golden-dome-creates-digital-hub-to-expand-commercial-participation/)
-
----
-
-### China’s iSpace raises first batch of series E funding for reusable rocketry
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/chinas-ispace-raises-first-batch-of-series-e-funding-for-reusable-rocketry/)
 
 ---
 
@@ -11395,15 +11359,6 @@ Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the late
 
 ---
 
-### NASA’s Golden Age: Historic 2026, From Moon to Mars
-**Fonte:** Nasa News
-
-2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/)
-
----
-
 ### APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays
 **Fonte:** Nasa News
 
@@ -11428,6 +11383,15 @@ Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick
 APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region [&#8230;]...
 
 🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/)
+
+---
+
+### APOD: 2026 December 26 – Starry Night by Jean-François Millet
+**Fonte:** Nasa News
+
+APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by [&#8230;]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/)
 
 ---
 
