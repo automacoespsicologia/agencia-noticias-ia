@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 26/12/2026 15:29
+# 📥 Balde de Notícias Brutas - 27/12/2026 15:49
 
-Atualmente existem **1265** notícias aguardando a curadoria do Editor.
+Atualmente existem **1261** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -451,15 +451,6 @@ For 10 years, a NASA initiative has helped the agency produce breakthrough aeron
 The beech forests of southern Patagonia put on vibrant autumn displays....
 
 🔗 [Link da Notícia](https://science.nasa.gov/earth/earth-observatory/fiery-fall-color-in-southern-chile/)
-
----
-
-### NASA’s X-59 Gets Freedom 250 Logo
-**Fonte:** Nasa News
-
-NASA’s X-59 is helping the nation celebrate the 250th anniversary of its independence with an update to its livery – its official paint job and insignia. The one-of-a-kind research aircraft is the centerpiece of NASA’s Quesst mission to demonstrate technology to fly supersonic, or faster than the speed of sound, without generating loud sonic booms. [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/image-article/nasas-x-59-gets-freedom-250-logo/)
 
 ---
 
@@ -1048,15 +1039,6 @@ Garrant: &#8216;We are ready to award and execute at speeds that have never been
 
 ---
 
-### Roadmap for a space-to-space economy
-**Fonte:** Space News
-
-Launch is the foundation of the space industry, to the point that many conflate it with the space industry in entirety because it is literally the loudest, most spectacular element we see. But the quietly orbiting satellites overhead are what really drive the space economy. Even if launch capabilities drastically increase as SpaceX promises with [&hellip;]...
-
-🔗 [Link da Notícia](https://spacenews.com/roadmap-for-a-space-to-space-economy/)
-
----
-
 ### Starfighters hires Blue Origin veterans to accelerate air-launch platform
 **Fonte:** Space News
 
@@ -1135,15 +1117,6 @@ NASA astronaut Chris Williams captured the Milky Way rising above Earth&#8217;s 
 NASA announced Friday that Brian Hughes will return to the agency as senior director of launch operations, based at the agency’s Kennedy Space Center in Florida. In this role, Hughes will provide enterprise-level leadership, strategic direction, and operational oversight for NASA’s launch infrastructure. Reporting to NASA Headquarters in Washington, Hughes will have direct responsibility for [&#82...
 
 🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-names-brian-hughes-to-launch-operations-role/)
-
----
-
-### Space is having its internet moment. Investors should act accordingly.
-**Fonte:** Space News
-
-In the 1990s, the internet stopped being a novelty and started to resemble what it is today. The release of the Mosaic browser in 1993 made the web usable for ordinary people. Amazon listed on Nasdaq in 1997. And by 2000, Cisco briefly became the most valuable company in the world. The bubble later burst [&hellip;]...
-
-🔗 [Link da Notícia](https://spacenews.com/space-is-having-its-internet-moment-investors-should-act-accordingly/)
 
 ---
 
@@ -3163,15 +3136,6 @@ At NASA, innovation begins well before an aircraft takes flight. The Experimenta
 NASA astronauts will venture outside the International Space Station on Tuesday, June 30, to replace a wrist joint on the orbital complex’s Canadarm2 robotic arm. The spacewalk is scheduled to begin at approximately 8:35 a.m. EDT. Experts from NASA and CSA (Canadian Space Agency) will preview the upcoming spacewalk during a news conference at 2 [&#8230;]...
 
 🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalk-95-host-preview-news-conference/)
-
----
-
-### NGSO trade association launches without industry giant SpaceX
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/ngso-trade-association-launches-without-industry-giant-spacex/)
 
 ---
 
@@ -10863,15 +10827,6 @@ The colorful lights of fishing boats and cities across Southeast Asia illuminate
 
 ---
 
-### More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers
-**Fonte:** Nasa News
-
-After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of these papers have volunteers as first authors! These volunteers made incredible contributions like: And all of them saw their passion and […]...
-
-🔗 [Link da Notícia](https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/)
-
----
-
 ### APOD: 2026 December 10 – Toward the Galactic Center Roman
 **Fonte:** Nasa News
 
@@ -11392,6 +11347,15 @@ APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissio
 APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by [&#8230;]...
 
 🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/)
+
+---
+
+### APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall
+**Fonte:** Nasa News
+
+APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over [&#8230;]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/)
 
 ---
 
