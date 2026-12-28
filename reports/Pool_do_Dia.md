@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 27/12/2026 15:49
+# 📥 Balde de Notícias Brutas - 28/12/2026 19:41
 
-Atualmente existem **1261** notícias aguardando a curadoria do Editor.
+Atualmente existem **1260** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -3049,15 +3049,6 @@ Rohit Goeptar was born into a poor family in Suriname, South America,&#160;the k
 
 ---
 
-### Astroscale raises funding to support growth strategy
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/astroscale-raises-funding-to-support-growth-strategy/)
-
----
-
 ### Signs of Thaw in the Bering Sea
 **Fonte:** Nasa News
 
@@ -5310,15 +5301,6 @@ Wildland fires in early August 2026 pushed air quality to unhealthy levels, dest
 
 ---
 
-### NASA’s Perseverance Captures Phobos and Earth
-**Fonte:** Nasa News
-
-Description This composite of seven images from the Mastcam-Z instrument aboard NASA’s Perseverance Mars rover shows Earth, visible as a small bright dot moving from upper left to lower right, passing behind the Martian moon Phobos on July 2, 2026, 1,907th Martian day, or sol, of the mission. The black background is the result of […]...
-
-🔗 [Link da Notícia](https://science.nasa.gov/photojournal/nasas-perseverance-captures-phobos-and-earth/)
-
----
-
 ### APOD: 2026 August 5 – Spokes on Saturn’s B Ring
 **Fonte:** Nasa News
 
@@ -6711,15 +6693,6 @@ During the Aug. 12 total solar eclipse over Europe, scientists aimed to study 
 NASA will provide coverage as two astronauts step outside the International Space Station on Tuesday, Sept. 1, to replace a spacecraft navigational aid and complete several maintenance tasks in support of space station operations. Watch live coverage beginning at 7 a.m. EDT. The spacewalk is expected to start at approximately 8:30 a.m. and last about [&#8230;]...
 
 🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-sets-spacewalk-for-station-maintenance-live-coverage-planned/)
-
----
-
-### NASA Awards First Prize in Phase 2 of Agency’s LunaRecycle Challenge 
-**Fonte:** Nasa News
-
-NASA&#160;named&#160;a team from the&#160;Massachusetts Institute of Technology&#160;(MIT)&#160;as the&#160;first prize&#160;winner&#160;for&#160;Phase 2&#160;of the&#160;agency’s&#160;LunaRecycle&#160;Challenge, which&#160;focused on&#160;developing&#160;solutions for&#160;reducing waste&#160;during missions to the Moon or deep space by&#160;recycling common materials,&#160;like fabrics, plastics...
-
-🔗 [Link da Notícia](https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/centennial-challenges/nasa-awards-first-prize-in-phase-2-of-agencys-lunarecycle-challenge/)
 
 ---
 
@@ -8493,15 +8466,6 @@ NASA and SpaceX are targeting no earlier than Tuesday, Oct. 13 to launch scien
 Description NASA’s Curiosity Mars rover captured this panorama of sunrise illuminating distant, wind-carved features called yardangs on Aug. 11, 2026, the 4,982nd Martian day, or sol, of the mission. Scientists are eager to learn more about how the yardang layer formed. Figure A is a crop zooming in on the distant yardangs. Since 2014, Curiosity […]...
 
 🔗 [Link da Notícia](https://science.nasa.gov/photojournal/nasas-curiosity-captures-dawn-breaking-on-wind-carved-cliffs/)
-
----
-
-### Cosmic House of Mirrors
-**Fonte:** Nasa News
-
-Galaxies warp and multiply as if in a house of mirrors in this image from NASA&#8217;s James Webb Space Telescope released on Sept. 29, 2026. The brilliant golden galaxies seen here are part of a galaxy cluster called MACS J0454.1-0300. The orange galaxies bunched together on one side of the image, however, are not actually [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/image-article/cosmic-house-of-mirrors/)
 
 ---
 
@@ -10611,15 +10575,6 @@ American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary
 
 ---
 
-### Artemis III Crew Inspects Orion
-**Fonte:** Nasa News
-
-In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/)
-
----
-
 ### APOD: 2026 December 4 – Northern Mercury from BepiColombo
 **Fonte:** Nasa News
 
@@ -11356,6 +11311,42 @@ APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissio
 APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over [&#8230;]...
 
 🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/)
+
+---
+
+### From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data
+**Fonte:** Nasa News
+
+CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility....
+
+🔗 [Link da Notícia](https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/)
+
+---
+
+### Webb Telescope Brings Hidden Stars to Light
+**Fonte:** Nasa News
+
+NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA&#8217;s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/)
+
+---
+
+### APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba
+**Fonte:** Nasa News
+
+APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, [&#8230;]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/)
+
+---
+
+### Counting Down to 2027: Four
+**Fonte:** Nasa News
+
+The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border....
+
+🔗 [Link da Notícia](https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/)
 
 ---
 
