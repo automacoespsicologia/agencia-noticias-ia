@@ -1,56 +1,56 @@
-# 🚀 Relatório da Agência Espacial - 28/12/2026 19:42
+# 🚀 Relatório da Agência Espacial - 29/12/2026 16:55
 
 Aqui estão as 5 notícias selecionadas para o seu roteiro de hoje:
 
 ---
 
-## 1. Upper C-band auction offers another lift for GEO industry
-**Fonte:** Space News | **Categoria:** Mercado
+## 1. NASA, Artemis Accords Partners Build Momentum for Lunar Exploration 
+**Fonte:** Nasa News | **Categoria:** Diplomacia e Mercado
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> O tabuleiro das comunicações globais acaba de ser redesenhado. Com a conclusão da aquisição da Intelsat pela SES, impulsionada pelos novos leilões da banda C, o mercado espacial entra em uma fase agressiva de consolidação. É o nascimento de um gigante para enfrentar o domínio das megaconstelações em órbita baixa.
+> O mapa do poder espacial mudou definitivamente: 40% das nações do planeta agora estão sob a bandeira dos Acordos Artemis. Ao encerrarmos o ciclo de 2026, a NASA consolida uma coalizão global sem precedentes para a exploração lunar, transformando o que era uma ambição isolada em um novo padrão diplomático e comercial para a ocupação sustentável do espaço profundo.
 
-🔗 [Ler notícia completa](https://spacenews.com/upper-c-band-auction-offers-another-lift-for-geo-industry/)
+🔗 [Ler notícia completa](https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/)
 
 ---
 
-## 2. Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission
+## 2. NASA, Boeing to Provide Update on Starliner Development
+**Fonte:** Nasa News | **Categoria:** Inovação Técnica e Negócios
+
+> 🎙️ **LEAD PARA O NARRADOR:**
+> Pressão máxima na órbita baixa: a NASA e a Boeing enfrentam o momento decisivo para o futuro da cápsula Starliner. Com o mercado aeroespacial monitorando cada atualização técnica, as novas diretrizes para voos tripulados regulares definirão se a gigante da aviação conseguirá manter sua relevância na elite do transporte comercial para a Estação Espacial Internacional.
+
+🔗 [Ler notícia completa](https://www.nasa.gov/news-release/nasa-boeing-to-provide-update-on-starliner-development/)
+
+---
+
+## 3. Rules of the road needed for orbital data center constellations
 **Fonte:** Space News | **Categoria:** Inovação Técnica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A propulsão para a próxima grande fronteira está garantida. A Moog foi oficialmente selecionada para fornecer os propulsores de estágio de cruzeiro para a missão SkyFall da NASA. Essa tecnologia de precisão será vital para guiar a sonda em sua jornada balística até Marte, garantindo que a nova ciência planetária chegue ao destino com erro zero.
+> A nuvem subiu de vez e a computação agora acontece no vácuo. A criação de novas 'regras de trânsito' para centros de dados orbitais marca o nascimento de uma infraestrutura técnica revolucionária. Essa mudança permite que volumes massivos de inteligência artificial sejam processados no espaço, eliminando os gargalos de transmissão com a Terra e inaugurando a era da soberania de dados em órbita.
 
-🔗 [Ler notícia completa](https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/)
+🔗 [Ler notícia completa](https://spacenews.com/rules-of-the-road-needed-for-orbital-data-center-constellations/)
 
 ---
 
-## 3. Map Showing Potential Origins of Martian Meteorite Teghaza 001
+## 4. Astronaut Jessica Meir Assists With Hardware Updates for NASA’s Cold Atom Lab
+**Fonte:** Nasa News | **Categoria:** Ciência Fundamental
+
+> 🎙️ **LEAD PARA O NARRADOR:**
+> O lugar mais frio do universo conhecido acaba de ficar mais inteligente. O Laboratório de Átomos Frios da NASA recebeu atualizações de hardware cruciais na ISS, permitindo que cientistas manipulem a matéria em escalas quânticas impossíveis de alcançar na Terra. É a ciência fundamental pavimentando o caminho para sensores e tecnologias de navegação que parecem saídas da ficção científica.
+
+🔗 [Ler notícia completa](https://science.nasa.gov/photojournal/astronaut-jessica-meir-assists-with-hardware-updates-for-nasas-cold-atom-lab/)
+
+---
+
+## 5. Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim
 **Fonte:** Nasa News | **Categoria:** Descoberta Científica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> Cientistas conseguiram o que parecia impossível: encontrar o 'endereço de origem' de uma peça de Marte na Terra. Cruzando dados químicos do meteorito ancestral Teghaza 001 com mapas orbitais, a NASA identificou 13 locais de impacto no solo marciano de onde a rocha pode ter sido ejetada, abrindo uma linha do tempo direta com o passado geológico do planeta vermelho.
+> A escalada final em busca das origens da vida: o rover Perseverance inicia sua jornada definitiva pela borda da Cratera Jezero, em Marte. Utilizando um novo sistema de mapeamento de precisão, os geólogos planetários estão agora diante de rochas de quatro bilhões de anos que guardam o segredo sobre a habitabilidade do Planeta Vermelho, em uma missão que pode reescrever os livros de biologia.
 
-🔗 [Ler notícia completa](https://science.nasa.gov/photojournal/map-showing-potential-origins-of-martian-meteorite-teghaza-001/)
-
----
-
-## 4. Cork Takes the Heat So DRACO’s Data Can Survive
-**Fonte:** Space News | **Categoria:** Inovação Técnica
-
-> 🎙️ **LEAD PARA O NARRADOR:**
-> A solução para o calor infernal da reentrada atmosférica pode ser mais orgânica do que imaginávamos. A missão DRACO está utilizando tecnologia baseada em cortiça para proteger dados críticos durante a queda livre na atmosfera. É o uso de materiais sustentáveis resolvendo desafios de engenharia que antes exigiam ligas metálicas caríssimas e pesadas.
-
-🔗 [Ler notícia completa](https://spacenews.com/cork-takes-the-heat-so-dracos-data-can-survive/)
-
----
-
-## 5. NASA Opens 2027 Human Lander Challenge for Lunar Communications
-**Fonte:** Nasa News | **Categoria:** Exploração
-
-> 🎙️ **LEAD PARA O NARRADOR:**
-> Como manter o sinal de internet estável no polo sul da Lua? A NASA lançou o desafio 'Human Lander 2027', convocando mentes brilhantes para reinventar as comunicações lunares. O foco é eliminar as zonas mortas de sinal e garantir que a futura Base Lunar tenha largura de banda suficiente para transmitir ciência e vídeo em tempo real para a Terra.
-
-🔗 [Ler notícia completa](https://www.nasa.gov/directorates/esdmd/artemis-campaign-development-division/human-landing-system-program/nasa-opens-2027-human-lander-challenge-for-lunar-communications/)
+🔗 [Ler notícia completa](https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/)
 
 ---
 

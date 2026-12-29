@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 28/12/2026 19:41
+# 📥 Balde de Notícias Brutas - 29/12/2026 16:55
 
-Atualmente existem **1260** notícias aguardando a curadoria do Editor.
+Atualmente existem **1259** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -4743,15 +4743,6 @@ Concluding an eight-month science mission aboard the International Space Station
 
 ---
 
-### Upper C-band auction offers another lift for GEO industry
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/upper-c-band-auction-offers-another-lift-for-geo-industry/)
-
----
-
 ### Orbes unveils Exo-ORB and agreement with Symphony Space
 **Fonte:** Space News
 
@@ -7992,15 +7983,6 @@ Hurricanes Polo and Nolo sent destructive effects ashore amid an active season i
 
 ---
 
-### NASA Opens 2027 Human Lander Challenge for Lunar Communications
-**Fonte:** Nasa News
-
-NASA’s 2027 Human Lander Challenge is seeking ideas from college and university students to help address one of the most critical needs for sustained lunar exploration: reliable communications. As NASA prepares for long-term human presence on the Moon through the Artemis and Moon Base programs, communications systems will be just as important as spacecraft and [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/directorates/esdmd/artemis-campaign-development-division/human-landing-system-program/nasa-opens-2027-human-lander-challenge-for-lunar-communications/)
-
----
-
 ### NASA Awards Orbital Safety Analysis Support Services Contract
 **Fonte:** Nasa News
 
@@ -9270,15 +9252,6 @@ The sight of an icy skull-like visage on the Antarctic island could make one’s
 
 ---
 
-### Map Showing Potential Origins of Martian Meteorite Teghaza 001
-**Fonte:** Nasa News
-
-Description This global map of Mars shows 13 locations that match the mineralogy and chemistry of Teghaza 001, one of the most ancient Martian meteorites ever found on Earth. While scientists can never know for sure where a Martian meteorite originated, Teghaza 001 includes clues that link it to highlands in the southern hemisphere of […]...
-
-🔗 [Link da Notícia](https://science.nasa.gov/photojournal/map-showing-potential-origins-of-martian-meteorite-teghaza-001/)
-
----
-
 ### Slice of Martian Meteorite Teghaza 001
 **Fonte:** Nasa News
 
@@ -9537,15 +9510,6 @@ APOD Science APOD APOD: 2026 November 5 –… Today’s APOD Archive Submission
 The third-largest island in the Mediterranean Sea exposes an ancient piece of the ocean floor and hosts a clowder of cats....
 
 🔗 [Link da Notícia](https://science.nasa.gov/earth/earth-observatory/cyprus-island-of-snakes-cats-and-ophiolites/)
-
----
-
-### Cork Takes the Heat So DRACO’s Data Can Survive
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/cork-takes-the-heat-so-dracos-data-can-survive/)
 
 ---
 
@@ -11106,15 +11070,6 @@ Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Informat
 
 ---
 
-### Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/)
-
----
-
 ### Venus Atmosphere and Cloud Particle Sample Return for Astrobiology
 **Fonte:** Nasa News
 
@@ -11347,6 +11302,42 @@ APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissio
 The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border....
 
 🔗 [Link da Notícia](https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/)
+
+---
+
+### Dramatic, Colorful Scene in Orion A
+**Fonte:** Nasa News
+
+Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA&#8217;s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/)
+
+---
+
+### APOD: 2026 December 29 – The Rings and Moons of Uranus
+**Fonte:** Nasa News
+
+APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated The [&#8230;]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/)
+
+---
+
+### Counting Down to 2027: Three
+**Fonte:** Nasa News
+
+The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015....
+
+🔗 [Link da Notícia](https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/)
+
+---
+
+### NASA, Artemis Accords Partners Build Momentum for Lunar Exploration 
+**Fonte:** Nasa News
+
+NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords.  A record 20 nations [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/)
 
 ---
 
