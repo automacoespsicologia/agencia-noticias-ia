@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 29/12/2026 16:55
+# 📥 Balde de Notícias Brutas - 30/12/2026 16:46
 
-Atualmente existem **1259** notícias aguardando a curadoria do Editor.
+Atualmente existem **1258** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -2869,15 +2869,6 @@ Drought and water releases drained the Arizona reservoir to levels that have led
 
 ---
 
-### Astronaut Jessica Meir Assists With Hardware Updates for NASA’s Cold Atom Lab
-**Fonte:** Nasa News
-
-Description NASA astronaut Jessica Meir inspects optical fibers while installing hardware updates to the agency’s Cold Atom Lab, or CAL, aboard the International Space Station on May 8, 2026. About the size of a minifridge and operated from Earth, CAL chills atoms to temperatures below minus 459 degrees Fahrenheit (minus 273.15 degrees Celsius), so close […]...
-
-🔗 [Link da Notícia](https://science.nasa.gov/photojournal/astronaut-jessica-meir-assists-with-hardware-updates-for-nasas-cold-atom-lab/)
-
----
-
 ### NASA Uses Machine Learning to Enhance Flash Flood Warnings
 **Fonte:** Nasa News
 
@@ -4920,15 +4911,6 @@ Description NASA’s Curiosity Mars rover captured this sand-capped butte, nickn
 This July 23, 2026, illustration depicts charged particles from a solar storm stripping away charged particles of Mars&#8217; atmosphere, one of the processes of Martian atmosphere loss studied by NASA&#8217;s MAVEN (Mars Atmosphere and Volatile Evolution) mission. NASA MAVEN mission scientists have found that certain types of auroras on Mars form in a similar way [&#8230;]...
 
 🔗 [Link da Notícia](https://www.nasa.gov/image-article/understanding-how-martian-auroras-are-made/)
-
----
-
-### Rules of the road needed for orbital data center constellations
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/rules-of-the-road-needed-for-orbital-data-center-constellations/)
 
 ---
 
@@ -7728,15 +7710,6 @@ Like tendrils on a vine, lava spreads out from the northern crater of Krasheninn
 APOD Science APOD APOD: 2026 September 26 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Mirrored Meteor and [&#8230;]...
 
 🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-september-26-mirrored-meteor-and-milky-way/)
-
----
-
-### NASA, Boeing to Provide Update on Starliner Development
-**Fonte:** Nasa News
-
-During a news conference at 3 p.m. EDT on Monday, Sept. 28, NASA and Boeing leadership will discuss Starliner’s development and plans for regular crew flights to and from the International Space Station. Learn where to watch online: https://www.nasa.gov/live The briefing participants include: Media already credentialed for Crew-13 may participate in person at NASA’s Kennedy [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-boeing-to-provide-update-on-starliner-development/)
 
 ---
 
@@ -11043,15 +11016,6 @@ APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissio
 
 ---
 
-### Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim
-**Fonte:** Nasa News
-
-Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover. About one […]...
-
-🔗 [Link da Notícia](https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/)
-
----
-
 ### EIC: BioSCape – Tracking Biodiversity Using NASA Satellites
 **Fonte:** Nasa News
 
@@ -11332,12 +11296,39 @@ The edge of Iceland’s Vatnajökull ice cap curves like the number “3” besi
 
 ---
 
-### NASA, Artemis Accords Partners Build Momentum for Lunar Exploration 
+### Snowy Chicago
 **Fonte:** Nasa News
 
-NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords.  A record 20 nations [&#8230;]...
+A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station activity on the International Space Station blog. [&#8230;]...
 
-🔗 [Link da Notícia](https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/)
+🔗 [Link da Notícia](https://www.nasa.gov/image-article/snowy-chicago/)
+
+---
+
+### APOD: 2026 December 30 – Geminids Above the Road to a New Year
+**Fonte:** Nasa News
+
+APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Above the [&#8230;]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/)
+
+---
+
+### Counting Down to 2027: Two
+**Fonte:** Nasa News
+
+A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula....
+
+🔗 [Link da Notícia](https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/)
+
+---
+
+### NASA Awards Program Analysis, Support Services Contract
+**Fonte:** Nasa News
+
+NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/)
 
 ---
 

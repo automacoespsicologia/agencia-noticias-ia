@@ -1,56 +1,56 @@
-# 🚀 Relatório da Agência Espacial - 29/12/2026 16:55
+# 🚀 Relatório da Agência Espacial - 30/12/2026 16:47
 
 Aqui estão as 5 notícias selecionadas para o seu roteiro de hoje:
 
 ---
 
-## 1. NASA, Artemis Accords Partners Build Momentum for Lunar Exploration 
-**Fonte:** Nasa News | **Categoria:** Diplomacia e Mercado
+## 1. NASA’s Hubble Catches an Exploding Star
+**Fonte:** Nasa News | **Categoria:** Ciência
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> O mapa do poder espacial mudou definitivamente: 40% das nações do planeta agora estão sob a bandeira dos Acordos Artemis. Ao encerrarmos o ciclo de 2026, a NASA consolida uma coalizão global sem precedentes para a exploração lunar, transformando o que era uma ambição isolada em um novo padrão diplomático e comercial para a ocupação sustentável do espaço profundo.
+> O Telescópio Hubble acaba de registrar uma explosão estelar que é muito mais do que um espetáculo visual; este evento é a nova peça fundamental para tentarmos resolver o maior enigma da cosmologia atual: a velocidade real da expansão do nosso universo.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/)
+🔗 [Ler notícia completa](https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/)
 
 ---
 
-## 2. NASA, Boeing to Provide Update on Starliner Development
-**Fonte:** Nasa News | **Categoria:** Inovação Técnica e Negócios
+## 2. Airbus and Thales win order for SpainSat replacement
+**Fonte:** Space News | **Categoria:** Mercado
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> Pressão máxima na órbita baixa: a NASA e a Boeing enfrentam o momento decisivo para o futuro da cápsula Starliner. Com o mercado aeroespacial monitorando cada atualização técnica, as novas diretrizes para voos tripulados regulares definirão se a gigante da aviação conseguirá manter sua relevância na elite do transporte comercial para a Estação Espacial Internacional.
+> Em uma movimentação bilionária que redefine a soberania europeia em órbita, as gigantes Airbus e Thales garantiram o contrato para a nova geração dos satélites SpainSat, consolidando um domínio tecnológico sem precedentes em comunicações governamentais seguras.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/news-release/nasa-boeing-to-provide-update-on-starliner-development/)
+🔗 [Ler notícia completa](https://spacenews.com/airbus-and-thales-win-order-for-spainsat-replacement/)
 
 ---
 
-## 3. Rules of the road needed for orbital data center constellations
+## 3. La NASA informará sobre su estrategia y misiones para la Base Lunar
+**Fonte:** Nasa News | **Categoria:** Inovação Técnica
+
+> 🎙️ **LEAD PARA O NARRADOR:**
+> A NASA revelou detalhes de sua estratégia final para a Base Lunar, transformando a ficção científica em cronograma técnico. O plano estabelece as missões que permitirão a presença humana sustentada na superfície da Lua, servindo de ensaio ético e logístico para o salto definitivo rumo a Marte.
+
+🔗 [Ler notícia completa](https://www.nasa.gov/news-release/la-nasa-informara-sobre-su-estrategia-y-misiones-para-la-base-lunar/)
+
+---
+
+## 4. UARX Space Marks a Milestone for Spain’s Space Industry with the Maiden Flight of OSSIE-D, Featuring a Complete Power Subsystem Supplied by DHV Technology
 **Fonte:** Space News | **Categoria:** Inovação Técnica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A nuvem subiu de vez e a computação agora acontece no vácuo. A criação de novas 'regras de trânsito' para centros de dados orbitais marca o nascimento de uma infraestrutura técnica revolucionária. Essa mudança permite que volumes massivos de inteligência artificial sejam processados no espaço, eliminando os gargalos de transmissão com a Terra e inaugurando a era da soberania de dados em órbita.
+> A indústria espacial espanhola acaba de atingir um novo patamar com o voo inaugural da OSSIE-D. A missão testou com sucesso um subsistema completo de energia em condições extremas, provando que novos players europeus estão prontos para fornecer infraestrutura crítica para o mercado global.
 
-🔗 [Ler notícia completa](https://spacenews.com/rules-of-the-road-needed-for-orbital-data-center-constellations/)
-
----
-
-## 4. Astronaut Jessica Meir Assists With Hardware Updates for NASA’s Cold Atom Lab
-**Fonte:** Nasa News | **Categoria:** Ciência Fundamental
-
-> 🎙️ **LEAD PARA O NARRADOR:**
-> O lugar mais frio do universo conhecido acaba de ficar mais inteligente. O Laboratório de Átomos Frios da NASA recebeu atualizações de hardware cruciais na ISS, permitindo que cientistas manipulem a matéria em escalas quânticas impossíveis de alcançar na Terra. É a ciência fundamental pavimentando o caminho para sensores e tecnologias de navegação que parecem saídas da ficção científica.
-
-🔗 [Ler notícia completa](https://science.nasa.gov/photojournal/astronaut-jessica-meir-assists-with-hardware-updates-for-nasas-cold-atom-lab/)
+🔗 [Ler notícia completa](https://spacenews.com/uarx-space-marks-a-milestone-for-spains-space-industry-with-the-maiden-flight-of-ossie-d-featuring-a-complete-power-subsystem-supplied-by-dhv-technology/)
 
 ---
 
-## 5. Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim
-**Fonte:** Nasa News | **Categoria:** Descoberta Científica
+## 5. Webb Telescope Brings Hidden Stars to Light
+**Fonte:** Nasa News | **Categoria:** Ciência
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A escalada final em busca das origens da vida: o rover Perseverance inicia sua jornada definitiva pela borda da Cratera Jezero, em Marte. Utilizando um novo sistema de mapeamento de precisão, os geólogos planetários estão agora diante de rochas de quatro bilhões de anos que guardam o segredo sobre a habitabilidade do Planeta Vermelho, em uma missão que pode reescrever os livros de biologia.
+> O James Webb perfurou densas camadas de gás na Pequena Nuvem de Magalhães para revelar estrelas que até então permaneciam invisíveis. É uma descoberta que valida novas teorias sobre como berçários estelares de baixa metalicidade se comportam, espelhando as condições do início do universo.
 
-🔗 [Ler notícia completa](https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/)
+🔗 [Ler notícia completa](https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/)
 
 ---
 
