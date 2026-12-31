@@ -1,56 +1,56 @@
-# 🚀 Relatório da Agência Espacial - 30/12/2026 16:47
+# 🚀 Relatório da Agência Espacial - 31/12/2026 16:56
 
 Aqui estão as 5 notícias selecionadas para o seu roteiro de hoje:
 
 ---
 
-## 1. NASA’s Hubble Catches an Exploding Star
-**Fonte:** Nasa News | **Categoria:** Ciência
+## 1. Artemis III SLS Short Stack Rolls Out
+**Fonte:** Nasa News | **Categoria:** Missão e Engenharia
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> O Telescópio Hubble acaba de registrar uma explosão estelar que é muito mais do que um espetáculo visual; este evento é a nova peça fundamental para tentarmos resolver o maior enigma da cosmologia atual: a velocidade real da expansão do nosso universo.
+> O caminho de volta à Lua acaba de ganhar contornos definitivos. O foguete SLS da missão Artemis III já está posicionado no complexo de lançamento do Centro Espacial Kennedy, marcando um marco crítico na montagem do gigante que levará a próxima geração de astronautas ao polo sul lunar.
 
-🔗 [Ler notícia completa](https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/)
+🔗 [Ler notícia completa](https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/)
 
 ---
 
-## 2. Airbus and Thales win order for SpainSat replacement
-**Fonte:** Space News | **Categoria:** Mercado
+## 2. Space Force awards All Points $250 million to expand satellite processing at Vandenberg
+**Fonte:** Space News | **Categoria:** Mercado e Defesa
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> Em uma movimentação bilionária que redefine a soberania europeia em órbita, as gigantes Airbus e Thales garantiram o contrato para a nova geração dos satélites SpainSat, consolidando um domínio tecnológico sem precedentes em comunicações governamentais seguras.
+> A Força Espacial dos Estados Unidos injeta 250 milhões de dólares na expansão da infraestrutura em Vandenberg. O investimento massivo foca no processamento de satélites de nova geração, sinalizando que a agilidade no solo é agora tão vital para a segurança nacional quanto a supremacia em órbita.
 
-🔗 [Ler notícia completa](https://spacenews.com/airbus-and-thales-win-order-for-spainsat-replacement/)
+🔗 [Ler notícia completa](https://spacenews.com/space-force-awards-all-points-250-million-to-expand-satellite-processing-at-vandenberg/)
 
 ---
 
-## 3. La NASA informará sobre su estrategia y misiones para la Base Lunar
-**Fonte:** Nasa News | **Categoria:** Inovação Técnica
-
-> 🎙️ **LEAD PARA O NARRADOR:**
-> A NASA revelou detalhes de sua estratégia final para a Base Lunar, transformando a ficção científica em cronograma técnico. O plano estabelece as missões que permitirão a presença humana sustentada na superfície da Lua, servindo de ensaio ético e logístico para o salto definitivo rumo a Marte.
-
-🔗 [Ler notícia completa](https://www.nasa.gov/news-release/la-nasa-informara-sobre-su-estrategia-y-misiones-para-la-base-lunar/)
-
----
-
-## 4. UARX Space Marks a Milestone for Spain’s Space Industry with the Maiden Flight of OSSIE-D, Featuring a Complete Power Subsystem Supplied by DHV Technology
+## 3. LatConnect 60 selects Transcelestial’s Space Optical Network for SWIRSAT imaging constellation
 **Fonte:** Space News | **Categoria:** Inovação Técnica
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> A indústria espacial espanhola acaba de atingir um novo patamar com o voo inaugural da OSSIE-D. A missão testou com sucesso um subsistema completo de energia em condições extremas, provando que novos players europeus estão prontos para fornecer infraestrutura crítica para o mercado global.
+> A velocidade da luz agora é a regra para os dados espaciais. Com a adoção de redes ópticas pela LatConnect 60, a transmissão de imagens orbitais rompe as barreiras do rádio tradicional, prometendo segurança cibernética total e largura de banda sem precedentes para o monitoramento da Terra.
 
-🔗 [Ler notícia completa](https://spacenews.com/uarx-space-marks-a-milestone-for-spains-space-industry-with-the-maiden-flight-of-ossie-d-featuring-a-complete-power-subsystem-supplied-by-dhv-technology/)
+🔗 [Ler notícia completa](https://spacenews.com/latconnect-60-selects-transcelestials-space-optical-network-for-swirsat-imaging-constellation/)
 
 ---
 
-## 5. Webb Telescope Brings Hidden Stars to Light
-**Fonte:** Nasa News | **Categoria:** Ciência
+## 4. Venus Atmosphere and Cloud Particle Sample Return for Astrobiology
+**Fonte:** Nasa News | **Categoria:** Ciência e Astrobiologia
 
 > 🎙️ **LEAD PARA O NARRADOR:**
-> O James Webb perfurou densas camadas de gás na Pequena Nuvem de Magalhães para revelar estrelas que até então permaneciam invisíveis. É uma descoberta que valida novas teorias sobre como berçários estelares de baixa metalicidade se comportam, espelhando as condições do início do universo.
+> A busca por vida fora da Terra mira o inferno ácido de Vênus. Uma nova proposta de missão planeja capturar e trazer para casa amostras das nuvens venusianas, desafiando tudo o que sabemos sobre a sobrevivência em ambientes extremos e abrindo um capítulo inédito na história da ciência planetária.
 
-🔗 [Ler notícia completa](https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/)
+🔗 [Ler notícia completa](https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/)
+
+---
+
+## 5. Parabilis tests propulsion system for maneuverable cubesats
+**Fonte:** Space News | **Categoria:** Tecnologia de Satélites
+
+> 🎙️ **LEAD PARA O NARRADOR:**
+> Nanossatélites deixaram de ser passageiros passivos no espaço. O novo sistema de propulsão testado pela Parabilis garante manobrabilidade total para cubesats, permitindo que arquiteturas minúsculas realizem manobras complexas e evitem colisões com a agilidade antes exclusiva de satélites gigantes.
+
+🔗 [Ler notícia completa](https://spacenews.com/parabilis-tests-propulsion-system-for-maneuverable-cubesats/)
 
 ---
 

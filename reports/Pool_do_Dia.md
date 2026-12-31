@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 30/12/2026 16:46
+# 📥 Balde de Notícias Brutas - 31/12/2026 16:56
 
-Atualmente existem **1258** notícias aguardando a curadoria do Editor.
+Atualmente existem **1259** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -1561,15 +1561,6 @@ Satellite imagery shows a surge of new volcanic activity in the ocean near Papua
 The South Dakota State University team took first place at NASA’s fifth annual Gateways to Blue Skies Competition, which challenged student teams to address a critical element of U.S. aviation: aircraft maintenance. This year’s competition, RepAir: Advancing Aircraft Maintenance, asked teams of postsecondary students to develop innovative systems and practices that could &#160;advance commercial a...
 
 🔗 [Link da Notícia](https://www.nasa.gov/aeronautics/nasa-announces-winners-in-university-aeronautics-competition/)
-
----
-
-### La NASA informará sobre su estrategia y misiones para la Base Lunar
-**Fonte:** Nasa News
-
-Read this news release in English here. La NASA ofrecerá una conferencia de prensa el martes 26 de mayo a las 2 p.m. EDT (hora del este) para compartir los planes para la Base Lunar y destacar los avances hacia una presencia sostenida en la superficie lunar. La sesión informativa para los medios tendrá lugar [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/news-release/la-nasa-informara-sobre-su-estrategia-y-misiones-para-la-base-lunar/)
 
 ---
 
@@ -5064,15 +5055,6 @@ APODScienceAPODAPOD: 2026 July 31 – NGC…Today’s APODArchiveSubmissionsInde
 ...
 
 🔗 [Link da Notícia](https://spacenews.com/china-launches-secretive-tjs-27-pair-orbits-next-gen-tianlian-relay-sat/)
-
----
-
-### Airbus and Thales win order for SpainSat replacement
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/airbus-and-thales-win-order-for-spainsat-replacement/)
 
 ---
 
@@ -9729,15 +9711,6 @@ Written by William Farrand, Senior Research Scientist, Space Science Institute E
 
 ---
 
-### UARX Space Marks a Milestone for Spain’s Space Industry with the Maiden Flight of OSSIE-D, Featuring a Complete Power Subsystem Supplied by DHV Technology
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/uarx-space-marks-a-milestone-for-spains-space-industry-with-the-maiden-flight-of-ossie-d-featuring-a-complete-power-subsystem-supplied-by-dhv-technology/)
-
----
-
 ### What role does industry play in Europe’s space sovereignty push?
 **Fonte:** Space News
 
@@ -10980,15 +10953,6 @@ What does a highly specialized plumber for rockets look like? Meet Micah Jones. 
 
 ---
 
-### NASA’s Hubble Catches an Exploding Star
-**Fonte:** Nasa News
-
-This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant....
-
-🔗 [Link da Notícia](https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/)
-
----
-
 ### APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula
 **Fonte:** Nasa News
 
@@ -11242,15 +11206,6 @@ CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial s
 
 ---
 
-### Webb Telescope Brings Hidden Stars to Light
-**Fonte:** Nasa News
-
-NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA&#8217;s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/)
-
----
-
 ### APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba
 **Fonte:** Nasa News
 
@@ -11329,6 +11284,60 @@ A plume of sediment swirls into the shape of the number “2” in Lake Skadar o
 NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, [&#8230;]...
 
 🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/)
+
+---
+
+### Artemis III SLS Short Stack Rolls Out
+**Fonte:** Nasa News
+
+NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/)
+
+---
+
+### APOD: 2026 December 31 – A Year of Launches
+**Fonte:** Nasa News
+
+APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. A Year [&#8230;]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/)
+
+---
+
+### Counting Down to 2027: One
+**Fonte:** Nasa News
+
+A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”...
+
+🔗 [Link da Notícia](https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/)
+
+---
+
+### 2026 NASA Engineering & Safety Center Honor Awards
+**Fonte:** Nasa News
+
+NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. Dr. Jessica...
+
+🔗 [Link da Notícia](https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/)
+
+---
+
+### NASA’s Artemis III Short Stack Tanking Test Countdown Explained 
+**Fonte:** Nasa News
+
+Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting [&#8230;]...
+
+🔗 [Link da Notícia](https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/)
+
+---
+
+### TB 26-11: Woven Fabric for Use in a High Oxygen Environment
+**Fonte:** Nasa News
+
+For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® [&#8...
+
+🔗 [Link da Notícia](https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/)
 
 ---
 
