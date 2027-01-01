@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 31/12/2026 16:56
+# 📥 Balde de Notícias Brutas - 01/01/2027 17:03
 
-Atualmente existem **1259** notícias aguardando a curadoria do Editor.
+Atualmente existem **1258** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -4005,15 +4005,6 @@ The waxing gibbous moon is nestled in the darkness of space in this June 26, 202
 
 ---
 
-### Parabilis tests propulsion system for maneuverable cubesats
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/parabilis-tests-propulsion-system-for-maneuverable-cubesats/)
-
----
-
 ### Flexell Space raises $20 Million in Series A round
 **Fonte:** Space News
 
@@ -4821,15 +4812,6 @@ Editor&#8217;s note: This media advisory was updated July 27, 2026 to reflect an
 Seaweed composing the Great Atlantic Sargassum Belt hit near-record levels in June 2026, with the Caribbean Sea and Gulf of America both reaching all-time highs....
 
 🔗 [Link da Notícia](https://science.nasa.gov/earth/earth-observatory/sizing-up-the-sargassum-belt/)
-
----
-
-### Space Force awards All Points $250 million to expand satellite processing at Vandenberg
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/space-force-awards-all-points-250-million-to-expand-satellite-processing-at-vandenberg/)
 
 ---
 
@@ -6333,15 +6315,6 @@ NASA Earth science data is supporting machine-learning forecasts that inform dec
 A large iceberg, observed in summer 2026, had drifted more than 1,000 kilometers south from the northeastern Greenland bay where it likely originated....
 
 🔗 [Link da Notícia](https://science.nasa.gov/earth/earth-observatory/an-uncommon-drifter-in-the-denmark-strait/)
-
----
-
-### LatConnect 60 selects Transcelestial’s Space Optical Network for SWIRSAT imaging constellation
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/latconnect-60-selects-transcelestials-space-optical-network-for-swirsat-imaging-constellation/)
 
 ---
 
@@ -10998,15 +10971,6 @@ Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Informat
 
 ---
 
-### Venus Atmosphere and Cloud Particle Sample Return for Astrobiology
-**Fonte:** Nasa News
-
-Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/)
-
----
-
 ### LEAP: Legged Exploration Across the Plume
 **Fonte:** Nasa News
 
@@ -11287,15 +11251,6 @@ NASA has selected X3M Systems, LLC for the award of the Program Analysis and Con
 
 ---
 
-### Artemis III SLS Short Stack Rolls Out
-**Fonte:** Nasa News
-
-NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/)
-
----
-
 ### APOD: 2026 December 31 – A Year of Launches
 **Fonte:** Nasa News
 
@@ -11338,6 +11293,42 @@ Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Dougla
 For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® [&#8...
 
 🔗 [Link da Notícia](https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/)
+
+---
+
+### APOD – 2027 January 1: An Atlas of the Southern Summer Sky
+**Fonte:** Nasa News
+
+APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated An [&#8230;]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/)
+
+---
+
+### 2027 and Still Counting
+**Fonte:** Nasa News
+
+Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own....
+
+🔗 [Link da Notícia](https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/)
+
+---
+
+### NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act
+**Fonte:** Nasa News
+
+On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space technology, and directly supports national space policy priorities, including returning American astr...
+
+🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa/)
+
+---
+
+### What’s Up: January 2027 Skywatching Tips from NASA
+**Fonte:** Nasa News
+
+A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and […]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/)
 
 ---
 
