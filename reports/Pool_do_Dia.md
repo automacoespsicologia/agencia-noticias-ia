@@ -1,6 +1,6 @@
-# 📥 Balde de Notícias Brutas - 01/01/2027 17:03
+# 📥 Balde de Notícias Brutas - 02/01/2027 15:57
 
-Atualmente existem **1258** notícias aguardando a curadoria do Editor.
+Atualmente existem **1254** notícias aguardando a curadoria do Editor.
 
 ---
 
@@ -679,15 +679,6 @@ Our streets are crowded with commuters and delivery vehicles, but when a police 
 
 ---
 
-### The opportunity beyond orbital data centers
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/the-opportunity-beyond-orbital-data-centers/)
-
----
-
 ### NASA Kennedy Center Director Announces Plans to Retire
 **Fonte:** Nasa News
 
@@ -1234,15 +1225,6 @@ The Optical Guidelines document provides standardized, transparent, and repeatab
 NASA Astronaut Jessica Meir sits for a portrait at NASA&#8217;s Johnson Space Center in Houston on Sept. 23, 2025. This photo was chosen as one of the 2025 NASA Photographer of the Year finalists. Meir launched on NASA’s SpaceX Crew-12 mission to the International Space Station in February 2026 with fellow NASA astronaut Jack Hathaway, [&#8230;]...
 
 🔗 [Link da Notícia](https://www.nasa.gov/image-article/nasa-astronaut-jessica-meir-2/)
-
----
-
-### Quantum Space to build spacecraft in Tulsa
-**Fonte:** Space News
-
-Quantum Space announced May 12 it will build the company’s highly maneuverable spacecraft in Tulsa, Oklahoma, home to the company’s new chief executive....
-
-🔗 [Link da Notícia](https://spacenews.com/quantum-space-to-build-spacecraft-in-tulsa/)
 
 ---
 
@@ -5544,15 +5526,6 @@ APOD Science APOD APOD: 2026 August 9 –… Today’s APOD Archive Submissions 
 
 ---
 
-### Golden Dome money starting to reach contractors, but long-term funding still unclear
-**Fonte:** Space News
-
-...
-
-🔗 [Link da Notícia](https://spacenews.com/golden-dome-money-starting-to-reach-contractors-but-long-term-funding-still-unclear/)
-
----
-
 ### Webinar on MOSA Interoperability Standards for Space Systems – August 26, 2026
 **Fonte:** Space News
 
@@ -8685,15 +8658,6 @@ NASA Administrator Jared Isaacman has named Stephen Cash director of the agency�
 
 ---
 
-### Artemis II Heat Shield After Splashdown
-**Fonte:** Nasa News
-
-Shortly after NASA&#8217;s Artemis II mission splashed down on April 10, 2026, U.S. Navy divers captured underwater imagery of the Orion spacecraft’s heat shield. In the months after, the agency measured whether the thermal protection system effectively safeguarded the crew and Orion systems as the spacecraft reentered Earth’s atmosphere. This rigorous analysis confirmed that the [&#8230;]...
-
-🔗 [Link da Notícia](https://www.nasa.gov/image-article/artemis-ii-heat-shield-after-splashdown/)
-
----
-
 ### I Am Artemis: Allison Mjoen
 **Fonte:** Nasa News
 
@@ -11314,21 +11278,21 @@ Cyclones, rock, sediment, and snow spell out the new year, which brings a few mi
 
 ---
 
-### NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act
-**Fonte:** Nasa News
-
-On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space technology, and directly supports national space policy priorities, including returning American astr...
-
-🔗 [Link da Notícia](https://www.nasa.gov/news-release/nasa/)
-
----
-
 ### What’s Up: January 2027 Skywatching Tips from NASA
 **Fonte:** Nasa News
 
 A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and […]...
 
 🔗 [Link da Notícia](https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/)
+
+---
+
+### APOD: 2027 January 2 – Galaxies in Space
+**Fonte:** Nasa News
+
+APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Galaxies in [&#8230;]...
+
+🔗 [Link da Notícia](https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/)
 
 ---
 
